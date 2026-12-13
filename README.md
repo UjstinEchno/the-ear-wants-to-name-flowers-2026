@@ -102,11 +102,16 @@ The most important thing to know is that when the printer starts to beep (LOUDLY
 2. Here is what can be changed. These are ARGS (or settings) for the printer.  
 3. “--backend file” and “--out /dev/usb/lp0” must run. They communicate directly with the printer and initiate the process.  
 4. “--mix” determines the printing cycle. Currently it is set to “ramp.” The syntax is:   
-   1. “--map ramp” \- this is the most experimental version (dated December 13th) which increases the remix rate of the words by combining morphemes and running them through 9 Oulipain constraints. They are as follows:  
+   1. “--map ramp” \- this is the most experimental version (dated December 13th) which increases the remix rate of the words by combining morphemes and running them through nine constraints. Eight are Oulipo constraints. One is mine. They are as follows:  
       1. Univocalism \- Only one vowel is used  
       2. Lipogram \- One letter is avoided.  
       3. Prisoner \- Letters that break the line of text are ignored: *b,d,f,g,h,j,k,l,p,q,t & y* are all invalid.  
-      4. Beau-Present \-   
+      4. Beau-Present \- Only letters from the title of the piece are used.  
+      5. N+7 \- Each word is replaced by the 7th word after it. This works in two ways: in the alphabetical word set (dictionary) or among its nearest neighbours in one of the five models (context).  
+      6. Slenderizing \- One letter is taken out of every word.  
+      7. Eye-rhymes \- “rough / tough”… words that look like they rhyme visually are grouped into pairs  
+      8. Preverbs \- Sentences are grouped into pairs using hinge words as inflection points: is, are, like, as.  
+      9. Morpheme \- Not an Oulipo Constraint. Words are combined using the syntactic analysis carried out earlier in the model training.   
 5.  “--rate” determines how frequently a new word is chosen. The rate is a frequency in words per second, like hertz. 1 word divided by a frequency.   
    1. It is set to “0.25” by default. This is one word every four seconds. “0.20” would be one word every two seconds. “0.10” would be one word every ten seconds.   
    2. If the printer seems to be eating too much paper, change it to a lower value. I tested this “0.25” value with an 800m roll and it split the difference between longevity and intrigue for the observer.  
@@ -130,5 +135,5 @@ The most important thing to know is that when the printer starts to beep (LOUDLY
       1. *What does the medium enhance or intensify?*  
       2. *What does the medium make obsolete or displace?*  
       3. *What does the medium retrieve or recover from the past?*  
-      4. *What does the medium reverse or flip into when pushed to its extreme?*  
+      4. *What does the medium reverse or flip into when pushed to its extreme?* 
 
