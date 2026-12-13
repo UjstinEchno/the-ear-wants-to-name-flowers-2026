@@ -1,4 +1,4 @@
-# The Ear Wants to Name Flowers
+# The Ear Wants to Name Flowers v.01
 
 Sonoscopus 2. Installed at Gallery ARKA, Vilnius, December 2026.
 
