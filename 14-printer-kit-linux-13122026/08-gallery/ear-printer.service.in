@@ -1,0 +1,22 @@
+# The Ear Wants to Name Flowers: the gallery launcher as a system service (written by install.sh).
+[Unit]
+Description=The Ear Wants to Name Flowers - receipt printer stream
+After=local-fs.target
+# Never give up restarting.
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=@USER@
+SupplementaryGroups=lp
+WorkingDirectory=@KIT@
+ExecStart=@PY@ -u @KIT@/01-scripts/gallery.py
+# If the launcher itself ever dies, start it again after 10 s.
+Restart=always
+RestartSec=10
+# On stop or shutdown: the launcher gets SIGTERM, asks the stream to finish its line, then exits.
+KillMode=mixed
+TimeoutStopSec=45
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1645 @@
+word	label(y/n/?)	category	auto	why	note	context	claude	also
+abatement	p		in	near sound talk	phrase: noise abatement			
+arenas	y	venue_space	in	near sound talk	phrase: acoustic arenas		regroup: listening situation → venue_space (also listening_mode)	listening_mode
+indices	y	acoustics	in	near sound talk	phrase: acoustic indices		regroup: listening situation; also acoustic indices (measurement) → acoustics (also venue_space)	venue_space
+unwanted	p		in	near sound talk	phrase: unwanted sounds			
+arena	y	venue_space	in	near sound talk	phrase: acoustic arena		regroup: listening situation → venue_space (also listening_mode)	listening_mode
+track	y	devices_media	in	near sound talk			regroup: signal_mediation → devices_media	
+multitrack	y	devices_media	in	near sound talk			regroup: signal_mediation → devices_media	
+designer	y	practice	in	near sound talk	phrase: sound designer			
+designers	p	practice	in	near sound talk	phrase: sound designers			
+dramaturgical	y	practice	in	near sound talk	phrase: dramaturgical voice (Ihde)		regroup: practice; phrase: dramaturgical voice (Ihde) → practice; phrase: dramaturgical voice (Ihde) (also voice_speech)	voice_speech
+diegetic	y	listening_mode	in	near sound talk			regroup: listening_situation → listening_mode	
+defects	p		in	near sound talk	phrase: acoustic defects			
+locatable	y	listening_mode	in	near sound talk	phrase: locatable pitch		regroup: (none) → listening_mode	
+localization	y	resonance	in	near sound talk			regroup: resonance → resonance (also listening_mode)	listening_mode
+channelled	y	signal_processing	in	near sound talk			regroup: signal_mediation → signal_processing	
+territories	y	venue_space	in	near sound talk	phrase: acoustic territories		regroup: (none) → noise_politics (also venue_space) | regroup: → venue_space (also listening_mode; noise_politics). Justin: \"sonic territories\", LaBelle: listening embedded in struggles over place and belonging	listening_mode; noise_politics
+muffling	y	silence_absence	in	near sound talk			regroup: sound_action → silence_absence	
+point-of-audition	y	listening_mode	in	near sound talk			regroup: listening_situation → listening_mode	
+synchronous	y	signal_processing	in	near sound talk	phrase: synchronous sound		regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+embellishments	y	music	in	near sound talk	phrase: aural embellishments		regroup: (none) → music	
+ambient	y	listening_mode	in	near sound talk			regroup: listening_situation → listening_mode (also venue_space)	venue_space
+propagation	y	acoustics	in	near sound talk	phrase: sound propagation		regroup: (none) → acoustics	
+recorded	y	signal_processing	in	near sound talk			regroup: signal_mediation → signal_processing (also devices_media)	devices_media
+tonic	y	music	in	near sound talk				
+sympathetic	y	resonance	in	near sound talk				
+organised	p		in	near sound talk	phrase: organised sound			
+amplifying	y	sound_action	in	near sound talk				
+sources	y	sound_source	in	near sound talk			regroup: listening situation → sound_source (also listening_mode)	listening_mode
+phenomenologies	n		in	near sound talk				
+chambers	p	radiation	in	near sound talk	phrase: echo chambers		regroup: radiation; also anechoic chamber → radiation (also anechoic chamber)	anechoic chamber
+partitioning	y	venue_space	in	near sound talk	phrase: acoustic partitioning		regroup: (none) → venue_space (also sound_source)	sound_source
+annotation	y	practice	in	near sound talk	phrase: aural annotation		regroup: (none) → practice	
+niche	y	venue_space	in	near sound talk	phrase: acoustic niche		regroup: (none) → venue_space (also sound_source)	sound_source
+reduced	y	listening_mode	in	near sound talk	phrase: reduced listening		regroup: (none) → listening_mode (also ontology)	ontology
+localize	y	resonance	in	near sound talk			regroup: resonance → resonance (also listening_mode)	listening_mode
+waves	y	acoustics	in	near sound talk				
+flux	y	ontology	in	near sound talk	phrase: sonic flux			
+architects	y	venue_space	in	near sound talk	phrase: aural architects		y | regroup: listening_situation → venue_space (also practice)	practice
+nondiegetic	y	listening_mode	in	near sound talk	phrase: nondiegetic music		y | regroup: listening_situation → listening_mode	
+surround	y	devices_media	in	near sound talk	phrase: surround sound		y | regroup: signal_mediation → devices_media	
+keywords	n		in	near sound talk			n: plain word	
+offscreen	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+replicating	n		in	near sound talk			n: plain word	
+broadening	y	acoustics	in	near sound talk	phrase: source broadening		y	
+unheard	y	silence_absence	in	near sound talk			y | regroup: descriptor → silence_absence	
+clicking	y	onomatopoeia	in	near sound talk			y	
+architecture	y	venue_space	in	near sound talk	phrase: aural architecture		y | regroup: listening_situation → venue_space	
+reproduction	y	signal_processing	in	near sound talk	phrase: sound reproduction		y | regroup: signal_mediation → signal_processing	
+pinna	y	body	in	near sound talk			y	
+th-century	n		in	near sound talk			n: damage	
+degrading	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+videos	n		in	near sound talk			n: plain word	
+periodicity	y	time_rhythm	in	near sound talk			y | regroup: acoustics → time_rhythm	
+activates	n		in	near sound talk			n: plain word	
+unidentifiable	y	descriptor	in	near sound talk			y	
+spatiality	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+background	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+nerve	y	body	in	near sound talk	phrase: auditory nerve		y	
+lip	y	body	in	near sound talk			y | regroup: body → body (also voice_speech)	voice_speech
+thundering	y	onomatopoeia	in	near sound talk			y	
+qua	n		in	near sound talk			n: plain word	
+cortex	y	body	in	near sound talk	phrase: auditory cortex		y	
+transduce	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+fidelity	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media (also signal_processing)	signal_processing
+faintest	y	silence_absence	in	near sound talk	phrase: faintest sound		y | regroup: descriptor → silence_absence	
+qualities	y	ontology	in	near sound talk			y	
+notation	y	music	in	near sound talk			y	
+chamber	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space (also acoustics)	acoustics
+binaural	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+instruments	y	music	in	near sound talk			y	
+measuring	n		in	near sound talk			n: plain word	
+instrumental	y	music	in	near sound talk			y	
+masking	y	acoustics	in	near sound talk			y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+tuning	y	music	in	near sound talk			y	
+high-pitched	y	descriptor	in	near sound talk			y	
+passive	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+technicians	y	practice	in	near sound talk			y	
+detectable	n		in	near sound talk			n: plain word	
+effects	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+synchronized	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+nonmusical	y	music	in	near sound talk	phrase: nonmusical sound		y	
+pitched	y	music	in	near sound talk			y	
+exercise	n		in	near sound talk			n: plain word	
+enclosures	y	venue_space	in	near sound talk	phrase: resonant enclosures		y | regroup: listening_situation → venue_space	
+amplification	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+amplifies	y	sound_action	in	near sound talk			y	
+non-diegetic	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+footsteps	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+periodic	y	time_rhythm	in	near sound talk			y | regroup: acoustics → time_rhythm	
+insulation	y	acoustics	in	near sound talk	phrase: sound insulation		y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+nodal	y	acoustics	in	near sound talk			y	
+libraries	y	practice	in	near sound talk			y	
+channeled	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+headings	n		in	near sound talk			n: plain word	
+emitted	y	radiation	in	near sound talk			y	
+clinking	y	onomatopoeia	in	near sound talk	phrase: clinking glasses		y	
+enveloping	y	resonance	in	near sound talk	phrase: enveloping reverberation		y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+soughing	y	onomatopoeia	in	near sound talk	phrase: wind soughing		y	
+atmospheres	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space (also feeling_affect)	feeling_affect
+airborne	y	acoustics	in	near sound talk	phrase: airborne sound		y	
+sniffing	y	body	in	near sound talk			y	
+shooter	n		in	near sound talk			n: plain word	
+directionality	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+redundant	n		in	near sound talk			n: plain word	
+enclosure	y	venue_space	in	near sound talk	phrase: resonant enclosure		y | regroup: listening_situation → venue_space	
+descriptors	n		in	near sound talk			n: plain word	
+intently	y	sound_action	in	near sound talk			y	
+layered	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+incidental	y	music	in	near sound talk	phrase: incidental music		y	
+designing	y	practice	in	near sound talk			y	
+emission	y	radiation	in	near sound talk	phrase: sound emission		y	
+assessments	n		in	near sound talk			n: plain word	
+niches	y	venue_space	in	near sound talk	phrase: acoustic niches		y | regroup: listening_situation → venue_space	
+commodification	n		in	near sound talk			n: plain word	
+flute	y	music	in	near sound talk			y	
+incorporating	n		in	near sound talk			n: plain word	
+underwater	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+prerecorded	y	signal_processing	in	near sound talk	phrase: prerecorded music		y | regroup: signal_mediation → signal_processing	
+supervising	y	practice	in	near sound talk	phrase: supervising sound		y	
+canal	y	body	in	near sound talk	phrase: ear canal		y	
+emanating	y	radiation	in	near sound talk			y	
+elongated	y	time_rhythm	in	near sound talk	phrase: sonically elongated		y | regroup: ontology → time_rhythm	
+cartoons	n		in	near sound talk			n: plain word	
+durations	y	time_rhythm	in	near sound talk			y | regroup: acoustics → time_rhythm (also acoustics)	acoustics
+illumination	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+soundmarks	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+poa	n		in	near sound talk			n: abbreviation	
+enterprising	n		in	near sound talk			n: plain word	
+fetish-character	y	music	in	near sound talk			y	
+emissions	y	body	in	near sound talk			y	
+min	n		in	near sound talk			n: plain word	
+electrically	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+eardrums	y	body	in	near sound talk			y	
+sinusoidal	y	acoustics	in	near sound talk			y	
+subculture	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode (also noise_politics)	noise_politics
+unseen	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+arriving	n		in	near sound talk			n: plain word	
+birdsong	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source (also music)	music
+inflecting	y	voice_speech	in	near sound talk			y | regroup: sound_action → voice_speech	
+dislocating	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+credo	n		in	near sound talk			n: plain word	
+layering	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+excerpts	n		in	near sound talk			n: plain word	
+triggers	n		in	near sound talk			n: plain word	
+originating	n		in	near sound talk			n: plain word	
+objectivation	n		in	near sound talk			n: plain word	
+occupancy	n		in	near sound talk			n: plain word	
+mixers	y	practice	in	near sound talk			y	
+elevator	y	music	in	near sound talk	phrase: elevator music		y	
+looming	y	acoustics	in	near sound talk			y	
+targets	n		in	near sound talk			n: plain word	
+silencing	y	silence_absence	in	near sound talk			y | regroup: sound_action → silence_absence (also noise_politics)	noise_politics
+larynx	y	body	in	near sound talk			y | regroup: body → body (also voice_speech)	voice_speech
+tubes	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+degrades	n		in	near sound talk			n: plain word	
+monaural	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+expectancy	y	music	in	near sound talk	phrase: musical expectancy		y	
+generators	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+locational	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+indistinct	y	descriptor	in	near sound talk			y	
+unpleasant	y	feeling_affect	in	near sound talk			y | regroup: descriptor → feeling_affect (also noise_politics)	noise_politics
+recreational	n		in	near sound talk			n: plain word	
+profilmic	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+emit	y	radiation	in	near sound talk			y	
+transmits	y	radiation	in	near sound talk			y	
+intrusive	y	feeling_affect	in	near sound talk			y | regroup: descriptor → feeling_affect (also noise_politics)	noise_politics
+distinctness	n		in	near sound talk			n: plain word	
+parabolic	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+unamplified	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+proximal	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+localizing	y	resonance	in	near sound talk			y | regroup: resonance → resonance (also listening_mode)	listening_mode
+rendition	y	music	in	near sound talk			y	
+frontal	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+transitive	y	listening_mode	in	near sound talk	phrase: transitive listening		y | regroup: listening_situation → listening_mode	
+bell-like	y	descriptor	in	near sound talk	phrase: bell-like sounds		y	
+missile	n		in	near sound talk			n: plain word	
+aether	y	ontology	in	near sound talk	phrase: sound aether		y	
+detector	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+warfare	y	noise_politics	in	near sound talk	phrase: sonic warfare		y | regroup: listening_situation → noise_politics	
+dissimilar	n		in	near sound talk			n: plain word	
+reconfigured	n		in	near sound talk			n: plain word	
+quieter	y	silence_absence	in	near sound talk			y | regroup: descriptor → silence_absence	
+acuity	y	body	in	near sound talk			y	
+trumpets	y	music	in	near sound talk			y	
+tactical	y	noise_politics	in	near sound talk			y | regroup: listening_situation → noise_politics	
+download	n		in	near sound talk			n: plain word	
+signatures	y	acoustics	in	near sound talk	phrase: acoustic signatures		y	
+embellishment	y	music	in	near sound talk	phrase: aural embellishment		y	
+interiors	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+improves	n		in	near sound talk			n: plain word	
+oceans	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+quantifying	n		in	near sound talk			n: plain word	
+enhances	n		in	near sound talk			n: plain word	
+decreases	n		in	near sound talk			n: plain word	
+ordinance	y	noise_politics	in	near sound talk			y | regroup: listening_situation → noise_politics	
+navigational	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+electronically	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+rap	y	voice_speech	in	near sound talk	phrase: rap music		y | regroup: music → voice_speech (also music)	music
+high-frequency	y	acoustics	in	near sound talk			y	
+emits	y	radiation	in	near sound talk			y	
+canned	y	music	in	near sound talk	phrase: canned music		y	
+nuisance	y	noise_politics	in	near sound talk	phrase: noise nuisance		y | regroup: listening_situation → noise_politics	
+notating	y	music	in	near sound talk			y	
+leakage	y	acoustics	in	near sound talk			y	
+airports	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+unmusical	y	music	in	near sound talk			y	
+yyz	n		in	near sound talk			n: damage	
+particularized	n		in	near sound talk			n: plain word	
+outgoing	y	radiation	in	near sound talk			y	
+scoring	y	practice	in	near sound talk			y	
+glottis	y	body	in	near sound talk			y | regroup: body → body (also voice_speech)	voice_speech
+showers	y	venue_space	in	near sound talk	phrase: sound showers		y | regroup: listening_situation → venue_space	
+jet	n		in	near sound talk			n: plain word	
+documentaries	n		in	near sound talk			n: plain word	
+refraction	y	acoustics	in	near sound talk			y	
+quietest	y	silence_absence	in	near sound talk			y | regroup: descriptor → silence_absence	
+isolates	n		in	near sound talk			n: plain word	
+dissociated	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+shamans	n		in	near sound talk			n: plain word	
+arched	n		in	near sound talk			n: plain word	
+parasite	y	ontology	in	near sound talk			y	
+stereotypes	n		in	near sound talk			n: plain word	
+scratchy	y	descriptor	in	near sound talk	phrase: scratchy recording		y	
+prevention	n		in	near sound talk			n: plain word	
+all-important	n		in	near sound talk			n: plain word	
+enlarge	n		in	near sound talk			n: plain word	
+low-level	y	acoustics	in	near sound talk			y	
+cessation	y	silence_absence	in	near sound talk			y | regroup: ontology → silence_absence (also ontology)	ontology
+warmer	y	resonance	in	near sound talk			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+recordists	y	practice	in	near sound talk	phrase: sound recordists		y	
+agnostic	y	ontology	in	near sound talk			y	
+solids	y	acoustics	in	near sound talk			y	
+transducers	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+silents	y	listening_mode	in	near sound talk	phrase: shattered silents		y | regroup: listening_situation → listening_mode (also devices_media)	devices_media
+localisation	y	resonance	in	near sound talk			y | regroup: resonance → resonance (also listening_mode)	listening_mode
+andra	n		in	near sound talk			n: name	
+dramaturgy	y	practice	in	near sound talk			y	
+subgenre	n		in	near sound talk			n: plain word	
+tinnitus	y	body	in	near sound talk			y	
+palette	y	resonance	in	near sound talk			y	
+envelopes	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+vertebrates	n		in	near sound talk			n: plain word	
+nymph	y	radiation	in	near sound talk			y	
+coloration	y	resonance	in	near sound talk			y	
+supra	n		in	near sound talk			n: plain word	
+chromaticism	y	music	in	near sound talk			y	
+visualizing	n		in	near sound talk			n: plain word	
+postproduction	y	practice	in	near sound talk			y	
+hammering	y	onomatopoeia	in	near sound talk			y	
+reified	y	ontology	in	near sound talk			y	
+contextless	y	ontology	in	near sound talk			y	
+colouring	y	resonance	in	near sound talk			y	
+non-musical	y	music	in	near sound talk			y	
+amorphous	y	resonance	in	near sound talk			y	
+overwritten	y	ontology	in	near sound talk			y	
+montages	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+canals	y	body	in	near sound talk	phrase: semicircular canals		y	
+polymorphic	y	music	in	near sound talk			y	
+privatized	y	noise_politics	in	near sound talk	phrase: privatized auditory		y | regroup: listening_situation → noise_politics (also listening_mode)	listening_mode
+high-fidelity	y	devices_media	in	near sound talk	phrase: high-fidelity sound		y | regroup: signal_mediation → devices_media (also signal_processing)	signal_processing
+disintegrates	y	ontology	in	near sound talk			y	
+extramusical	y	music	in	near sound talk			y	
+devalues	n		in	near sound talk			n: plain word	
+funnel	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+unsung	y	silence_absence	in	near sound talk			y | regroup: sound_action → silence_absence	
+foray	n		in	near sound talk			n: plain word	
+ent	n		in	near sound talk			n: damage	
+hubbub	y	onomatopoeia	in	near sound talk			y	
+heartbeat	y	body	in	near sound talk			y | regroup: body → body (also time_rhythm; sound_source)	time_rhythm; sound_source
+emitter	y	radiation	in	near sound talk			y	
+infuses	y	radiation	in	near sound talk			y	
+tasting	y	body	in	near sound talk			y	
+targeting	n		in	near sound talk			n: plain word	
+enlarges	n		in	near sound talk			n: plain word	
+selectivity	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+mediums	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+deadening	y	acoustics	in	near sound talk	phrase: sound deadening		y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+cancellation	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also silence_absence)	silence_absence
+refracted	y	acoustics	in	near sound talk			y	
+looped	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+gunshot	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+dunes	y	venue_space	in	near sound talk	phrase: sand dunes		y | regroup: listening_situation → venue_space	
+cymbal	y	music	in	near sound talk			y	
+recoding	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+ipods	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media (also noise_politics)	noise_politics
+whole-body	y	body	in	near sound talk	phrase: whole-body listening		y	
+twentiethcentury	n		in	near sound talk			n: damage	
+reflectors	y	acoustics	in	near sound talk			y	
+ordinances	y	noise_politics	in	near sound talk	phrase: noise ordinances		y | regroup: listening_situation → noise_politics	
+orchestrate	y	music	in	near sound talk			y	
+intonarumori	y	music	in	near sound talk			y	
+emphasising	n		in	near sound talk			n: plain word	
+atrophy	y	ontology	in	near sound talk			y	
+diffuses	y	radiation	in	near sound talk	phrase: sound diffuses		y	
+simulates	n		in	near sound talk			n: plain word	
+relayed	y	relay	in	near sound talk			y	
+recombination	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+galloping	y	onomatopoeia	in	near sound talk			y	
+espionage	y	noise_politics	in	near sound talk			y | regroup: listening_situation → noise_politics	
+deficiencies	n		in	near sound talk			n: plain word	
+re-present	y	signal_processing	in	near sound talk	phrase: re-present sound		y | regroup: signal_mediation → signal_processing	
+immerses	y	resonance	in	near sound talk			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+hosted	n		in	near sound talk			n: plain word	
+heartbeats	y	body	in	near sound talk			y | regroup: body → body (also time_rhythm; sound_source)	time_rhythm; sound_source
+drips	y	onomatopoeia	in	near sound talk			y	
+taped	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+problematized	n		in	near sound talk			n: plain word	
+scrim	y	resonance	in	near sound talk	phrase: scrim veil		y	
+nonbiological	n		in	near sound talk			n: plain word	
+musicalization	y	music	in	near sound talk			y	
+kilometres	n		in	near sound talk			n: plain word	
+individuate	n		in	near sound talk			n: plain word	
+untrained	y	listening_mode	in	near sound talk	phrase: untrained listeners		y | regroup: listening_situation → listening_mode	
+unsound	y	ontology	in	near sound talk			y | regroup: ontology → ontology (also silence_absence)	silence_absence
+suppresses	n		in	near sound talk			n: plain word	
+ont	n		in	near sound talk			n: damage	
+blasts	y	onomatopoeia	in	near sound talk			y	
+divorcing	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+aficionados	n		in	near sound talk			n: plain word	
+transduced	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+limbo	y	ontology	in	near sound talk			y	
+excised	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+taverns	n		in	near sound talk			n: plain word	
+lcsh	n		in	near sound talk			n: damage	
+birdsongs	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source (also music)	music
+recordist	y	practice	in	near sound talk			y	
+bothersome	n	feeling_affect	in	near sound talk			y: a feeling word the books use near sound (lift 3.22)	
+transl	n		in	near sound talk			n: damage	
+stripe	n		in	near sound talk			n: plain word	
+refocus	n		in	near sound talk			n: plain word	
+pre-recorded	y	signal_processing	in	near sound talk	phrase: pre-recorded voice		y | regroup: signal_mediation → signal_processing	
+lugubrious	y	feeling_affect	in	near sound talk	phrase: lugubrious sound		y | regroup: descriptor → feeling_affect (also descriptor)	descriptor
+disquieted	y	feeling_affect	in	near sound talk			y | regroup: resonance → feeling_affect (also resonance)	resonance
+ticks	y	onomatopoeia	in	near sound talk			y | regroup: onomatopoeia → onomatopoeia (also time_rhythm)	time_rhythm
+situatedness	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+lemons	n		in	near sound talk			n: plain word	
+inattention	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode (also silence_absence)	silence_absence
+hyperreal	y	ontology	in	near sound talk	phrase: music hyperreal		y	
+disenfranchised	n		in	near sound talk			n: plain word	
+bumping	y	onomatopoeia	in	near sound talk			y	
+ringtones	y	devices_media	in	near sound talk	phrase: phone ringtones		y | regroup: signal_mediation → devices_media	
+ricochet	y	acoustics	in	near sound talk			y	
+fidgeting	y	onomatopoeia	in	near sound talk			y	
+smearing	y	signal_processing	in	near sound talk	phrase: smearing rhythm		y | regroup: signal_mediation → signal_processing	
+sci-fi	n		in	near sound talk			n: plain word	
+reconceived	n		in	near sound talk			n: plain word	
+personifies	y	radiation	in	near sound talk	phrase: sound personifies		y	
+multilingual	n		in	near sound talk			n: plain word	
+fingerprint	y	acoustics	in	near sound talk	phrase: sonic fingerprint		y	
+een	n		in	near sound talk			n: damage	
+continuums	y	ontology	in	near sound talk	phrase: sound continuums		y	
+awry	y	listening_mode	in	near sound talk	phrase: listening awry		y | regroup: listening_situation → listening_mode	
+assesses	n		in	near sound talk			n: plain word	
+ance	n		in	near sound talk			n: damage	
+unspecific	n		in	near sound talk			n: plain word	
+tiresome	n		in	near sound talk			n: plain word	
+sculpt	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+nonreferential	y	ontology	in	near sound talk			y	
+habituated	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+foreground-background	y	listening_mode	in	near sound talk	phrase: foreground-background sound		y | regroup: listening_situation → listening_mode	
+coarseness	y	resonance	in	near sound talk			y	
+attenuating	y	acoustics	in	near sound talk			y	
+acousmêtre	y	listening_mode	out				y | regroup: listening_situation → listening_mode (also voice_speech)	voice_speech
+listener’s	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+tam-tam	y	music	out				y	
+echo’s	y	radiation	out				y	
+elongation	y	time_rhythm	out		phrase: sonic elongation		y | regroup: ontology → time_rhythm	
+ecologists	y	practice	out		phrase: soundscape ecologists		y	
+geophysical	y	venue_space	out		phrase: geophysical sounds		y | regroup: listening_situation → venue_space	
+glottal	y	body	out				y | regroup: body → body (also voice_speech)	voice_speech
+object-disoriented	y	ontology	out		phrase: object-disoriented sound		y	
+suitable	n		out				n: plain word	
+microphone’s	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+listener's	y	listening_mode	out		phrase: listener's head		y | regroup: listening_situation → listening_mode	
+reproducing	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+inhaled	y	body	out				y	
+dhvani	y	ontology	out		phrase: dhvani sound		y | regroup: ontology → ontology (also voice_speech)	voice_speech
+hip-hop	y	music	out				y	
+shadowing	y	acoustics	out		phrase: acoustic shadowing		y	
+theorizing	n		out				n: plain word	
+producing	n		out				n: plain word	
+telegraphy	y	devices_media	out		phrase: sound telegraphy		y | regroup: signal_mediation → devices_media	
+audience’s	y	radiation	out				y	
+on-the-air	y	devices_media	out		phrase: on-the-air sound		y | regroup: signal_mediation → devices_media	
+couplings	y	acoustics	out		phrase: sonic couplings		y	
+rethinking	n		out				n: plain word	
+creating	n		out				n: plain word	
+auditor’s	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+aitken’s	n		out				n: name	
+pleasing	n	feeling_affect	out				y: a feeling word the books use near sound (lift 2.8)	
+measurable	n		out				n: plain word	
+privileging	n		out				n: plain word	
+recognisable	n		out				n: plain word	
+representing	n		out				n: plain word	
+streaming	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+mishearing	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+telephone’s	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+prototyping	y	practice	out		phrase: prototyping sounds		y	
+schafer’s	n		out				n: name	
+identifiable	n		out				n: plain word	
+noticeable	n		out				n: plain word	
+influencing	n		out				n: plain word	
+contemplating	n		out				n: plain word	
+snapping	y	onomatopoeia	out		phrase: snapping shrimp		y	
+creaking	y	onomatopoeia	out				y	
+puzzle	n		out				n: plain word	
+sound-reflecting	y	acoustics	out		phrase: sound-reflecting surfaces		y	
+theaters	y	venue_space	out				y | regroup: listening_situation → venue_space	
+soundtrack	y	music	out				y	
+thumping	y	onomatopoeia	out		phrase: low thumping		y	
+ossicles	y	body	out				y	
+electronic	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+reflections	y	acoustics	out				y	
+hearing’s	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+clapping	y	onomatopoeia	out				y	
+phonograph’s	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+cues	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+reflecting	y	acoustics	out				y	
+twentieth-century	n		out				n: plain word	
+traffic	y	sound_source	out				y | regroup: listening_situation → sound_source (also noise_politics)	noise_politics
+locations	n		out				n: plain word	
+discriminating	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+reflected	y	acoustics	out				y	
+samples	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+physiology	y	body	out				y	
+voice’s	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+l’harmonie	n		out				n: damage	
+l'acoustique	n		out				n: damage	
+d'acoustique	n		out				n: damage	
+audience's	y	radiation	out				y	
+phonography’s	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+structure-borne	y	acoustics	out		phrase: structure-borne sound		y	
+audition’s	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+architectural	y	venue_space	out		phrase: architectural acoustics		y | regroup: listening_situation → venue_space	
+scraping	y	onomatopoeia	out				y	
+disciplining	n		out				n: plain word	
+diffraction	y	acoustics	out				y	
+crafting	y	practice	out				y	
+controlling	n		out				n: plain word	
+whistle	y	sound_source	out				y | regroup: onomatopoeia → sound_source (also onomatopoeia)	onomatopoeia
+symphony’s	y	music	out				y	
+d’acoustique	n		out				n: damage	
+playback	y	practice	out				y	
+concentrating	n		out				n: plain word	
+perceptible	y	descriptor	out				y	
+distinguishable	n		out				n: plain word	
+mitigate	n		out				n: plain word	
+reproduced	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+schaeffer’s	n		out				n: name	
+produced	n		out				n: plain word	
+recordings	y	practice	out				y	
+sensitivity	n		out				n: plain word	
+parameters	n		out				n: plain word	
+sine	y	acoustics	out		phrase: sine wave		y	
+tracks	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+extracting	n		out				n: plain word	
+improving	n		out				n: plain word	
+shifting	n		out				n: plain word	
+kiki	y	onomatopoeia	out		phrase: bouba kiki		y	
+penetrating	y	radiation	out				y	
+theorising	n		out				n: plain word	
+sampled	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+ping-pong	y	onomatopoeia	out		phrase: ping-pong balls		y	
+disregarding	n		out				n: plain word	
+engineers	y	practice	out				y	
+aquatic	y	venue_space	out				y | regroup: listening_situation → venue_space	
+grinding	y	onomatopoeia	out				y	
+index	n		out				n: plain word	
+slave	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+l’acoustique	n		out				n: damage	
+sing-song	y	voice_speech	out				y | regroup: music → voice_speech (also music)	music
+mama	n		out				n: plain word	
+fifty-fifty	n		out				n: plain word	
+baden-baden	n		out				n: name	
+spatial	y	venue_space	out				y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+streams	y	radiation	out				y	
+meat	n		out				n: plain word	
+non-audible	y	silence_absence	out				y | regroup: descriptor → silence_absence	
+attributes	n		out				n: plain word	
+exploring	n		out				n: plain word	
+meme	n		out				n: plain word	
+protecting	n		out				n: plain word	
+breathing	y	body	out				y	
+ungraspable	y	ontology	out				y	
+extensible	n		out				n: plain word	
+sample	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+design	y	practice	out				y	
+awareness	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+documentary	n		out				n: plain word	
+proceedings	n		out				n: plain word	
+labelle’s	n		out				n: name	
+criss-cross	y	radiation	out				y	
+causal	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+reproduce	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+truck	n		out				n: plain word	
+screaming	y	voice_speech	out				y | regroup: sound_action → voice_speech (also feeling_affect)	feeling_affect
+favourable	n		out				n: plain word	
+bells	y	sound_source	out				y | regroup: onomatopoeia → sound_source (also music)	music
+dramatically	n		out				n: plain word	
+ineffable	y	ontology	out				y	
+salomé	n		out				n: name	
+profiles	y	music	out				y	
+environmental	y	venue_space	out				y | regroup: listening_situation → venue_space	
+cage’s	n		out				n: name	
+grouping	n		out				n: plain word	
+recognizable	n		out				n: plain word	
+providing	n		out				n: plain word	
+multiple	n		out				n: plain word	
+stridulation	y	onomatopoeia	out				y	
+spreading	y	radiation	out				y	
+jsmpe	n		out				n: damage	
+inextricable	n		out				n: plain word	
+hall	y	venue_space	out		phrase: concert hall		y | regroup: listening_situation → venue_space (also acoustics)	acoustics
+dripping	y	onomatopoeia	out		phrase: dripping water		y	
+environments	y	venue_space	out				y | regroup: listening_situation → venue_space	
+spaces	y	venue_space	out				y | regroup: listening_situation → venue_space	
+perceptually	n		out				n: plain word	
+multi-track	y	devices_media	out		phrase: multi-track stereo		y | regroup: signal_mediation → devices_media	
+appreciating	n		out				n: plain word	
+source	y	sound_source	out				y | regroup: listening_situation → sound_source (also listening_mode)	listening_mode
+tests	n		out				n: plain word	
+clicks	y	onomatopoeia	out				y	
+training	n		out				n: plain word	
+pressure	y	acoustics	out				y	
+unrepeatable	y	ontology	out				y	
+tremblings	y	resonance	out				y	
+instrument	y	music	out				y	
+technicized	y	listening_mode	out		phrase: technicized listening		y | regroup: listening_situation → listening_mode	
+muzyka	n		out				n: plain word	
+magnetization	y	listening_mode	out		phrase: spatial magnetization		y | regroup: listening_situation → listening_mode	
+toto	n		out				n: plain word	
+channel	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+rhizomatic	y	ontology	out		phrase: rhizomatic sound		y	
+compositions	y	music	out				y	
+unnecessary	n		out				n: plain word	
+shaping	n		out				n: plain word	
+jasa	n		out				n: damage	
+extradiegetic	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+becoming-object	y	ontology	out				y	
+describing	n		out				n: plain word	
+architect	y	venue_space	out				y | regroup: listening_situation → venue_space (also practice)	practice
+traveled	n		out				n: plain word	
+composition	y	music	out				y	
+engineer	y	practice	out				y	
+delegation	y	listening_mode	out		phrase: hearing delegation		y | regroup: listening_situation → listening_mode	
+mixing	y	practice	out				y	
+anh	n		out				n: damage	
+ensemble	y	music	out				y	
+composers	y	practice	out				y	
+traveling	n		out				n: plain word	
+post-digital	y	ontology	out		phrase: post-digital condition		y	
+master’s	y	radiation	out		phrase: master’s voice		y	
+orchestral	y	music	out				y	
+preferring	n		out				n: plain word	
+tracings	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+bones	y	body	out				y	
+theater	y	venue_space	out				y | regroup: listening_situation → venue_space	
+concert	y	venue_space	out		phrase: concert hall		y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+scratching	y	onomatopoeia	out				y	
+persist	n		out				n: plain word	
+illustrating	n		out				n: plain word	
+comprehending	n		out				n: plain word	
+pollution	y	noise_politics	out		phrase: noise pollution		y | regroup: listening_situation → noise_politics (also venue_space)	venue_space
+capture	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+sparkles	y	resonance	out				y	
+objectionable	n		out				n: plain word	
+lattice	n		out				n: plain word	
+transducing	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+star-spangled	n		out				n: plain word	
+multitracking	y	signal_processing	out		phrase: rudimentary multitracking		y | regroup: signal_mediation → signal_processing	
+spectrally	y	acoustics	out				y	
+filtering	y	signal_processing	out				y | regroup: signal_mediation → signal_processing (also acoustics)	acoustics
+homogeneous	n		out				n: plain word	
+blocking	n		out				n: plain word	
+perceived	n		out				n: plain word	
+color	y	resonance	out				y	
+location	n		out				n: plain word	
+practising	n		out				n: plain word	
+branding	n		out				n: plain word	
+khz	y	acoustics	out				y	
+arthropods	n		out				n: plain word	
+duration	y	time_rhythm	out				y | regroup: acoustics → time_rhythm (also acoustics)	acoustics
+remanence	y	ontology	out				y	
+files	n		out				n: plain word	
+shouting	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+coëgnarts	n		out				n: name	
+produce	n		out				n: plain word	
+ranges	y	acoustics	out		phrase: frequency ranges		y	
+rattles	y	onomatopoeia	out				y	
+events	y	ontology	out				y	
+direct	y	acoustics	out				y	
+radio	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+springing	n		out				n: plain word	
+sustainment	y	music	out				y | regroup: music → music (also time_rhythm)	time_rhythm
+dialogue	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+travel	n		out				n: plain word	
+distinct	n		out				n: plain word	
+asu	n		out				n: damage	
+treating	n		out				n: plain word	
+decoupled	y	acoustics	out				y	
+properties	n		out				n: plain word	
+drumming	y	onomatopoeia	out				y	
+orchestrating	y	music	out				y	
+exchangeable	n		out				n: plain word	
+detect	n		out				n: plain word	
+legible	n		out				n: plain word	
+spl	n		out				n: abbreviation	
+diffusers	y	acoustics	out		phrase: acoustic diffusers		y	
+desirable	n	feeling_affect	out				y: a feeling word the books use near sound (lift 1.68)	
+including	n		out				n: plain word	
+broadcast	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+shopping	n		out				n: plain word	
+quality	y	resonance	out				y	
+spatially	n		out				n: plain word	
+bañuelos	n		out				n: name	
+autonomization	n		out				n: plain word	
+whistles	y	sound_source	out				y | regroup: onomatopoeia → sound_source (also onomatopoeia)	onomatopoeia
+splicing	y	signal_processing	out				y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+enclosing	y	venue_space	out				y | regroup: listening_situation → venue_space	
+cracking	y	onomatopoeia	out				y	
+absorption	y	acoustics	out				y	
+physiological	n		out				n: plain word	
+granting	n		out				n: plain word	
+visual	n		out				n: plain word	
+sliding	n		out				n: plain word	
+replaying	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+fiddle	y	music	out		phrase: second fiddle		y	
+crashing	y	onomatopoeia	out		phrase: crashing waves		y	
+vibrometer	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+sputtering	y	onomatopoeia	out		phrase: bullets sputtering		y	
+inextinguishable	y	ontology	out		phrase: inextinguishable presence		y	
+differentiable	n		out				n: plain word	
+declaiming	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+clippings	n		out				n: plain word	
+clanking	y	onomatopoeia	out				y	
+approaching	n		out				n: plain word	
+selective	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+strings	y	music	out				y	
+density	y	resonance	out				y	
+pit	y	music	out				y	
+écouter	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+snr	n		out				n: abbreviation	
+o’callaghan	n		out				n: name	
+veritable	n		out				n: plain word	
+neuhaus’s	n		out				n: name	
+breaking	n		out				n: plain word	
+examples	n		out				n: plain word	
+induction	n		out				n: plain word	
+soothing	y	feeling_affect	out				y | regroup: descriptor → feeling_affect (also descriptor)	descriptor
+groundbreaking	n		out				n: plain word	
+bubbling	y	onomatopoeia	out				y	
+triggering	n		out				n: plain word	
+detection	n		out				n: plain word	
+urban	y	venue_space	out				y | regroup: listening_situation → venue_space	
+halls	y	venue_space	out		phrase: concert halls		y | regroup: listening_situation → venue_space	
+re-creating	n		out				n: plain word	
+intermingle	n		out				n: plain word	
+drilling	y	onomatopoeia	out				y	
+transforming	n		out				n: plain word	
+matching	n		out				n: plain word	
+guide	n		out				n: plain word	
+brick	n		out				n: plain word	
+smells	n		out				n: plain word	
+primary	n		out				n: plain word	
+single	n		out				n: plain word	
+budhaditya	n		out				n: name	
+contributing	n		out				n: plain word	
+photographing	n		out				n: plain word	
+fabricating	n		out				n: plain word	
+enables	n		out				n: plain word	
+texture	y	resonance	out				y	
+stable	n		out				n: plain word	
+milliseconds	y	time_rhythm	out				y | regroup: acoustics → time_rhythm	
+processing	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+wave	y	acoustics	out				y	
+interpreting	n		out				n: plain word	
+perceive	n		out				n: plain word	
+influences	n		out				n: plain word	
+provoking	n		out				n: plain word	
+disclosing	n		out				n: plain word	
+ascribing	n		out				n: plain word	
+bundles	n		out				n: plain word	
+tomb	y	venue_space	out		phrase: resonant tomb		y | regroup: listening_situation → venue_space	
+avant-garde	y	music	out				y	
+distinguishing	n		out				n: plain word	
+excluding	n		out				n: plain word	
+stethoscope	y	devices_media	out				y | regroup: signal_mediation → devices_media (also body)	body
+modernity’s	n		out				n: plain word	
+clairaudience	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+bursts	y	onomatopoeia	out				y	
+visualize	n		out				n: plain word	
+intransitive	y	listening_mode	out		phrase: intransitive listening		y | regroup: listening_situation → listening_mode	
+introducing	n		out				n: plain word	
+ated	n		out				n: damage	
+tripled	n		out				n: plain word	
+trickster	y	radiation	out				y	
+thematizing	n		out				n: plain word	
+strumming	y	music	out				y	
+ramble	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+fleeting	y	time_rhythm	out				y | regroup: ontology → time_rhythm	
+filtration	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+onscreen	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+ordinarily	n		out				n: plain word	
+assembling	n		out				n: plain word	
+space	y	venue_space	out				y | regroup: listening_situation → venue_space	
+vocables	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+sharpening	n		out				n: plain word	
+jingles	y	music	out		phrase: advertising jingles		y	
+grating	y	onomatopoeia	out				y | regroup: onomatopoeia → onomatopoeia (also feeling_affect)	feeling_affect
+flanging	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+probing	n		out				n: plain word	
+apprehending	n		out				n: plain word	
+produces	n		out				n: plain word	
+experimental	y	music	out				y	
+merge	n		out				n: plain word	
+staple	n		out				n: plain word	
+babbling	y	voice_speech	out				y | regroup: onomatopoeia → voice_speech (also onomatopoeia)	onomatopoeia
+violin	y	music	out				y	
+diffuse	y	acoustics	out				y	
+ultrasonic	y	acoustics	out				y	
+tempo	y	time_rhythm	out				y | regroup: music → time_rhythm	
+analyzing	n		out				n: plain word	
+sterne’s	n		out				n: name	
+recording’s	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+stereo	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+russolo’s	n		out				n: name	
+evoke	n		out				n: plain word	
+whistling	y	onomatopoeia	out				y	
+filter	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+blurring	y	resonance	out				y	
+vehicles	n		out				n: plain word	
+particulars	n		out				n: plain word	
+absorb	y	acoustics	out				y	
+nexus	n		out				n: plain word	
+speaking	y	voice_speech	out				y | regroup: sound_action → voice_speech	
+cpa	n		out				n: damage	
+programme	n		out				n: plain word	
+reflection	y	acoustics	out				y	
+pictures	n		out				n: plain word	
+enabled	n		out				n: plain word	
+filters	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+employing	n		out				n: plain word	
+continuous	n		out				n: plain word	
+cue	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+real-world	n		out				n: plain word	
+fusion	y	acoustics	out				y	
+transmission	y	radiation	out				y	
+attali’s	n		out				n: name	
+varying	n		out				n: plain word	
+unbridled	n		out				n: plain word	
+monitoring	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+women’s	n		out				n: plain word	
+whooshing	y	onomatopoeia	out		phrase: whooshing sound		y	
+tackling	n		out				n: plain word	
+swishing	y	onomatopoeia	out				y	
+segregating	n		out				n: plain word	
+jingling	y	onomatopoeia	out				y	
+chronicled	n		out				n: plain word	
+dispersing	y	radiation	out				y	
+musicians	y	practice	out				y	
+imaging	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+visualized	n		out				n: plain word	
+corresponded	n		out				n: plain word	
+studies	n		out				n: plain word	
+spheres	y	venue_space	out				y | regroup: listening_situation → venue_space	
+responding	n		out				n: plain word	
+trucks	n		out				n: plain word	
+directional	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+cleaning	n		out				n: plain word	
+intertitles	n		out				n: plain word	
+tongue	y	body	out				y | regroup: body → body (also voice_speech)	voice_speech
+uvula	y	body	out				y | regroup: body → body (also voice_speech)	voice_speech
+supervene	n		out				n: plain word	
+designer’s	y	practice	out				y	
+answering	n		out				n: plain word	
+technologies	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+fuse	n		out				n: plain word	
+whales	y	sound_source	out				y | regroup: onomatopoeia → sound_source	
+undeniable	n		out				n: plain word	
+screening	n		out				n: plain word	
+unpitched	y	music	out				y	
+territorialize	y	venue_space	out				y | regroup: → venue_space (also listening_mode; noise_politics). Justin: \"sonic territories\", LaBelle: listening embedded in struggles over place and belonging	listening_mode; noise_politics
+accordion	y	music	out		phrase: accordion music		y	
+wideband	y	acoustics	out		phrase: wideband noise		y	
+deadened	y	acoustics	out		phrase: dry deadened		y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+sweeter	y	resonance	out				y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+sustainable	n		out				n: plain word	
+rattling	y	onomatopoeia	out				y	
+located	n		out				n: plain word	
+isolating	n		out				n: plain word	
+fundamentals	y	acoustics	out				y	
+physics	y	acoustics	out				y	
+adaptation	n		out				n: plain word	
+young’s	n		out				n: name	
+perceivable	y	descriptor	out				y	
+flashback	n		out				n: plain word	
+bubble	y	venue_space	out				y | regroup: listening_situation → venue_space (also noise_politics)	noise_politics
+diffused	y	acoustics	out				y	
+accompaniment	y	music	out				y	
+translating	n		out				n: plain word	
+rooms	y	venue_space	out				y | regroup: listening_situation → venue_space	
+techniques	n		out				n: plain word	
+trappings	n		out				n: plain word	
+interpenetrating	y	radiation	out				y	
+blasting	y	onomatopoeia	out				y	
+approximating	n		out				n: plain word	
+corresponding	n		out				n: plain word	
+perception	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+perspectives	n		out				n: plain word	
+diffusion	y	acoustics	out				y	
+helmholtz’s	n		out				n: name	
+recorders	y	devices_media	out		phrase: tape recorders		y | regroup: signal_mediation → devices_media	
+haptic	y	body	out				y	
+composing	y	practice	out				y	
+synthesizing	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+spindle	n		out				n: plain word	
+imprinting	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+frothing	y	onomatopoeia	out				y	
+discernable	n		out				n: plain word	
+blaring	y	onomatopoeia	out				y	
+transmit	y	radiation	out				y	
+masked	y	acoustics	out				y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+kirsanov’s	n		out				n: name	
+deaf	y	body	out				y | regroup: body → body (also silence_absence)	silence_absence
+portable	n		out				n: plain word	
+wsp	n		out				n: abbreviation	
+modulator	y	devices_media	out		phrase: ring modulator		y | regroup: signal_mediation → devices_media	
+definable	n		out				n: plain word	
+radios	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+magnetic	y	devices_media	out				y | regroup: signal_mediation → devices_media	
+installation	y	venue_space	out				y | regroup: listening_situation → venue_space (also practice)	practice
+surfaces	y	acoustics	out				y	
+score	y	music	out				y	
+controlled	n		out				n: plain word	
+travels	y	radiation	out				y	
+create	n		out				n: plain word	
+repertoire	y	music	out				y	
+applied	n		out				n: plain word	
+instrumentation	y	music	out				y	
+rel	n		out				n: damage	
+traceable	n		out				n: plain word	
+recreating	n		out				n: plain word	
+materiality	y	ontology	out				y	
+synthesized	y	signal_processing	out				y | regroup: signal_mediation → signal_processing	
+dimension	n		out				n: plain word	
+plastic	y	resonance	out				y	
+preexisting	n		out				n: plain word	
+palpable	y	resonance	out				y	
+intelligible	y	listening_mode	out				y | regroup: listening_situation → listening_mode	
+sirens	y	sound_source	out				y | regroup: onomatopoeia → sound_source (also noise_politics)	noise_politics
+contributes	n		out				n: plain word	
+diversity	n		out				n: plain word	
+soundtracks	y	music	out				y	
+explores	n		out				n: plain word	
+match	n		out				n: plain word	
+focusing	n		out				n: plain word	
+chion’s	n		out				n: name	
+art	n		out				n: plain word	
+appreciation	n		out				n: plain word	
+shocking	n	feeling_affect	out				y: a feeling word the books use near sound (lift 1.55)	
+alters	n		out				n: plain word	
+annoying	y	feeling_affect	out				y | regroup: descriptor → feeling_affect (also noise_politics)	noise_politics
+unsuitable	n		out				n: plain word	
+prolong	n		out				n: plain word	
+manipulable	n		out				n: plain word	
+furnishings	n		out				n: plain word	
+controllable	n		out				n: plain word	
+acousmatic		listening_mode	in	seed			y | regroup: listening_situation → listening_mode	
+loudness		acoustics	in	seed				
+murmur		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+audible		descriptor	in	seed				
+loud		descriptor	in	seed				
+timbre		music	in	seed				
+hear		sound_action	in	seed				
+reverb		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also acoustics; venue_space)	acoustics; venue_space
+listening		sound_action	in	seed				
+rustling		onomatopoeia	in	seed				
+harmonic		descriptor	in	seed				
+echoes		acoustics	in	seed				
+hearing		sound_action	in	seed				
+whispering		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also onomatopoeia)	onomatopoeia
+sonorous		descriptor	in	seed				
+echo		sound_action	in	seed				
+audile		listening_mode	in	seed			y | regroup: listening_situation → listening_mode	
+crackling		onomatopoeia	in	seed				
+harmonics		acoustics	in	seed				
+noise		acoustics	in	seed			y | regroup: acoustics → acoustics (also noise_politics)	noise_politics
+heard		sound_action	in	seed				
+reverberant		descriptor	in	seed				
+cacophony		descriptor	in	seed			y | regroup: descriptor → descriptor (also noise_politics)	noise_politics
+listened		sound_action	in	seed				
+listen		sound_action	in	seed				
+voice		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+inaudible		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+cochlear		body	in	seed				
+noises		acoustics	in	seed			y | regroup: acoustics → acoustics (also noise_politics)	noise_politics
+reverberation		acoustics	in	seed				
+acoustic		descriptor	in	seed				
+drone		music	in	seed			y | regroup: music → music (also time_rhythm)	time_rhythm
+sonic		descriptor	in	seed				
+atonal		descriptor	in	seed				
+whisper		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+reverberating		sound_action	in	seed				
+polyphonic		descriptor	in	seed				
+auditory		descriptor	in	seed				
+aural		descriptor	in	seed				
+cacophonous		descriptor	in	seed				
+sonification		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also devices_media)	devices_media
+rhythm		time_rhythm	in	seed			y | regroup: music → time_rhythm	
+clang		onomatopoeia	in	seed				
+buzzing		onomatopoeia	in	seed				
+audition		listening_mode	in	seed			y | regroup: listening_situation → listening_mode	
+resonance		acoustics	in	seed				
+resonating		sound_action	in	seed				
+melody		music	in	seed				
+microphone		devices_media	in	seed			y | regroup: signal_mediation → devices_media	
+humming		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+flutter		onomatopoeia	in	seed				
+acoustics		acoustics	in	seed				
+cochlea		body	in	seed				
+tonal		music	in	seed				
+echoing		sound_action	in	seed				
+murmuring		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+resonate		sound_action	in	seed				
+noisy		descriptor	in	seed				
+muffled		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+hum		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+sonority		music	in	seed				
+crackle		onomatopoeia	in	seed				
+resonant		descriptor	in	seed				
+murmurs		radiation	in	seed			y | regroup: radiation → radiation (also voice_speech)	voice_speech
+reverberate		sound_action	in	seed				
+rhythmic		time_rhythm	in	seed			y | regroup: descriptor → time_rhythm	
+rustle		onomatopoeia	in	seed				
+melodic		descriptor	in	seed				
+harmonious		descriptor	in	seed				
+whispers		voice_speech	in	seed			y | regroup: radiation → voice_speech (also radiation)	radiation
+echoed		radiation	in	seed				
+loudly		descriptor	in	seed				
+resonated		radiation	in	seed				
+tympanum		body	in	seed				
+audit		radiation	in	seed				
+aurality		listening_mode	in	seed			y | regroup: listening_situation → listening_mode	
+vibration		acoustics	in	seed				
+buzz		onomatopoeia	in	seed				
+tonality		music	in	seed				
+chanting		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also music)	music
+audience		radiation	in	seed				
+acousmetre		listening_mode	in	seed			y | regroup: listening_situation → listening_mode (also voice_speech)	voice_speech
+chant		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also music)	music
+harmony		music	in	seed				
+melodious		descriptor	in	seed				
+amplified		sound_action	in	seed				
+voicing		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+vibrations		acoustics	in	seed				
+monophonic		descriptor	in	seed				
+tones		music	in	seed				
+pitch		music	in	seed				
+shrill		descriptor	in	seed			y | regroup: descriptor → descriptor (also feeling_affect)	feeling_affect
+vibrating		sound_action	in	seed				
+droning		descriptor	in	seed				
+recording		sound_action	in	seed			y | regroup: sound_action → sound_action (also devices_media)	devices_media
+envelope		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+treble		music	in	seed				
+partials		acoustics	in	seed				
+sonorities		music	in	seed				
+resonates		radiation	in	seed				
+disharmony		radiation	in	seed				
+vocalize		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+homophonic		descriptor	in	seed				
+spectrum		acoustics	in	seed				
+silence		silence_absence	in	seed			y | regroup: sound_action → silence_absence	
+frequency		acoustics	in	seed				
+harmonize		radiation	in	seed				
+ears		body	in	seed				
+resounds		radiation	in	seed				
+hissing		onomatopoeia	in	seed				
+frequencies		acoustics	in	seed				
+sounds		acoustics	in	seed				
+soundscape		venue_space	in	seed			y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+tuned		radiation	in	seed				
+signal		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing	
+babble		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also onomatopoeia)	onomatopoeia
+slam		onomatopoeia	in	seed				
+swish		onomatopoeia	in	seed				
+resounding		sound_action	in	seed				
+ringing		sound_action	in	seed				
+splash		onomatopoeia	in	seed				
+click		onomatopoeia	in	seed				
+decibels		acoustics	in	seed				
+overtones		acoustics	in	seed				
+soundscapes		venue_space	in	seed			y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+resound		sound_action	in	seed				
+rumble		onomatopoeia	in	seed				
+spectral		acoustics	in	seed				
+non-cochlear	y	ontology	in	sound root	phrase: non-cochlear sonic		y	
+delay		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+strident		descriptor	in	seed			y | regroup: descriptor → descriptor (also feeling_affect)	feeling_affect
+dissonant		descriptor	in	seed				
+sounding		sound_action	in	seed				
+tone		music	in	seed				
+rattle		onomatopoeia	in	seed				
+hertz		acoustics	in	seed				
+sound		sound_action	in	seed				
+pop		onomatopoeia	in	seed				
+record		sound_action	in	seed				
+amplitude		acoustics	in	seed				
+dynamics		music	in	seed				
+thump		onomatopoeia	in	seed				
+thunder		sound_source	in	seed			y | regroup: onomatopoeia → sound_source (also onomatopoeia)	onomatopoeia
+silent		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+ear		body	in	seed				
+soft		descriptor	in	seed				
+quiet		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+rumbling		onomatopoeia	in	seed				
+decibel		acoustics	in	seed				
+percussive		descriptor	in	seed				
+consonance		radiation	in	seed				
+slap		onomatopoeia	in	seed				
+low		resonance	in	seed				
+faint		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+tinkling		onomatopoeia	in	seed				
+playing		sound_action	in	seed				
+attack		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+distortion		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also acoustics)	acoustics
+shallow		resonance	in	seed				
+crash		onomatopoeia	in	seed				
+sour		resonance	in	seed			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+clatter		onomatopoeia	in	seed				
+feedback		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also acoustics)	acoustics
+roar		onomatopoeia	in	seed				
+played		sound_action	in	seed				
+attuned		radiation	in	seed				
+articulate		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+staccato		time_rhythm	in	seed			y | regroup: descriptor → time_rhythm	
+nasal		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+muffle		silence_absence	in	seed			y | regroup: sound_action → silence_absence	
+decay		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also time_rhythm; acoustics)	time_rhythm; acoustics
+singing		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also music)	music
+discordant		descriptor	in	seed				
+keynote		venue_space	in	seed			y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+hoarse		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+whirr		onomatopoeia	in	seed				
+rumblings		radiation	in	seed				
+jingle		onomatopoeia	in	seed				
+gurgle		onomatopoeia	in	seed				
+ticking		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also time_rhythm)	time_rhythm
+squeal		onomatopoeia	in	seed				
+tape		devices_media	in	seed			y | regroup: signal_mediation → devices_media	
+modulation		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing	
+amplify		sound_action	in	seed				
+waveform		acoustics	in	seed				
+booming		descriptor	in	seed				
+attune		radiation	in	seed				
+drip		onomatopoeia	in	seed				
+chime		onomatopoeia	in	seed				
+fluid		resonance	in	seed				
+bang		onomatopoeia	in	seed				
+boom		onomatopoeia	in	seed				
+crack		onomatopoeia	in	seed				
+contrapuntal		descriptor	in	seed				
+dull		resonance	in	seed				
+glittering		resonance	in	seed				
+chirp		onomatopoeia	in	seed				
+shout		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+metallic		resonance	in	seed				
+shimmering		resonance	in	seed				
+smooth		resonance	in	seed				
+tremolo		music	in	seed			y | regroup: music → music (also time_rhythm)	time_rhythm
+dissonance		radiation	in	seed				
+husky		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+vibrato		music	in	seed				
+consonant		descriptor	in	seed				
+glissando		music	in	seed				
+transient		acoustics	in	seed			y | regroup: acoustics → acoustics (also time_rhythm)	time_rhythm
+interval		music	in	seed				
+rich		resonance	in	seed				
+hiss		onomatopoeia	in	seed				
+chatter		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+vibrate		sound_action	in	seed				
+eardrum		body	in	seed				
+boomy		resonance	in	seed				
+gong		sound_source	in	seed			y | regroup: onomatopoeia → sound_source (also music; onomatopoeia)	music; onomatopoeia
+brittle		resonance	in	seed				
+cry		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also feeling_affect)	feeling_affect
+silenced		silence_absence	in	seed			y | regroup: sound_action → silence_absence (also noise_politics)	noise_politics
+formant		acoustics	in	seed				
+wavelength		acoustics	in	seed				
+high		resonance	in	seed				
+phonautograph	y	devices_media	in	sound root	phrase: ear phonautograph		y | regroup: signal_mediation → devices_media (also voice_speech)	voice_speech
+tune		radiation	in	seed				
+headphones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+deafening		descriptor	in	seed			y | regroup: descriptor → descriptor (also noise_politics)	noise_politics
+tick		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also time_rhythm)	time_rhythm
+dry		resonance	in	seed				
+tinny		descriptor	in	seed				
+diminuendo		music	in	seed			y | regroup: music → music (also time_rhythm)	time_rhythm
+note		music	in	seed				
+screech		onomatopoeia	in	seed				
+ping		onomatopoeia	in	seed				
+overtone		acoustics	in	seed				
+pronounce		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+racket		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also noise_politics)	noise_politics
+hush		silence_absence	in	seed			y | regroup: onomatopoeia → silence_absence	
+electroacoustic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+hushed		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+grainy		resonance	in	seed				
+oscillation		acoustics	in	seed				
+thick		resonance	in	seed				
+cadence		time_rhythm	in	seed			y | regroup: radiation → time_rhythm	
+resounded		radiation	in	seed				
+chords		music	in	seed				
+outcry		voice_speech	in	seed			y | regroup: radiation → voice_speech (also noise_politics; radiation)	noise_politics; radiation
+electro-acoustic	y	devices_media	in	sound root	phrase: electro-acoustic music		y | regroup: signal_mediation → devices_media	
+dense		resonance	in	seed				
+clap		onomatopoeia	in	seed				
+whine		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+raucous		descriptor	in	seed				
+trill		onomatopoeia	in	seed				
+soundmark		venue_space	in	seed			y | regroup: listening_situation → venue_space (also listening_mode)	listening_mode
+headphone	y	devices_media	in	sound root	phrase: headphone listening		y | regroup: signal_mediation → devices_media	
+rumour		voice_speech	in	seed			y | regroup: radiation → voice_speech (also radiation)	radiation
+reedy		descriptor	in	seed				
+ring		sound_action	in	seed				
+chorus		radiation	in	seed			y | regroup: radiation → radiation (also voice_speech)	voice_speech
+silky		resonance	in	seed				
+obedience		radiation	in	seed			y | regroup: radiation → radiation (also noise_politics)	noise_politics
+scream		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also feeling_affect)	feeling_affect
+textured		resonance	in	seed				
+sweet		resonance	in	seed			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+hears	y	sound_action	in	sound root			y	
+undertones		radiation	in	seed				
+hoot		onomatopoeia	in	seed				
+knock		onomatopoeia	in	seed				
+unison		radiation	in	seed				
+sob		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also feeling_affect; onomatopoeia)	feeling_affect; onomatopoeia
+creak		onomatopoeia	in	seed				
+crescendo		music	in	seed			y | regroup: music → music (also time_rhythm)	time_rhythm
+fundamental		acoustics	in	seed				
+harsh		descriptor	in	seed			y | regroup: descriptor → descriptor (also feeling_affect)	feeling_affect
+squeak		onomatopoeia	in	seed				
+shriek		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+attunement		radiation	in	seed				
+deep		resonance	in	seed				
+sharp		resonance	in	seed				
+obey		radiation	in	seed			y | regroup: radiation → radiation (also noise_politics)	noise_politics
+notes		music	in	seed				
+hollow		resonance	in	seed				
+overhear		sound_action	in	seed				
+clink		onomatopoeia	in	seed				
+drum		sound_source	in	seed			y | regroup: onomatopoeia → sound_source (also music)	music
+speak		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+chord		music	in	seed				
+mellow		descriptor	in	seed			y | regroup: descriptor → descriptor (also feeling_affect)	feeling_affect
+granular		resonance	in	seed				
+stammer		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+muted		silence_absence	in	seed			y | regroup: sound_action → silence_absence (also noise_politics)	noise_politics
+airy		resonance	in	seed				
+crisp		resonance	in	seed				
+chimes		radiation	in	seed				
+fanfare		radiation	in	seed				
+loudest	y	descriptor	in	sound root	phrase: loudest sounds		y	
+sing		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also music)	music
+whir		onomatopoeia	in	seed				
+peal		onomatopoeia	in	seed				
+intone		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+full		resonance	in	seed				
+calling		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+wooden		resonance	in	seed				
+thin		resonance	in	seed				
+softly		descriptor	in	seed				
+legato		time_rhythm	in	seed			y | regroup: descriptor → time_rhythm	
+edgy		resonance	in	seed				
+bray		onomatopoeia	in	seed				
+refrain		radiation	in	seed				
+toll		onomatopoeia	in	seed				
+mutter		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+guttural		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+ding		onomatopoeia	in	seed				
+howl		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also voice_speech)	voice_speech
+colorful		resonance	in	seed				
+whimper		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also feeling_affect; onomatopoeia)	feeling_affect; onomatopoeia
+velvety		resonance	in	seed				
+veiled		resonance	in	seed				
+sibilant		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+obedient		radiation	in	seed			y | regroup: radiation → radiation (also noise_politics)	noise_politics
+moan		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also feeling_affect; onomatopoeia)	feeling_affect; onomatopoeia
+grunt		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also onomatopoeia)	onomatopoeia
+croak		onomatopoeia	in	seed				
+coo		onomatopoeia	in	seed				
+bitter		resonance	in	seed			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+growl		onomatopoeia	in	seed				
+glassy		resonance	in	seed				
+electroacoustics	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+bright		resonance	in	seed				
+listeners	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+bass		music	in	seed				
+call		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+rumor		voice_speech	in	seed			y | regroup: radiation → voice_speech (also radiation)	radiation
+crystalline		resonance	in	seed				
+crunch		onomatopoeia	in	seed				
+yell		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+utter		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+clear		resonance	in	seed				
+patter		onomatopoeia	in	seed				
+piercing		descriptor	in	seed			y | regroup: descriptor → descriptor (also feeling_affect)	feeling_affect
+bark		onomatopoeia	in	seed				
+thunderous		descriptor	in	seed				
+audio-vision	y	listening_mode	in	sound root	phrase: audio-vision sound		y | regroup: listening_situation → listening_mode	
+warm		resonance	in	seed			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+louder	y	descriptor	in	sound root			y	
+clamour		onomatopoeia	in	seed				
+earphones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+plosive		voice_speech	in	seed			y | regroup: descriptor → voice_speech	
+murky		resonance	in	seed				
+auricle	y	body	in	sound root	phrase: ear auricle		y	
+spacious		resonance	in	seed				
+clanging	y	onomatopoeia	in	sound root			y	
+twitter		onomatopoeia	in	seed				
+sustain		signal_processing	in	seed			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+snap		onomatopoeia	in	seed				
+discord		radiation	in	seed				
+thud		onomatopoeia	in	seed				
+rough		resonance	in	seed				
+absurdity		radiation	in	seed				
+light		resonance	in	seed				
+aurally	y	descriptor	in	sound root			y	
+phase		acoustics	in	seed				
+voices	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+din		onomatopoeia	in	seed			y | regroup: onomatopoeia → onomatopoeia (also noise_politics)	noise_politics
+caw		onomatopoeia	in	seed				
+muddy		resonance	in	seed				
+transparent		resonance	in	seed				
+listener	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+vocal	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+tap		onomatopoeia	in	seed				
+utterance		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+flat		resonance	in	seed				
+sigh		voice_speech	in	seed			y | regroup: onomatopoeia → voice_speech (also feeling_affect; onomatopoeia)	feeling_affect; onomatopoeia
+acousmatically	y	listening_mode	in	sound root	phrase: listen acousmatically		y | regroup: listening_situation → listening_mode	
+quietly		silence_absence	in	seed			y | regroup: descriptor → silence_absence	
+fuzzy		resonance	in	seed				
+multiphonics	y	music	in	sound root	phrase: complex multiphonics		y	
+liquid		resonance	in	seed				
+stereophonic	y	devices_media	in	sound root	phrase: stereophonic sound		y | regroup: signal_mediation → devices_media	
+tympanic	y	body	in	sound root			y	
+auditor	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+sang		voice_speech	in	seed			y | regroup: sound_action → voice_speech (also music)	music
+noncochlear	y	ontology	in	sound root	phrase: noncochlear sonic		y	
+loudspeaker	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+psychoacoustics	y	acoustics	in	sound root			y	
+loudspeakers	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+reverberations	y	acoustics	in	sound root			y	
+auditoriums	y	venue_space	in	sound root			y | regroup: listening_situation → venue_space	
+bloom		resonance	in	seed				
+listens	y	sound_action	in	sound root			y	
+heavy		resonance	in	seed				
+inharmonic	y	music	in	sound root			y	
+opaque		resonance	in	seed				
+luminous		resonance	in	seed				
+schizophonic	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+absurd		radiation	in	seed				
+clamor		onomatopoeia	in	seed				
+empty		resonance	in	seed			y | regroup: resonance → resonance (also silence_absence)	silence_absence
+hard		resonance	in	seed				
+symphonic	y	music	in	sound root	phrase: symphonic music		y	
+phonetics	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+reverberance	y	acoustics	in	sound root			y	
+stutter		voice_speech	in	seed			y | regroup: sound_action → voice_speech	
+dark		resonance	in	seed				
+tight		resonance	in	seed				
+acoustemology	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode (also venue_space)	venue_space
+vocalization	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+electro-acoustical	y	devices_media	in	sound root	phrase: electro-acoustical ear		y | regroup: signal_mediation → devices_media	
+hearkening	y	sound_action	in	sound root			y	
+resonances	y	acoustics	in	sound root			y	
+bioacoustics	y	acoustics	in	sound root			y	
+saxophone	y	music	in	sound root			y	
+crackles	y	onomatopoeia	in	sound root	phrase: electrical crackles		y	
+auditorily	y	descriptor	in	sound root			y	
+loose		resonance	in	seed				
+audiology	y	body	in	sound root			y	
+wet		resonance	in	seed				
+phonography	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+auricular	y	body	in	sound root			y	
+auralization	y	signal_processing	in	sound root	phrase: auralization system		y | regroup: signal_mediation → signal_processing (also venue_space)	venue_space
+audio	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+psychoacoustic	y	acoustics	in	sound root			y	
+cool		resonance	in	seed				
+microphones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+acousticians	y	practice	in	sound root			y	
+accord		radiation	in	seed				
+voice-over	y	voice_speech	in	sound root	phrase: voice-over narration		y | regroup: signal_mediation → voice_speech (also devices_media)	devices_media
+gramophone	y	devices_media	in	sound root	phrase: gramophone film		y | regroup: signal_mediation → devices_media	
+audibility	y	descriptor	in	sound root			y	
+polyphony	y	music	in	sound root			y	
+tonalities	y	music	in	sound root			y	
+rustles	y	onomatopoeia	in	sound root	phrase: creaks rustles		y	
+vocalized	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+auditorium	y	venue_space	in	sound root			y | regroup: listening_situation → venue_space (also acoustics)	acoustics
+rhythms	y	time_rhythm	in	sound root			y | regroup: music → time_rhythm	
+drones	y	music	in	sound root			y | regroup: music → music (also time_rhythm)	time_rhythm
+radiophonic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media (also music)	music
+sonosphere	y	venue_space	in	sound root			y | regroup: listening_situation → venue_space	
+polyphonous	y	music	in	sound root			y	
+otoacoustic	y	body	in	sound root	phrase: otoacoustic emissions		y	
+earphone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+acousmatized	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+vocalizations	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+audiences	y	radiation	in	sound root			y	
+emoacoustics	y	acoustics	in	sound root			y	
+vocally	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+subvocal	y	body	in	sound root	phrase: subvocal imitation		y | regroup: body → body (also voice_speech)	voice_speech
+auditors	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+phonographs	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+photophone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+acousmatics	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+psycho-acoustic	y	acoustics	in	sound root	phrase: psycho-acoustic experiments		y	
+schizophonia	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+harmonically	y	music	in	sound root			y	
+audibly	y	descriptor	in	sound root			y	
+melodies	y	music	in	sound root			y	
+vocals	y	voice_speech	in	sound root			y | regroup: music → voice_speech (also music)	music
+resonators	y	acoustics	in	sound root			y	
+harmonies	y	music	in	sound root			y	
+cold		resonance	in	seed			y | regroup: resonance → resonance (also feeling_affect)	feeling_affect
+echoic	y	radiation	in	sound root			y	
+telephony	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media (also voice_speech)	voice_speech
+voiceless	y	silence_absence	in	sound root			y | regroup: sound_action → silence_absence (also voice_speech)	voice_speech
+acoustically	y	acoustics	in	sound root			y	
+telephonic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+voiced	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+tonally	y	music	in	sound root			y	
+phonograph	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+timbres	y	music	in	sound root			y	
+vocality	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+timbral	y	music	in	sound root			y	
+sonicity	y	ontology	in	sound root			y	
+acoustician	y	practice	in	sound root			y	
+echolocation	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode (also venue_space)	venue_space
+rhythmically	y	time_rhythm	in	sound root			y | regroup: music → time_rhythm	
+psychoacoustical	y	acoustics	in	sound root			y	
+noise-based	y	music	in	sound root			y	
+voiceovers	y	voice_speech	in	sound root			y | regroup: signal_mediation → voice_speech (also devices_media)	devices_media
+voice-like	y	voice_speech	in	sound root	phrase: voice-like qualities		y | regroup: descriptor → voice_speech	
+psycho-acoustics	y	acoustics	in	sound root			y	
+phonographies	y	devices_media	in	sound root	phrase: phonographies grooves		y | regroup: signal_mediation → devices_media	
+electro-acoustics	y	devices_media	in	sound root	phrase: engineering electro-acoustics		y | regroup: signal_mediation → devices_media	
+echopraxia	y	radiation	in	sound root			y	
+phonemes	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+harmonizing	y	radiation	in	sound root	phrase: harmonizing influence		y	
+reverberates	y	sound_action	in	sound root			y	
+voiceover	y	voice_speech	in	sound root	phrase: voiceover commentary		y | regroup: signal_mediation → voice_speech (also devices_media)	devices_media
+reverberated	y	sound_action	in	sound root	phrase: reverberated energy		y	
+hydrophones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+noise-free	y	silence_absence	in	sound root			y | regroup: descriptor → silence_absence	
+echology	y	radiation	in	sound root			y	
+antiphonal	y	music	in	sound root			y	
+resonator	y	acoustics	in	sound root			y	
+polyrhythmic	y	time_rhythm	in	sound root			y | regroup: music → time_rhythm	
+phone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+graphophone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+radiophony	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+phonic	y	sound_action	in	sound root	phrase: phonic substance		y	
+telephone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media (also voice_speech)	voice_speech
+sonically	y	descriptor	in	sound root			y	
+sonore	y	ontology	in	sound root			y	
+phonetically	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+auditoria	y	venue_space	in	sound root	phrase: auditoria acustica		y | regroup: listening_situation → venue_space	
+dodecaphonic	y	music	in	sound root	phrase: dodecaphonic system		y	
+plunderphonics	y	music	in	sound root			y	
+telephones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+listenings	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+round		resonance	in	seed				
+phonetic	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+phoneme	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+microrhythms	y	time_rhythm	in	sound root	phrase: visual microrhythms		y | regroup: music → time_rhythm	
+audiotape	y	devices_media	in	sound root	phrase: magnetic audiotape		y | regroup: signal_mediation → devices_media	
+audiophiles	y	practice	in	sound root			y	
+audio-vocal	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+phonographic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+acoustical	y	acoustics	in	sound root			y	
+tympani	y	body	in	sound root	phrase: membrana tympani		y	
+phonology	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+vocalities	y	voice_speech	in	sound root	phrase: untamed vocalities		y | regroup: sound_action → voice_speech	
+hearings	n		in	sound root			n: false root (senate hearings)	
+harmonization	y	music	in	sound root	phrase: restricted harmonization		y	
+quadraphonic	y	devices_media	in	sound root	phrase: quadraphonic space		y | regroup: signal_mediation → devices_media	
+sonoric	y	descriptor	in	sound root			y	
+sonifying	y	signal_processing	in	sound root			y | regroup: signal_mediation → signal_processing	
+reverbs	y	signal_processing	in	sound root	phrase: stitching reverbs		y | regroup: signal_mediation → signal_processing (also acoustics)	acoustics
+radiophone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+quadrophonic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+phonocentric	y	ontology	in	sound root			y | regroup: ontology → ontology (also voice_speech)	voice_speech
+noisemakers	y	sound_source	in	sound root			y | regroup: onomatopoeia → sound_source	
+hummingbirds	y	sound_source	in	sound root			y | regroup: onomatopoeia → sound_source	
+audiovision	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+audio-viewing	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+aphonic	y	voice_speech	in	sound root	phrase: aphonic poem		y | regroup: sound_action → voice_speech (also silence_absence)	silence_absence
+vocalist	y	practice	in	sound root			y | regroup: practice → practice (also voice_speech)	voice_speech
+electroacoustical	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+sonify	y	signal_processing	in	sound root			y | regroup: signal_mediation → signal_processing	
+heterophonic	y	music	in	sound root	phrase: heterotextual heterophonic		y	
+canted	n		in	sound root			n: false root	
+hydrophone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+soniferous	y	sound_source	in	sound root	phrase: soniferous garden		y | regroup: listening_situation → sound_source (also ontology)	ontology
+phony	n		in	sound root			n: false root	
+enharmonicism	y	music	in	sound root			y	
+electroacoustically	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+echoless	y	acoustics	in	sound root			y | regroup: acoustics → acoustics (also silence_absence)	silence_absence
+tympan	y	body	in	sound root			y	
+audiovisual	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+symphonies	y	music	in	sound root			y	
+gramophones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+audiovisuality	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+hummed	y	sound_action	in	sound root			y | regroup: sound_action → sound_action (also voice_speech)	voice_speech
+harmonium	y	music	in	sound root			y	
+echolocate	y	listening_mode	in	sound root	phrase: bats echolocate		y | regroup: listening_situation → listening_mode	
+whispered	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+hearer	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+phonation	y	body	in	sound root			y | regroup: body → body (also voice_speech)	voice_speech
+buzzer	y	sound_source	in	sound root			y | regroup: onomatopoeia → sound_source (also devices_media)	devices_media
+phonometer	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+chants	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech (also music)	music
+harmonica	y	music	in	sound root	phrase: glass harmonica		y	
+enharmonic	y	music	in	sound root			y	
+auditive	y	descriptor	in	sound root			y	
+saxophones	y	music	in	sound root			y	
+panacoustic	y	noise_politics	in	sound root	phrase: panacoustic empire		y | regroup: listening_situation → noise_politics (also listening_mode)	listening_mode
+non-cochlearity	y	ontology	in	sound root			y	
+echos	y	radiation	in	sound root			y	
+echoically	y	radiation	in	sound root	phrase: speaking echoically		y	
+phonautograms	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+atonality	y	music	in	sound root			y	
+polyphonies	y	music	in	sound root			y	
+buzzes	y	onomatopoeia	in	sound root			y	
+vocalic	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+optophonique	y	devices_media	in	sound root	phrase: piano optophonique		y | regroup: signal_mediation → devices_media	
+chanted	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech (also music)	music
+voice-leading	y	music	in	sound root			y	
+phonemic	y	voice_speech	in	sound root	phrase: phonemic objects		y | regroup: sound_action → voice_speech	
+vocalisations	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+univocally	n		in	sound root			n: false root	
+unequivocal	n		in	sound root			n: false root	
+sonospheric	y	venue_space	in	sound root	phrase: sonospheric alliance		y | regroup: listening_situation → venue_space	
+rhythmicity	y	time_rhythm	in	sound root			y | regroup: music → time_rhythm	
+radiophonics	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+preverbal	y	voice_speech	in	sound root	phrase: preverbal mammals		y | regroup: sound_action → voice_speech	
+phoneticians	y	practice	in	sound root			y | regroup: practice → practice (also voice_speech)	voice_speech
+noiseuse	n		in	sound root			n: false root (La Belle Noiseuse)	
+noise-sounds	y	onomatopoeia	in	sound root			y	
+megaphones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media (also noise_politics)	noise_politics
+humour	n		in	sound root			n: false root	
+humaine	n		in	sound root			n: false root	
+humain	n		in	sound root			n: false root	
+hearst	n		in	sound root			n: name	
+hearsay	y	voice_speech	in	sound root			y | regroup: radiation → voice_speech (also radiation)	radiation
+harmonia	y	music	in	sound root	phrase: harmonia mundi		y	
+equivocally	n		in	sound root			n: false root	
+chantent	n		in	sound root			n: French	
+chante	n		in	sound root			n: French	
+cant	n		in	sound root			n: damage (signi-cant)	
+buzzed	y	onomatopoeia	in	sound root			y	
+auditory-visual	y	listening_mode	in	sound root	phrase: auditory-visual speech		y | regroup: listening_situation → listening_mode	
+audiophonic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+audion	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+audi	n		in	sound root			n: damage	
+antiphony	y	music	in	sound root			y	
+acoustiques	n		in	sound root			n: French	
+smartphone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+melodically	y	music	in	sound root			y	
+hearers	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+auditing	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+microphonic	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+vibraphone	y	music	in	sound root			y	
+phonophobia	y	body	in	sound root			y | regroup: body → body (also feeling_affect)	feeling_affect
+noiseless	y	silence_absence	in	sound root			y | regroup: descriptor → silence_absence	
+vocalizing	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+hums	y	onomatopoeia	in	sound root			y	
+melodrama	y	music	in	sound root			y | regroup: music → music (also feeling_affect)	feeling_affect
+megaphone	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media (also noise_politics)	noise_politics
+harmonized	y	music	in	sound root			y	
+phonocentrism	y	ontology	in	sound root			y | regroup: ontology → ontology (also voice_speech)	voice_speech
+audio-visual	y	listening_mode	in	sound root			y | regroup: listening_situation → listening_mode	
+xylophone	y	music	in	sound root			y	
+harmoniously	y	music	in	sound root			y	
+echo-chamber	y	venue_space	in	sound root	phrase: echo-chamber thesis		y | regroup: listening_situation → venue_space	
+unequivocally	n		in	sound root			n: false root	
+signal-to-noise	y	signal_processing	in	sound root	phrase: signal-to-noise ratio		y | regroup: signal_mediation → signal_processing	
+phones	y	devices_media	in	sound root			y | regroup: signal_mediation → devices_media	
+sonics	y	ontology	in	sound root			y	
+harmonie	n		in	sound root			n: German	
+melodramatic	y	music	in	sound root			y | regroup: music → music (also feeling_affect)	feeling_affect
+murmured	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech (also onomatopoeia)	onomatopoeia
+rhythmical	y	time_rhythm	in	sound root			y | regroup: music → time_rhythm	
+alphonse	n		in	sound root			n: name	
+phonological	y	voice_speech	in	sound root			y | regroup: sound_action → voice_speech	
+equivocal	y	ontology	in	sound root			y | regroup: non-sonic (material) → ontology (also voice_speech). Justin: Deleuze, \"one voice of being that resounds in this heterogeneous, equivocal multitude\"; pairs with univocal	voice_speech
+sonores	y	ontology	in	sound root			y	
+univocal	y	listening_mode	in	sound root			y | regroup: non-sonic (material) → listening_mode (also voice_speech; ontology). Justin: Bonnet, The Order of Sounds: \"this coupling is not univocal\"	voice_speech; ontology
+sound-event		ontology	in	seed				
+sound-events		ontology	in	seed				
+sound-in-itself		ontology	in	seed				
+sound-object		ontology	in	seed				
+sound-objects		ontology	in	seed				
+composer		practice	in	seed				
+dubbing		practice	in	seed				
+editing	y	practice	out				y | regroup: practice → practice (also time_rhythm)	time_rhythm
+editor	y	practice	out				y	
+editors	y	practice	out				y	
+ethnomusicologist		practice	in	seed				
+ethnomusicologists		practice	in	seed				
+foley		practice	in	seed				
+mastering		practice	in	seed				
+mixer		practice	in	seed				
+musician		practice	in	seed				
+performer		practice	in	seed				
+performers		practice	in	seed				
+re-recording		practice	in	seed				
+accompaniments	y	music	in	near sound talk			y	
+add-on	n		in	near sound talk			n: plain word	
+aerodynamic	n		in	near sound talk			n: plain word	
+alleviate	n		in	near sound talk			n: plain word	
+appreciative	n		in	near sound talk			n: plain word	
+barking	y	onomatopoeia	in	near sound talk			y	
+bastion	n		in	near sound talk			n: plain word	
+beeps	y	onomatopoeia	in	near sound talk			y	
+beguiling	n		in	near sound talk			n: plain word	
+bowling	n		in	near sound talk			n: plain word	
+broadband	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+busiest	n		in	near sound talk			n: plain word	
+cartridge	y	devices_media	in	near sound talk			y | regroup: signal_mediation → devices_media	
+cavities	y	acoustics	in	near sound talk			y	
+concertgoers	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+confounding	n		in	near sound talk			n: plain word	
+connote	n		in	near sound talk			n: plain word	
+crept	n		in	near sound talk			n: plain word	
+crystallizes	y	resonance	in	near sound talk			y	
+cupped	y	body	in	near sound talk			y	
+damping	y	acoustics	in	near sound talk			y	
+delineates	n		in	near sound talk			n: plain word	
+descriptor	n		in	near sound talk			n: plain word	
+dissimilarity	n		in	near sound talk			n: plain word	
+ecology	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space (also sound_source)	sound_source
+emitting	y	radiation	in	near sound talk			y	
+enhancing	n		in	near sound talk			n: plain word	
+epitomized	n		in	near sound talk			n: plain word	
+equaled	n		in	near sound talk			n: plain word	
+equating	n		in	near sound talk			n: plain word	
+eroticized	n		in	near sound talk			n: plain word	
+erupting	y	radiation	in	near sound talk			y	
+ethno	n		in	near sound talk			n: damage	
+exaggerates	n		in	near sound talk			n: plain word	
+experimentalists	y	practice	in	near sound talk			y	
+flutes	y	music	in	near sound talk			y	
+fosters	n		in	near sound talk			n: plain word	
+granularity	y	resonance	in	near sound talk			y	
+gunshots	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+hallucinated	y	listening_mode	in	near sound talk			y | regroup: listening_situation → listening_mode	
+humpback	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+integers	n		in	near sound talk			n: plain word	
+interaural	y	body	in	near sound talk			y	
+interfering	y	acoustics	in	near sound talk			y	
+interweave	y	radiation	in	near sound talk			y	
+ities	n		in	near sound talk			n: damage	
+jackhammer	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+lamentations	y	voice_speech	in	near sound talk			y | regroup: sound_action → voice_speech (also feeling_affect)	feeling_affect
+lexis	n		in	near sound talk			n: plain word	
+low-pitched	y	descriptor	in	near sound talk			y	
+macrocosmic	n		in	near sound talk			n: plain word	
+merges	n		in	near sound talk			n: plain word	
+minimized	n		in	near sound talk			n: plain word	
+nontechnical	n		in	near sound talk			n: plain word	
+nuisances	y	noise_politics	in	near sound talk			y | regroup: listening_situation → noise_politics	
+oboe	y	music	in	near sound talk			y	
+off-stage	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space	
+outperforms	n		in	near sound talk			n: plain word	
+parses	n		in	near sound talk			n: plain word	
+peals	y	onomatopoeia	in	near sound talk			y	
+predated	n		in	near sound talk			n: plain word	
+preeminence	n		in	near sound talk			n: plain word	
+propagates	y	acoustics	in	near sound talk			y	
+psychophysics	y	acoustics	in	near sound talk			y	
+re-emergence	n		in	near sound talk			n: plain word	
+redesign	n		in	near sound talk			n: plain word	
+reexamined	n		in	near sound talk			n: plain word	
+sacrosanct	n		in	near sound talk			n: plain word	
+saws	y	sound_source	in	near sound talk			y | regroup: onomatopoeia → sound_source	
+scintillating	y	resonance	in	near sound talk			y	
+segmenting	n		in	near sound talk			n: plain word	
+semiology	n		in	near sound talk			n: plain word	
+semiotician	n		in	near sound talk			n: plain word	
+spatialize	y	venue_space	in	near sound talk			y | regroup: listening_situation → venue_space (also signal_processing)	signal_processing
+squealing	y	onomatopoeia	in	near sound talk			y	
+steady-state	y	time_rhythm	in	near sound talk			y | regroup: acoustics → time_rhythm	
+subcategory	n		in	near sound talk			n: plain word	
+synchronizing	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing (also time_rhythm)	time_rhythm
+temporalized	y	time_rhythm	in	near sound talk			y | regroup: ontology → time_rhythm	
+tia	n		in	near sound talk			n: damage	
+wartime	n		in	near sound talk			n: plain word	
+weighting	y	signal_processing	in	near sound talk			y | regroup: signal_mediation → signal_processing	
+eerie		feeling_affect	out	feeling near sound talk (lift 2.43)			y: a feeling word the books use near sound (lift 2.43, 23 uses in 14 books)	
+eerily		feeling_affect	out	feeling near sound talk (lift 1.91)			y: a feeling word the books use near sound (lift 1.91, 8 uses in 7 books)	
+ghostly		feeling_affect	out	feeling near sound talk (lift 2.22)			y: a feeling word the books use near sound (lift 2.22, 58 uses in 22 books)	
+haunting		feeling_affect	out	feeling near sound talk (lift 1.76)			y: a feeling word the books use near sound (lift 1.76, 50 uses in 24 books)	
+haunted		feeling_affect	out	feeling near sound talk (lift 1.71)			y: a feeling word the books use near sound (lift 1.71, 83 uses in 30 books)	
+plaintive		feeling_affect	out	feeling near sound talk (lift 2.65)			y: a feeling word the books use near sound (lift 2.65, 14 uses in 8 books)	
+mournful		feeling_affect	out	feeling near sound talk (lift 2.34)			y: a feeling word the books use near sound (lift 2.34, 6 uses in 6 books)	
+disturbing		feeling_affect	out	feeling near sound talk (lift 1.92)			y: a feeling word the books use near sound (lift 1.92, 130 uses in 36 books)	
+disturbance		noise_politics	out	feeling near sound talk (lift 1.94)			y: a feeling word the books use near sound (lift 1.94, 144 uses in 29 books)	feeling_affect
+unsettle		feeling_affect	out	feeling near sound talk (lift 1.57)			y: a feeling word the books use near sound (lift 1.57, 18 uses in 12 books)	
+affecting		feeling_affect	out	feeling near sound talk (lift 2.08)			y: a feeling word the books use near sound (lift 2.08, 62 uses in 27 books)	
+affects		feeling_affect	out	feeling near sound talk (lift 1.77)			y: a feeling word the books use near sound (lift 1.77, 237 uses in 51 books)	
+affective		feeling_affect	out	feeling near sound talk (lift 1.61)			y: a feeling word the books use near sound (lift 1.61, 703 uses in 43 books)	
+emotive		feeling_affect	out	feeling near sound talk (lift 1.95)			y: a feeling word the books use near sound (lift 1.95, 17 uses in 11 books)	
+empathic		feeling_affect	out	feeling near sound talk (lift 2.86)			y: a feeling word the books use near sound (lift 2.86, 17 uses in 8 books)	
+empathetic		feeling_affect	out	feeling near sound talk (lift 2.69)			y: a feeling word the books use near sound (lift 2.69, 16 uses in 7 books)	
+atmospheric		venue_space	out	feeling near sound talk (lift 2.05)			y: a feeling word the books use near sound (lift 2.05, 66 uses in 20 books)	feeling_affect
+nostalgia		feeling_affect	out	feeling near sound talk (lift 1.76)			y: a feeling word the books use near sound (lift 1.76, 67 uses in 24 books)	
+scary		feeling_affect	out	feeling near sound talk (lift 2.07)			y: a feeling word the books use near sound (lift 2.07, 13 uses in 9 books)	
+spooky		feeling_affect	out	feeling near sound talk (lift 1.91)			y: a feeling word the books use near sound (lift 1.91, 8 uses in 4 books)	
+creeps		feeling_affect	out	feeling near sound talk (lift 2.1)			y: a feeling word the books use near sound (lift 2.1, 7 uses in 7 books)	
+spellbound		feeling_affect	out	feeling near sound talk (lift 1.8)			y: a feeling word the books use near sound (lift 1.8, 12 uses in 9 books)	
+stirrings		feeling_affect	out	feeling near sound talk (lift 1.91)			y: a feeling word the books use near sound (lift 1.91, 8 uses in 6 books)	
+captivating		feeling_affect	out	feeling near sound talk (lift 1.62)			y: a feeling word the books use near sound (lift 1.62, 10 uses in 8 books)	
+poignance		feeling_affect	out	feeling near sound talk (lift 1.67)			y: a feeling word the books use near sound (lift 1.67, 6 uses in 2 books)	
+tenderly		feeling_affect	out	feeling near sound talk (lift 1.5)			y: a feeling word the books use near sound (lift 1.5, 11 uses in 8 books)	
+uncannily		feeling_affect	out	feeling near sound talk (lift 1.5)			y: a feeling word the books use near sound (lift 1.5, 15 uses in 11 books)	
+caressing		feeling_affect	out	feeling near sound talk (lift 1.5)			y: a feeling word the books use near sound (lift 1.5, 23 uses in 10 books)	
+reassured		feeling_affect	out	feeling near sound talk (lift 1.59)			y: a feeling word the books use near sound (lift 1.59, 14 uses in 6 books)	
+bothered		feeling_affect	out	feeling near sound talk (lift 1.78)			y: a feeling word the books use near sound (lift 1.78, 19 uses in 9 books)	
+alarming		feeling_affect	out	feeling near sound talk (lift 1.93)			y: a feeling word the books use near sound (lift 1.93, 11 uses in 8 books)	
+menace		feeling_affect	out	feeling near sound talk (lift 1.5)			y: a feeling word the books use near sound (lift 1.5, 27 uses in 10 books)	
+subliminal		listening_mode	out	feeling near sound talk (lift 1.7)			y: a feeling word the books use near sound (lift 1.7, 27 uses in 12 books)	feeling_affect
+subliminally		listening_mode	out	feeling near sound talk (lift 1.69)			y: a feeling word the books use near sound (lift 1.69, 13 uses in 7 books)	feeling_affect
+immerse		listening_mode	out	feeling near sound talk (lift 2.38)			y: a feeling word the books use near sound (lift 2.38, 21 uses in 13 books)	feeling_affect
+immersive		listening_mode	out	feeling near sound talk (lift 1.89)			y: a feeling word the books use near sound (lift 1.89, 75 uses in 19 books)	feeling_affect
+immersed		listening_mode	out	feeling near sound talk (lift 1.55)			y: a feeling word the books use near sound (lift 1.55, 88 uses in 33 books)	feeling_affect
+envelopment		venue_space	out	feeling near sound talk (lift 2.42)			y: a feeling word the books use near sound (lift 2.42, 38 uses in 5 books)	feeling_affect
+envelop		venue_space	out	feeling near sound talk (lift 1.74)			y: a feeling word the books use near sound (lift 1.74, 16 uses in 10 books)	feeling_affect
+jarring		feeling_affect	out	feeling near sound talk (lift 1.59)			y: a feeling word the books use near sound (lift 1.59, 14 uses in 10 books)	
+relaxed		feeling_affect	out	feeling near sound talk (lift 1.5)			y: a feeling word the books use near sound (lift 1.5, 59 uses in 20 books)	
+cooing		onomatopoeia	out	added by hand			y: added 3 Dec so the sound of coo is in the space (the library's only coo is OCR debris / Barbara Bray)	
+braying		onomatopoeia	out	added by hand			y: added 3 Dec so the sound of bray is in the space (the library's only Bray is OCR debris / Barbara Bray)	

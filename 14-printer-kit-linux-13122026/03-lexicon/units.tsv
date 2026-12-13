@@ -1,0 +1,1250 @@
+word	freq	syllables	morphemes	phonemes	phoneme_source	attention
+acousmatic	214	a·cous·ma·tic	acous mat +ic	AE1 K AW1 S M AE1 T IH1 K	rules	0.62
+audible	741	au·di·ble	aud +ible	AO1 D IH1 B AH0 L	rules	0.81
+loudness	308	loud·ness	loud +ness	L AW1 D N EH1 S	rules	0.62
+murmur	66	mur·mur	murmur	M ER1 M ER1	rules	
+loud	384	loud	loud	L AW1 D	rules	-0.43
+timbre	635	timbre	timbre	T IH1 M B R EH1	rules	-0.66
+reverb	136	re·verb	re+ verb	R EH1 V ER0 B	rules	
+hear	2297	hear	hear	HH IY1 R	rules	0.61
+rustling	45	rust·ling	rustl +ing	R AH1 S T L IH1 NG	rules	
+harmonic	510	har·mo·nic	harmon +ic	HH AA1 R M AA1 N IH1 K	rules	-0.75
+listening	4114	lis·te·ning	listen +ing	L IH1 S T EH1 N IH1 NG	rules	2.62
+whispering	46	whis·pe·ring	whisp +er +ing	W IH1 S P ER0 IH1 NG	rules	
+sonorous	449	so·no·rous	sonor +ous	S AA1 N AO1 R AW1 S	rules	2.15
+hearing	2395	hea·ring	hear +ing	HH IY1 R IH1 NG	rules	0.92
+echo	1431	e·cho	echo	EH1 CH AA1	rules	1.91
+crackling	25	crac·kling	crackl +ing	K R AE1 K L IH1 NG	rules	
+noise	2945	noise	noise	N OY1 S	rules	0.39
+echoes	474	e·choes	echo e +s	EH1 CH AA1 EH1 S	rules	0.13
+harmonics	131	har·mo·nics	harmon +ics	HH AA1 R M AA1 N IH1 K S	rules	0.13
+heard	1587	heard	hear d	HH IY1 R D	rules	1.13
+reverberant	118	re·ver·be·rant	re+ verb +er +ant	R EH1 V ER0 B ER0 AE1 N T	rules	
+cacophony	43	ca·co·pho·ny	caco +phony	K AE1 K AA1 F AA1 N IY0	rules	
+audile	174	au·dile	audi +le	AO1 D AY1 L	rules	1.33
+listened	195	lis·te·ned	listen +ed	L IH1 S T EH1 N EH1 D	rules	
+listen	798	lis·ten	listen	L IH1 S T EH1 N	rules	0.43
+inaudible	147	i·nau·di·ble	in+ aud +ible	IH1 N AO1 D IH1 B AH0 L	rules	1.04
+cochlear	31	coch·lear	co+ chl ear	K AA1 CH L IY1 R	rules	1.73
+noises	499	noi·ses	nois +es	N OY1 S S	rules	1.14
+acoustic	3338	a·cous·tic	acoust +ic	AE1 K AW1 S T IH1 K	rules	2.46
+reverberation	1164	re·ver·be·ra·tion	re+ verb +er +ation	R EH1 V ER0 B ER0 AE1 SH AH0 N	rules	-0.11
+voice	3189	voice	voic e	V OY1 K	rules	-0.54
+sonic	2640	so·nic	son +ic	S AA1 N IH1 K	rules	1.69
+reverberating	33	re·ver·be·ra·ting	re+ verber at +ing	R EH1 V ER0 B ER0 AE1 T IH1 NG	rules	
+drone	122	drone	drone	D R OW1 N	rules	
+whisper	90	whis·per	whisp +er	W IH1 S P ER0	rules	
+atonal	42	a·to·nal	a ton +al	AE1 T AA1 N AE1 L	rules	
+polyphonic	40	po·ly·pho·nic	poly+ phon +ic	P AA1 L IY0 F AA1 N IH1 K	rules	
+resonance	674	re·so·nance	re+ son +ance	R EH1 S AA1 N AE1 N S EH1	rules	3.0
+auditory	2399	au·di·to·ry	audi tor +y	AO1 D IH1 T AO1 R IY0	rules	1.15
+aural	1720	au·ral	aur +al	AO1 R AE1 L	rules	1.02
+rhythm	749	rhythm	rhythm	R HH IY0 TH M	rules	-0.86
+audition	416	au·di·tion	audi +tion	AO1 D IH1 SH AH0 N	rules	0.62
+sonification	36	so·ni·fi·ca·tion	soni f +ic +ation	S AA1 N IH1 F IH1 K AE1 SH AH0 N	rules	
+cacophonous	17	ca·co·pho·nous	caco phon +ous	K AE1 K AA1 F AA1 N AW1 S	rules	
+clang	9	clang	clang	K L AE1 NG	rules	
+buzzing	35	buz·zing	buzz +ing	B AH1 Z IH1 NG	rules	
+humming	49	hum·ming	hum m +ing	HH AH1 M IH1 NG	rules	
+resonating	63	re·so·na·ting	re+ sonat +ing	R EH1 S AA1 N AE1 T IH1 NG	rules	
+microphone	494	mi·cro·phone	micro+ phon e	M IH1 K R AA1 F OW1 N	rules	
+melody	344	me·lo·dy	melod +y	M EH1 L AA1 D IY0	rules	-1.32
+acousticians	97	a·cous·ti·cians	acoust ician +s	AE1 K AW1 S T IH1 S IH1 AE1 N S	rules	
+flutter	72	flut·ter	flutt +er	F L AH1 T ER0	rules	
+acoustics	1569	a·cous·tics	acoust +ics	AE1 K AW1 S T IH1 K S	rules	1.63
+tonal	249	to·nal	ton +al	T AA1 N AE1 L	rules	-1.03
+resonate	107	re·so·nate	re+ sonate	R EH1 S AA1 N EY1 T	rules	
+echoing	209	e·choing	echo +ing	EH1 CH OY1 NG	rules	
+murmuring	40	mur·mu·ring	murmur +ing	M ER1 M ER1 IH1 NG	rules	
+noisy	190	noi·sy	nois +y	N OY1 S IY0	rules	0.43
+muffled	50	muf·fled	muffl +ed	M AH1 F L EH1 D	rules	
+hum	85	hum	hum	HH AH1 M	rules	
+cochlea	82	coch·lea	co+ chlea	K AA1 CH L IY1	rules	
+sonority	86	so·no·ri·ty	sonor +ity	S AA1 N AO1 R IH1 T IY0	rules	
+resonant	202	re·so·nant	re+ son +ant	R EH1 S AA1 N AE1 N T	rules	
+crackle	7	crac·kle	crack +le	K R AE1 K AH0 L	rules	
+murmurs	28	mur·murs	murmur +s	M ER1 M ER1 S	rules	
+rhythmic	444	rhyth·mic	rhythm +ic	R HH IY0 TH M IH1 K	rules	-0.43
+reverberate	32	re·ver·be·rate	re+ verber ate	R EH1 V ER0 B ER0 EY1 T	rules	
+rustle	11	rust·le	rust +le	R AH1 S T AH0 L	rules	
+melodic	263	me·lo·dic	melod +ic	M EH1 L AA1 D IH1 K	rules	0.11
+whispers	35	whis·pers	whisp +ers	W IH1 S P ER0 S	rules	
+tympanum	36	tym·pa·num	tympan um	T IY0 M P AE1 N AH1 M	rules	
+harmonious	65	har·mo·ni·ous	harmon +ious	HH AA1 R M AA1 N IH1 AW1 S	rules	
+acoustician	18	a·cous·ti·cian	acoust ician	AE1 K AW1 S T IH1 S IH1 AE1 N	rules	
+echoed	90	e·choed	echo +ed	EH1 CH AA1 EH1 D	rules	
+loudly	44	loud·ly	loud +ly	L AW1 D L IY0	rules	
+resonated	12	re·so·na·ted	re+ sonat +ed	R EH1 S AA1 N AE1 T EH1 D	rules	
+audit	5	au·dit	audi t	AO1 D IH1 T	rules	
+aurality	90	au·ra·li·ty	aur +al +ity	AO1 R AE1 L IH1 T IY0	rules	
+vibration	397	vi·bra·tion	vibr +ation	V IH1 B R AE1 SH AH0 N	rules	0.57
+tonality	99	to·na·li·ty	ton +al +ity	T AA1 N AE1 L IH1 T IY0	rules	
+harmony	470	har·mo·ny	harmon +y	HH AA1 R M AA1 N IY0	rules	-0.49
+chanting	39	chan·ting	chant +ing	CH AE1 N T IH1 NG	rules	
+audience	1068	au·dience	audi +ence	AO1 D IH1 EH1 N S EH1	rules	-0.11
+chant	64	chant	chant	CH AE1 N T	rules	
+acousmetre	17	a·cous·metre	acous metre	AE1 K AW1 S M EH1 T R EH1	rules	
+amplified	133	am·pli·fied	amplifi +ed	AE1 M P L IH1 F IH1 EH1 D	rules	
+buzz	28	buzz	buzz	B AH1 Z	rules	
+melodious	9	me·lo·di·ous	melod +ious	M EH1 L AA1 D IH1 AW1 S	rules	
+voicing	29	voi·cing	voic +ing	V OY1 S IH1 NG	rules	
+shrill	37	shrill	shrill	SH R IH1 L	rules	
+vibrations	404	vi·bra·tions	vibr +ations	V IH1 B R AE1 SH AH0 N S	rules	0.82
+monophonic	27	mo·no·pho·nic	mono+ phon +ic	M AA1 N AA1 F AA1 N IH1 K	rules	
+tones	360	tones	ton e +s	T OW1 N S	rules	-0.43
+pitch	1273	pitch	pitch	P IH1 CH	rules	-1.03
+droning	17	dro·ning	dron +ing	D R AA1 N IH1 NG	rules	
+envelope	166	en·ve·lope	en+ velope	EH1 N V EH1 L OW1 P	rules	
+recording	1998	re·cor·ding	re+ co+ rding	R EH1 K AO1 R D IH1 NG	rules	-2.69
+partials	89	par·tials	parti +al +s	P AA1 R T IH1 AE1 L S	rules	
+vibrating	188	vi·bra·ting	vibrat +ing	V IH1 B R AE1 T IH1 NG	rules	
+treble	18	tre·ble	treb +le	T R EH1 B AH0 L	rules	
+resonates	94	re·so·nates	re+ sonate +s	R EH1 S AA1 N EY1 T S	rules	1.04
+sonorities	35	so·no·ri·ties	sonor +ities	S AA1 N AO1 R IH1 T IH1 EH1 S	rules	
+disharmony	10	di·shar·mo·ny	dis+ harmon +y	D IH1 SH AA1 R M AA1 N IY0	rules	
+vocalize	13	vo·ca·lize	voc +al +ize	V AA1 K AE1 L AY1 Z	rules	
+homophonic	20	ho·mo·pho·nic	homo+ phon +ic	HH AA1 M AA1 F AA1 N IH1 K	rules	
+foley	89	fo·le·y	fole +y	F AA1 L EH1 IY0	rules	
+silence	1291	si·lence	sil +ence	S IH1 L EH1 N S EH1	rules	2.91
+frequency	1208	freq·uen·cy	frequenc +y	F R EH1 K W EH1 N S IY0	rules	-0.25
+harmonize	15	har·mo·nize	harmon +ize	HH AA1 R M AA1 N AY1 Z	rules	
+resounds	27	re·sounds	re+ sound +s	R EH1 S AW1 N D S	rules	
+ears	708	ears	ear +s	IY1 R S	rules	0.31
+spectrum	322	spec·trum	spectrum	S P EH1 K T R AH1 M	rules	0.78
+hissing	17	his·sing	hiss +ing	HH IH1 S IH1 NG	rules	
+frequencies	796	freq·uen·cies	frequenci +es	F R EH1 K W EH1 N S IH1 EH1 S	rules	0.78
+mixers	18	mi·xers	mix +ers	M IH1 K S ER0 S	rules	
+sounds	7679	sounds	sound +s	S AW1 N D S	rules	4.16
+composers	355	com·po·sers	co+ mpos +ers	K AA1 M P AA1 S ER0 S	rules	-0.13
+soundscape	1568	sounds·cape	sound +scape	S AW1 N D S K EY1 P	rules	1.88
+signal	763	si·gnal	sign +al	S IH1 G N AE1 L	rules	0.5
+babble	17	bab·ble	babb +le	B AE1 B AH0 L	rules	
+tuned	79	tu·ned	tun +ed	T AH1 N EH1 D	rules	
+slam	22	slam	slam	S L AE1 M	rules	
+resounding	62	re·soun·ding	re+ sound +ing	R EH1 S AW1 N D IH1 NG	rules	
+swish	7	swish	swish	S W IH1 SH	rules	
+ringing	98	rin·ging	ring +ing	R IH1 NG IH1 NG	rules	
+decibels	79	de·ci·bels	de+ cibel +s	D EH1 S IH1 B EH1 L S	rules	
+click	75	click	click	K L IH1 K	rules	
+splash	30	splash	splash	S P L AE1 SH	rules	
+non-cochlear	64	non·coch·lear	non co+ chl ear	N AA1 N K AA1 CH L IY1 R	rules	
+overtones	65	o·ver·tones	over+ ton e +s	AA1 V ER0 T OW1 N S	rules	
+soundscapes	581	sounds·capes	sound +scape +s	S AW1 N D S K EY1 P S	rules	
+resound	39	re·sound	re+ sound	R EH1 S AW1 N D	rules	
+rumble	32	rum·ble	rumb +le	R AH1 M B AH0 L	rules	
+spectral	369	spec·tral	spectr +al	S P EH1 K T R AE1 L	rules	1.68
+strident	16	stri·dent	strid +ent	S T R IH1 D EH1 N T	rules	
+delay	256	de·la·y	dela +y	D EH1 L EY1	rules	
+sounding	366	soun·ding	sound +ing	S AW1 N D IH1 NG	rules	-0.74
+tone	800	tone	ton e	T OW1 N	rules	0.68
+musicians	549	mu·si·cians	musician +s	M AH1 S IH1 S IH1 AE1 N S	rules	
+rattle	40	ratt·le	ratt +le	R AE1 T AH0 L	rules	
+recordists	10	re·cor·dists	re+ co+ rdist +s	R EH1 K AO1 R D IH1 S T S	rules	
+pop	104	pop	pop	P AA1 P	rules	
+hertz	43	hertz	hertz	HH ER0 T Z	rules	
+record	761	re·cord	re+ cord	R EH1 K AO1 R D	rules	
+ear	1683	ear	ear	IY1 R	rules	1.0
+amplitude	427	am·pli·tude	amplitude	AE1 M P L IH1 T UW1 D	rules	-0.43
+dissonant	63	dis·so·nant	dis+ son +ant	D IH1 S AA1 N AE1 N T	rules	
+sound	23925	sound	sound	S AW1 N D	rules	4.6
+dynamics	403	dy·na·mics	dynam +ics	D IY0 N AE1 M IH1 K S	rules	1.64
+thump	7	thump	t hum p	TH AH1 M P	rules	
+thunder	163	thun·der	thund +er	TH AH1 N D ER0	rules	0.43
+silent	779	si·lent	sil +ent	S IH1 L EH1 N T	rules	0.27
+quiet	370	quiet	quiet	K W IH1 EH1 T	rules	
+soft	241	soft	soft	S AA1 F T	rules	0.91
+decibel	31	de·ci·bel	de+ cibel	D EH1 S IH1 B EH1 L	rules	
+rumbling	23	rum·bling	rumbl +ing	R AH1 M B L IH1 NG	rules	
+consonance	99	con·so·nance	co+ nson +ance	K AA1 N S AA1 N AE1 N S EH1	rules	
+slap	18	slap	slap	S L AE1 P	rules	
+faint	161	faint	faint	F EY1 N T	rules	
+low	796	low	low	L OW1	rules	-0.13
+tinkling	10	tin·kling	tinkl +ing	T IH1 N K L IH1 NG	rules	
+playing	708	pla·ying	pla +y +ing	P L EY1 IH1 NG	rules	-0.43
+percussive	58	per·cus·sive	percuss +ive	P ER0 K AH1 S AY1 V	rules	
+re-recording	28	re·re·cor·ding	re re+ co+ rding	R ER0 EH1 K AO1 R D IH1 NG	rules	
+attack	324	at·tack	attack	AE1 T AE1 K	rules	
+composer	458	com·po·ser	co+ mpos +er	K AA1 M P AA1 S ER0	rules	-0.08
+attuned	81	at·tu·ned	attun +ed	AE1 T AH1 N EH1 D	rules	
+crash	34	crash	crash	K R AE1 SH	rules	
+sour	36	sour	sour	S AW1 R	rules	
+feedback	194	feed·back	feedback	F IY1 D B AE1 K	rules	
+distortion	158	dis·tor·tion	dis+ tor +tion	D IH1 S T AO1 R SH AH0 N	rules	
+clatter	19	clat·ter	clatt +er	K L AE1 T ER0	rules	
+roar	84	roar	roar	R AA1 AA1 R	rules	
+played	591	pla·yed	pla +y +ed	P L EY1 EH1 D	rules	-0.91
+decay	212	de·ca·y	deca +y	D EH1 K EY1	rules	
+staccato	29	stac·ca·to	staccato	S T AE1 K K AE1 T AA1	rules	
+articulate	198	ar·ti·cu·late	articulate	AA1 R T IH1 K AH1 L EY1 T	rules	
+muffle	4	muf·fle	muff +le	M AH1 F AH0 L	rules	
+singing	460	sin·ging	sing +ing	S IH1 NG IH1 NG	rules	
+discordant	27	dis·cor·dant	dis+ co+ rdant	D IH1 S K AO1 R D AE1 N T	rules	
+keynote	15	key·note	keynote	K EH1 IY0 N OW1 T	rules	
+hoarse	12	hoarse	hoarse	HH AA1 AA1 R S EH1	rules	
+ticking	35	tic·king	tick +ing	T IH1 K IH1 NG	rules	
+whirr	5	whirr	whirr	W ER1	rules	
+rumblings	5	rum·blings	rumbl +ings	R AH1 M B L IH1 NG S	rules	
+jingle	7	jin·gle	jing +le	JH IH1 NG AH0 L	rules	
+gurgle	5	gur·gle	gurg +le	G ER1 G AH0 L	rules	
+mixer	39	mi·xer	mix +er	M IH1 K S ER0	rules	
+musician	218	mu·si·cian	musician	M AH1 S IH1 S IH1 AE1 N	rules	
+nasal	29	na·sal	nas +al	N AE1 S AE1 L	rules	
+tape	435	tape	tape	T EY1 P	rules	0.35
+squeal	7	squeal	sque +al	S K W IY1 L	rules	
+amplify	74	am·pli·fy	amplif +y	AE1 M P L IH1 F IY0	rules	
+modulation	134	mo·du·la·tion	modul +ation	M AA1 D AH1 L AE1 SH AH0 N	rules	
+booming	14	boo·ming	boom +ing	B UW1 M IH1 NG	rules	
+attune	14	at·tune	attune	AE1 T UW1 N	rules	
+boom	76	boom	boom	B UW1 M	rules	
+bang	35	bang	bang	B AE1 NG	rules	
+recordist	11	re·cor·dist	re+ co+ rdist	R EH1 K AO1 R D IH1 S T	rules	
+drip	11	drip	drip	D R IH1 P	rules	
+crack	48	crack	crack	K R AE1 K	rules	
+contrapuntal	69	con·tra·pun·tal	co+ ntrapunt +al	K AA1 N T R AE1 P AH1 N T AE1 L	rules	
+glittering	17	glit·te·ring	glitt +er +ing	G L IH1 T ER0 IH1 NG	rules	
+fluid	219	fluid	fluid	F L AH1 IH1 D	rules	-0.08
+performers	253	per·for·mers	perform +ers	P ER0 F AO1 R M ER0 S	rules	
+shout	52	shout	shout	SH AW1 T	rules	
+metallic	52	me·tal·lic	meta+ llic	M EH1 T AE1 L IH1 K	rules	
+waveform	56	wa·ve·form	waveform	W AE1 V EH1 F AO1 R M	rules	
+shimmering	38	shim·me·ring	shimm +er +ing	SH IH1 M ER0 IH1 NG	rules	
+sound-in-itself	49	sound·in·it·self	sound in itself	S AW1 N D IH1 N IH1 T S EH1 L F	rules	
+dull	77	dull	dull	D AH1 L	rules	
+smooth	169	smooth	smooth	S M UW1 TH	rules	
+husky	6	hus·ky	husk +y	HH AH1 S K IY0	rules	
+glissando	35	glis·san·do	glissando	G L IH1 S AE1 N D AA1	rules	
+transient	43	tran·sient	trans+ ient	T R AE1 N S IH1 EH1 N T	rules	
+interval	207	in·ter·val	in+ terv +al	IH1 N T ER0 V AE1 L	rules	-0.86
+shallow	69	shal·low	shallow	SH AE1 L OW1	rules	
+hiss	29	hiss	his +s	HH IH1 S	rules	
+vibrato	86	vi·bra·to	vibrato	V IH1 B R AE1 T AA1	rules	
+consonant	86	con·so·nant	co+ nson +ant	K AA1 N S AA1 N AE1 N T	rules	
+chatter	33	chat·ter	chatt +er	CH AE1 T ER0	rules	
+tremolo	53	tre·mo·lo	tremolo	T R EH1 M AA1 L AA1	rules	
+dissonance	142	dis·so·nance	dis+ son +ance	D IH1 S AA1 N AE1 N S EH1	rules	
+rich	394	rich	rich	R IH1 CH	rules	-1.16
+chime	11	chime	chime	CH AY1 M	rules	
+boomy	4	boo·my	boom +y	B UW1 M IY0	rules	
+cry	226	cry	cry	K R IY0	rules	1.15
+silenced	39	si·len·ced	silenc +ed	S IH1 L EH1 N S EH1 D	rules	
+gong	19	gong	gong	G AA1 NG	rules	
+brittle	24	britt·le	britt +le	B R IH1 T AH0 L	rules	
+wavelength	56	wa·ve·length	wavelength	W AE1 V EH1 L EH1 NG TH	rules	
+tune	149	tune	tune	T UW1 N	rules	
+high	1270	high	high	HH AY1	rules	-1.1
+vibrate	70	vi·brate	vibrate	V IH1 B R EY1 T	rules	
+phonautograph	125	pho·nau·to·graph	phon auto +graph	F AA1 N AO1 T AA1 G R AE1 F	rules	
+deafening	16	dea·fe·ning	de+ afen +ing	D IY1 F EH1 N IH1 NG	rules	
+tick	20	tick	tick	T IH1 K	rules	
+headphones	164	head·phones	head +phone +s	HH IY1 D F OW1 N S	rules	
+tinny	5	tin·ny	tinn +y	T IH1 N IY0	rules	
+diminuendo	5	di·mi·nuen·do	diminuendo	D IH1 M IH1 N AH1 EH1 N D AA1	rules	
+formant	81	for·mant	form +ant	F AO1 R M AE1 N T	rules	
+eardrum	46	ear·drum	ear drum	IY1 R D R AH1 M	rules	
+note	1332	note	note	N OW1 T	rules	-1.2
+screech	9	screech	screech	S K R IY1 CH	rules	
+ping	17	ping	ping	P IH1 NG	rules	
+overtone	13	o·ver·tone	over+ ton e	AA1 V ER0 T OW1 N	rules	
+pronounce	38	pro·nounce	pronounce	P R AA1 N AW1 N S EH1	rules	
+dry	160	dry	dry	D R IY0	rules	
+electroacoustic	186	e·lec·troa·cous·tic	electro+ acoust +ic	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K	rules	0.78
+racket	26	rac·ket	racket	R AE1 K EH1 T	rules	
+hush	26	hush	hush	HH AH1 SH	rules	
+hushed	31	hu·shed	hush +ed	HH AH1 SH EH1 D	rules	
+grainy	6	grai·ny	grain +y	G R EY1 N IY0	rules	
+dubbing	55	dub·bing	dubb +ing	D AH1 B IH1 NG	rules	
+ethnomusicologists	15	eth·no·mu·si·co·lo·gists	ethnomusicolog +ists	EH1 TH N AA1 M AH1 S IH1 K AA1 L AA1 JH IH1 S T S	rules	
+chords	174	chords	chord +s	CH AO1 R D S	rules	
+outcry	33	out·cry	outcr +y	AW1 T K R IY0	rules	
+resounded	11	re·soun·ded	re+ sound +ed	R EH1 S AW1 N D EH1 D	rules	
+cadence	90	ca·dence	cad +ence	K AE1 D EH1 N S EH1	rules	
+dense	129	dense	dense	D EH1 N S EH1	rules	
+clap	30	clap	clap	K L AE1 P	rules	
+whine	12	whine	whine	W AY1 N	rules	
+raucous	12	rau·cous	rauc +ous	R AO1 K AW1 S	rules	
+chirp	12	chirp	chirp	CH ER1 P	rules	
+performer	186	per·for·mer	perform +er	P ER0 F AO1 R M ER0	rules	
+trill	17	trill	trill	T R IH1 L	rules	
+soundmark	17	sound·mark	sound mark	S AW1 N D M AA1 R K	rules	
+thick	164	thick	thick	TH IH1 K	rules	
+ring	215	ring	ring	R IH1 NG	rules	
+notes	1288	notes	note +s	N OW1 T S	rules	1.43
+chorus	176	cho·rus	choru +s	CH AO1 R AH1 S	rules	
+rumour	4	ru·mour	rumour	R AH1 M AW1 R	rules	
+reedy	4	ree·dy	reed +y	R IY1 D IY0	rules	
+scream	82	scream	scream	S K R IY1 M	rules	
+electro-acoustic	42	e·lec·tro·a·cous·tic	electro acoust +ic	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K	rules	
+obedience	28	o·be·dience	obedi +ence	AA1 B EH1 D IH1 EH1 N S EH1	rules	
+silky	9	sil·ky	silk +y	S IH1 L K IY0	rules	
+sweet	222	sweet	sweet	S W IY1 T	rules	
+textured	19	tex·tu·red	textur +ed	T EH1 K S T ER1 EH1 D	rules	
+oscillation	94	os·cil·la·tion	oscill +ation	AA1 S S IH1 L AE1 SH AH0 N	rules	
+hears	276	hears	hear +s	HH IY1 R S	rules	1.73
+headphone	27	head·phone	head +phone	HH IY1 D F OW1 N	rules	
+unison	49	u·ni·son	un+ ison	AH1 N IH1 S AA1 N	rules	
+knock	39	knock	knock	K N AA1 K	rules	
+undertones	5	un·der·tones	under+ ton e +s	AH1 N D ER0 T OW1 N S	rules	
+hoot	5	hoot	hoot	HH UW1 T	rules	
+crescendo	65	cres·cen·do	crescendo	K R EH1 S S EH1 N D AA1	rules	
+sob	10	sob	sob	S AA1 B	rules	
+creak	10	creak	creak	K R IY1 K	rules	
+harsh	87	harsh	harsh	HH AA1 R SH	rules	
+deep	699	deep	deep	D IY1 P	rules	0.78
+attunement	52	at·tu·ne·ment	attune +ment	AE1 T AH1 N EH1 M EH1 N T	rules	
+shriek	11	shriek	shriek	SH R IH1 EH1 K	rules	
+squeak	6	squeak	squeak	S K W IY1 K	rules	
+sound-objects	153	sound·ob·jects	sound object +s	S AW1 N D AA1 B JH EH1 K T S	rules	
+obey	59	o·be·y	obe +y	AA1 B EH1 IY0	rules	
+hollow	113	hol·low	hollow	HH AA1 L OW1	rules	
+fundamental	1085	fun·da·men·tal	funda +ment +al	F AH1 N D AE1 M EH1 N T AE1 L	rules	0.76
+speak	1211	speak	speak	S P IY1 K	rules	-0.38
+overhear	7	o·ver·hear	over+ hear	AA1 V ER0 HH IY1 R	rules	
+clink	7	clink	clink	K L IH1 N K	rules	
+mellow	29	mel·low	mellow	M EH1 L OW1	rules	
+granular	13	gra·nu·lar	granular	G R AE1 N AH1 L AA1 R	rules	
+chord	301	chord	chord	CH AO1 R D	rules	-1.47
+muted	35	mu·ted	mut +ed	M AH1 T EH1 D	rules	
+airy	46	ai·ry	air +y	EY1 R IY0	rules	
+drum	146	drum	drum	D R AH1 M	rules	
+stammer	8	stam·mer	stamm +er	S T AE1 M ER0	rules	
+sharp	203	sharp	sharp	SH AA1 R P	rules	1.33
+sound-events	14	sound·e·vents	sound event +s	S AW1 N D EH1 V EH1 N T S	rules	
+crisp	14	crisp	crisp	K R IH1 S P	rules	
+chimes	14	chimes	chime +s	CH AY1 M S	rules	
+loudest	37	lou·dest	loud +est	L AW1 D EH1 S T	rules	
+mastering	20	mas·te·ring	mast +er +ing	M AE1 S T ER0 IH1 NG	rules	
+fanfare	9	fan·fare	fanfare	F AE1 N F EY1 R	rules	
+thin	231	thin	thin	TH IH1 N	rules	0.53
+sing	268	sing	sing	S IH1 NG	rules	
+full	1024	full	full	F AH1 L	rules	0.68
+whir	4	whir	whir	W ER1	rules	
+peal	4	peal	peal	P IY1 L	rules	
+intone	4	in·tone	in+ ton e	IH1 N T OW1 N	rules	
+wooden	108	woo·den	wooden	W UW1 D EH1 N	rules	
+electroacoustics	55	e·lec·troa·cous·tics	electro+ acoust +ics	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K S	rules	
+calling	291	cal·ling	call +ing	K AE1 L IH1 NG	rules	0.43
+refrain	69	re·frain	re+ frain	R EH1 F R EY1 N	rules	
+softly	34	soft·ly	soft +ly	S AA1 F T L IY0	rules	
+legato	5	le·ga·to	legato	L EH1 G AE1 T AA1	rules	
+bray	5	bra·y	bra +y	B R EY1	rules	
+toll	11	toll	toll	T AA1 L	rules	
+mutter	11	mut·ter	mutt +er	M AH1 T ER0	rules	
+guttural	11	gut·tu·ral	guttur +al	G AH1 T ER1 AE1 L	rules	
+ding	11	ding	ding	D IH1 NG	rules	
+sound-object	82	sound·ob·ject	sound object	S AW1 N D AA1 B JH EH1 K T	rules	
+howl	23	howl	howl	HH OW1 L	rules	
+colorful	41	co·lor·ful	co+ lor +ful	K AA1 L AO1 R F AH1 L	rules	
+utter	71	ut·ter	utt +er	AH1 T ER0	rules	
+growl	6	growl	growl	G R OW1 L	rules	
+glassy	6	glas·sy	glass +y	G L AE1 S IY0	rules	
+whimper	4	whim·per	whimp +er	W IH1 M P ER0	rules	
+velvety	11	vel·ve·ty	velvet +y	V EH1 L V EH1 T IY0	rules	
+veiled	35	vei·led	veil +ed	V EH1 IH1 L EH1 D	rules	
+sound-event	13	sound·e·vent	sound event	S AW1 N D EH1 V EH1 N T	rules	
+sibilant	4	si·bi·lant	sibil +ant	S IH1 B IH1 L AE1 N T	rules	
+obedient	14	o·be·dient	obedi +ent	AA1 B EH1 D IH1 EH1 N T	rules	
+moan	11	moan	moan	M AA1 AE1 N	rules	
+grunt	5	grunt	grunt	G R AH1 N T	rules	
+edgy	5	ed·gy	edg +y	EH1 D JH IY0	rules	
+croak	4	croak	croak	K R AA1 AE1 K	rules	
+coo	6	coo	coo	K UW1	rules	
+bitter	87	bit·ter	bitt +er	B IH1 T ER0	rules	
+listeners	769	lis·te·ners	listen +ers	L IH1 S T EH1 N ER0 S	rules	3.73
+bright	139	bright	bright	B R AY1 T	rules	
+yell	14	yell	yell	IY0 EH1 L	rules	
+rumor	8	ru·mor	rumor	R AH1 M AO1 R	rules	
+crystalline	8	crys·tal·line	crystalline	K R IY0 S T AE1 L AY1 N	rules	
+crunch	8	crunch	crunch	K R AH1 N CH	rules	
+call	1465	call	call	K AE1 L	rules	1.8
+patter	9	pat·ter	patt +er	P AE1 T ER0	rules	
+piercing	34	pier·cing	pierc +ing	P IH1 ER0 S IH1 NG	rules	
+bark	72	bark	bark	B AA1 R K	rules	
+warm	168	warm	warm	W AA1 R M	rules	
+louder	105	lou·der	loud +er	L AW1 D ER0	rules	
+thunderous	10	thun·de·rous	thund +er +ous	TH AH1 N D ER0 AW1 S	rules	
+ethnomusicologist	10	eth·no·mu·si·co·lo·gist	ethnomusicolog +ist	EH1 TH N AA1 M AH1 S IH1 K AA1 L AA1 JH IH1 S T	rules	
+clear	1363	clear	cl ear	K L IY1 R	rules	-1.13
+bass	278	bass	bas +s	B AE1 S	rules	
+earphones	10	ear·phones	ear +phone +s	IY1 R F OW1 N S	rules	
+clamour	11	cla·mour	clamour	K L AE1 M AW1 R	rules	
+plosive	24	plo·sive	plos +ive	P L AA1 S AY1 V	rules	
+murky	18	mur·ky	murk +y	M ER1 K IY0	rules	
+auricle	4	au·ri·cle	aur +ic +le	AO1 R IH1 K AH0 L	rules	
+spacious	25	spa·cious	spac +ious	S P AE1 S IH1 AW1 S	rules	
+clanging	10	clan·ging	clang +ing	K L AE1 NG IH1 NG	rules	
+audio-vision	72	au·di·o·vi·sion	audi o vision	AO1 D IH1 AA1 V IH1 ZH AH0 N	rules	
+sustain	106	sus·tain	sustain	S AH1 S T EY1 N	rules	0.13
+twitter	14	twit·ter	twitt +er	T W IH1 T ER0	rules	
+rough	142	rough	rough	R AO1	rules	
+discord	34	dis·cord	dis+ cord	D IH1 S K AO1 R D	rules	
+thud	21	thud	thud	TH AH1 D	rules	
+snap	16	snap	snap	S N AE1 P	rules	
+light	2200	light	light	L AY1 T	rules	0.57
+voices	1019	voi·ces	voic e +s	V OY1 K S	rules	0.82
+aurally	128	au·ral·ly	aur +ally	AO1 R AE1 L IY0	rules	
+phase	256	phase	phase	F EY1 S	rules	-0.86
+absurdity	23	ab·sur·di·ty	absurd +ity	AE1 B S ER1 D IH1 T IY0	rules	
+din	66	din	din	D IH1 N	rules	
+caw	25	caw	caw	K AO1	rules	
+vocal	588	vo·cal	voc +al	V AA1 K AE1 L	rules	1.25
+utterance	257	ut·te·rance	utt +er +ance	AH1 T ER0 AE1 N S EH1	rules	
+transparent	146	trans·pa·rent	trans+ par +ent	T R AE1 N S P AA1 R EH1 N T	rules	
+muddy	61	mud·dy	mudd +y	M AH1 D IY0	rules	
+listener	932	lis·te·ner	listen +er	L IH1 S T EH1 N ER0	rules	2.14
+flat	191	flat	flat	F L AE1 T	rules	
+sigh	67	sigh	sigh	S AY1	rules	
+quietly	99	quiet·ly	quiet +ly	K W IH1 EH1 T L IY0	rules	
+acousmatically	6	a·cous·ma·ti·cal·ly	acous mat +ic +ally	AE1 K AW1 S M AE1 T IH1 K AE1 L IY0	rules	
+arenas	148	a·re·nas	arena +s	AA1 R EH1 N AE1 S	rules	
+multiphonics	8	mul·ti·pho·nics	multi+ phon +ics	M AH1 L T IH1 F AA1 N IH1 K S	rules	
+fuzzy	35	fuz·zy	fuzz +y	F AH1 Z IY0	rules	
+stereophonic	48	ste·re·o·pho·nic	stereo+ phon +ic	S T ER0 EH1 AA1 F AA1 N IH1 K	rules	
+tap	73	tap	tap	T AE1 P	rules	
+indices	192	in·di·ces	in+ dice +s	IH1 N D AY1 K S	rules	
+auditor	105	au·di·tor	audi tor	AO1 D IH1 T AO1 R	rules	-0.43
+loudspeakers	305	louds·pea·kers	loud speak +ers	L AW1 D S P IY1 K ER0 S	rules	
+sang	84	sang	sang	S AE1 NG	rules	
+noncochlear	11	non·coch·lear	non+ co+ chl ear	N AA1 N K AA1 CH L IY1 R	rules	
+psychoacoustics	53	psy·choa·cous·tics	psycho+ acoust +ics	P S IY0 CH AA1 AE1 K AW1 S T IH1 K S	rules	
+auditoriums	64	au·di·to·ri·ums	audi torium +s	AO1 D IH1 T AO1 R IH1 AH1 M S	rules	
+liquid	140	liq·uid	liquid	L IH1 K W IH1 D	rules	0.62
+listens	84	lis·tens	listen +s	L IH1 S T EH1 N S	rules	
+heavy	282	hea·vy	heav +y	HH IY1 V IY0	rules	
+tympanic	120	tym·pa·nic	tympan +ic	T IY0 M P AE1 N IH1 K	rules	
+bloom	104	bloom	bloom	B L UW1 M	rules	1.73
+opaque	97	o·paq·ue	opaque	AA1 P AE1 K W EH1	rules	
+luminous	58	lu·mi·nous	lumin +ous	L AH1 M IH1 N AW1 S	rules	
+symphonic	47	sym·pho·nic	sym+ phon +ic	S IY0 M F AA1 N IH1 K	rules	
+schizophonic	10	schi·zo·pho·nic	schizo +phonic	S CH IH1 Z AA1 F AA1 N IH1 K	rules	
+clamor	56	cla·mor	clamor	K L AE1 M AO1 R	rules	
+hard	621	hard	hard	HH AA1 R D	rules	0.43
+loudspeaker	115	louds·pea·ker	loud speak +er	L AW1 D S P IY1 K ER0	rules	
+empty	352	emp·ty	empt +y	EH1 M P T IY0	rules	0.62
+phonetics	53	pho·ne·tics	phon et +ics	F AA1 N EH1 T IH1 K S	rules	
+absurd	109	ab·surd	absurd	AE1 B S ER1 D	rules	
+reverberance	26	re·ver·be·rance	re+ verb +er +ance	R EH1 V ER0 B ER0 AE1 N S EH1	rules	
+inharmonic	16	in·har·mo·nic	in+ harmon +ic	IH1 N HH AA1 R M AA1 N IH1 K	rules	
+stutter	85	stut·ter	stutt +er	S T AH1 T ER0	rules	
+tight	103	tight	tight	T AY1 T	rules	
+acoustemology	46	a·cous·te·mo·lo·gy	acoust em +ology	AE1 K AW1 S T EH1 M AA1 L AA1 JH IY0	rules	
+dark	641	dark	dark	D AA1 R K	rules	-0.43
+reverberations	64	re·ver·be·ra·tions	re+ verb +er +ations	R EH1 V ER0 B ER0 AE1 SH AH0 N S	rules	
+vocalization	71	vo·ca·li·za·tion	voc +al +ization	V AA1 K AE1 L IH1 Z AE1 SH AH0 N	rules	
+electro-acoustical	5	e·lec·tro·a·cous·ti·cal	electro acoust +ical	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K AE1 L	rules	
+hearkening	12	hear·ke·ning	hear ken +ing	HH IY1 R K EH1 N IH1 NG	rules	
+resonances	161	re·so·nan·ces	re+ son +ance +s	R EH1 S AA1 N AE1 N S EH1 S	rules	
+bioacoustics	49	bi·oa·cous·tics	bio+ acoust +ics	B IH1 AA1 AE1 K AW1 S T IH1 K S	rules	
+saxophone	18	sa·xo·phone	saxo +phone	S AE1 K S AA1 F OW1 N	rules	
+auditorily	50	au·di·to·ri·ly	audi tori +ly	AO1 D IH1 T AO1 R IH1 L IY0	rules	
+crackles	5	crac·kles	crack +le +s	K R AE1 K AH0 L S	rules	
+loose	135	loose	loose	L UW1 S	rules	
+arena	192	a·re·na	arena	AA1 R EH1 N AE1	rules	
+phonography	113	pho·no·gra·phy	phono+ graph +y	F AA1 N AA1 G R AE1 F IY0	rules	
+wet	94	wet	wet	W EH1 T	rules	
+track	456	track	track	T R AE1 K	rules	0.43
+audio	1034	au·di·o	audi o	AO1 D IH1 AA1	rules	0.75
+psychoacoustic	51	psy·choa·cous·tic	psycho+ acoust +ic	P S IY0 CH AA1 AE1 K AW1 S T IH1 K	rules	
+auricular	12	au·ri·cu·lar	aur icular	AO1 R IH1 K AH1 L AA1 R	rules	
+auralization	12	au·ra·li·za·tion	aur +al +ization	AO1 R AE1 L IH1 Z AE1 SH AH0 N	rules	
+polyphony	81	po·ly·pho·ny	poly+ phon +y	P AA1 L IY0 F AA1 N IY0	rules	
+cool	105	cool	cool	K UW1 L	rules	
+microphones	363	mi·cro·phones	micro+ phon e +s	M IH1 K R AA1 F OW1 N S	rules	
+multitrack	48	mul·ti·track	multi+ track	M AH1 L T IH1 T R AE1 K	rules	
+psycho-acoustic	5	psy·cho·a·cous·tic	psycho acoust +ic	P S IY0 CH AA1 AE1 K AW1 S T IH1 K	rules	
+voice-over	64	voice·o·ver	voic e over	V OY1 S EH1 AA1 V ER0	rules	
+accord	131	ac·cord	accord	AE1 K K AO1 R D	rules	
+audibility	75	au·di·bi·li·ty	audi bil +ity	AO1 D IH1 B IH1 L IH1 T IY0	rules	
+designer	161	de·si·gner	de+ sign +er	D EH1 S IH1 G N ER0	rules	
+tonalities	26	to·na·li·ties	ton +al +ities	T AA1 N AE1 L IH1 T IH1 EH1 S	rules	
+acousmatics	11	a·cous·ma·tics	acous mat +ics	AE1 K AW1 S M AE1 T IH1 K S	rules	
+vocalized	14	vo·ca·li·zed	voc aliz +ed	V AA1 K AE1 L IH1 Z EH1 D	rules	
+rustles	4	rust·les	rust +le +s	R AH1 S T AH0 L S	rules	
+gramophone	167	gra·mo·phone	gramo +phone	G R AE1 M AA1 F OW1 N	rules	
+diegetic	154	die·ge·tic	dieget +ic	D IH1 EH1 JH EH1 T IH1 K	rules	0.27
+auditorium	265	au·di·to·ri·um	audi torium	AO1 D IH1 T AO1 R IH1 AH1 M	rules	
+drones	42	drones	drone +s	D R OW1 N S	rules	
+radiophonic	32	ra·di·o·pho·nic	radio+ phon +ic	R AE1 D IH1 AA1 F AA1 N IH1 K	rules	
+rhythms	282	rhythms	rhythm +s	R HH IY0 TH M S	rules	1.9
+vocalizations	64	vo·ca·li·za·tions	voc aliz +ations	V AA1 K AE1 L IH1 Z AE1 SH AH0 N S	rules	
+polyphonous	4	po·ly·pho·nous	poly+ phon +ous	P AA1 L IY0 F AA1 N AW1 S	rules	
+otoacoustic	4	o·toa·cous·tic	oto acoust +ic	AA1 T AA1 AE1 K AW1 S T IH1 K	rules	
+earphone	4	ear·phone	ear +phone	IY1 R F OW1 N	rules	
+acousmatized	4	a·cous·ma·ti·zed	acous matiz +ed	AE1 K AW1 S M AE1 T IH1 Z EH1 D	rules	
+emoacoustics	16	e·moa·cous·tics	em+ o acoust +ics	EH1 M AA1 AE1 K AW1 S T IH1 K S	rules	
+vocally	13	vo·cal·ly	voc +ally	V AA1 K AE1 L IY0	rules	
+auditors	47	au·di·tors	audi tor +s	AO1 D IH1 T AO1 R S	rules	
+subvocal	7	sub·vo·cal	sub+ voc +al	S AH1 B V AA1 K AE1 L	rules	
+audiences	245	au·dien·ces	audi +ence +s	AO1 D IH1 EH1 N S EH1 S	rules	0.92
+locatable	24	lo·ca·ta·ble	locat +able	L AA1 K AE1 T AE1 B AH0 L	rules	
+localization	132	lo·ca·li·za·tion	loc +al +ization	L AA1 K AE1 L IH1 Z AE1 SH AH0 N	rules	
+channelled	26	chan·nel·led	channell +ed	CH AE1 N EH1 L EH1 D	rules	
+point-of-audition	38	point·of·au·di·tion	point of audi +tion	P OY1 N T AA1 F AO1 D IH1 SH AH0 N	rules	
+schizophonia	18	schi·zo·pho·ni·a	schizo phon ia	S CH IH1 Z AA1 F AA1 N IH1 AE1	rules	2.1
+harmonically	18	har·mo·ni·cal·ly	harmon +ic +ally	HH AA1 R M AA1 N IH1 K AE1 L IY0	rules	
+synchronous	91	synch·ro·nous	syn+ chron +ous	S IY0 N CH R AA1 N AW1 S	rules	
+melodies	109	me·lo·dies	melod i +es	M EH1 L AA1 D IH1 EH1 S	rules	
+muffling	10	muf·fling	muffl +ing	M AH1 F L IH1 NG	rules	
+harmonies	55	har·mo·nies	harmon i +es	HH AA1 R M AA1 N IH1 EH1 S	rules	
+vocals	29	vo·cals	voc +al +s	V AA1 K AE1 L S	rules	
+resonators	40	re·so·na·tors	re+ sonator +s	R EH1 S AA1 N AE1 T AO1 R S	rules	
+cold	359	cold	cold	K AA1 L D	rules	
+embellishments	48	em·bel·lish·ments	em+ bell +ish +ments	EH1 M B EH1 L IH1 SH M EH1 N T S	rules	
+voiceless	19	voi·ce·less	voic e +less	V OY1 S IY1 L S	rules	
+acoustically	170	a·cous·ti·cal·ly	acoust +ic +ally	AE1 K AW1 S T IH1 K AE1 L IY0	rules	
+ambient	343	am·bient	ambi +ent	AE1 M B IH1 EH1 N T	rules	1.63
+voiced	73	voi·ced	voic +ed	V OY1 S EH1 D	rules	
+propagation	170	pro·pa·ga·tion	propag +ation	P R AA1 P AE1 G AE1 SH AH0 N	rules	-0.43
+phonographs	77	pho·no·graphs	phono+ graph +s	F AA1 N AA1 G R AE1 F S	rules	
+tonally	6	to·nal·ly	ton +ally	T AA1 N AE1 L IY0	rules	
+timbres	78	tim·bres	timbre +s	T IH1 M B R EH1 S	rules	
+photophone	20	pho·to·phone	photo +phone	F AA1 T AA1 F OW1 N	rules	
+vocality	39	vo·ca·li·ty	voc +al +ity	V AA1 K AE1 L IH1 T IY0	rules	
+telephony	79	te·le·pho·ny	tele+ phon +y	T EH1 L EH1 F AA1 N IY0	rules	
+echoic	75	e·choic	echo +ic	EH1 CH OY1 K	rules	
+phonograph	599	pho·no·graph	phono+ graph	F AA1 N AA1 G R AE1 F	rules	0.43
+tonic	182	to·nic	ton +ic	T AA1 N IH1 K	rules	
+timbral	97	tim·bral	timbr +al	T IH1 M B R AE1 L	rules	
+audibly	25	au·di·bly	audi b +ly	AO1 D IH1 B L IY0	rules	
+sympathetic	126	sym·pa·the·tic	sym+ pathet +ic	S IY0 M P AE1 TH EH1 T IH1 K	rules	
+sonicity	7	so·ni·ci·ty	son +ic +ity	S AA1 N IH1 S IH1 T IY0	rules	
+rhythmically	30	rhyth·mi·cal·ly	rhythm +ic +ally	R HH IY0 TH M IH1 K AE1 L IY0	rules	
+telephonic	34	te·le·pho·nic	tele+ phon +ic	T EH1 L EH1 F AA1 N IH1 K	rules	
+psychoacoustical	11	psy·choa·cous·ti·cal	psycho+ acoust +ical	P S IY0 CH AA1 AE1 K AW1 S T IH1 K AE1 L	rules	
+noise-based	11	noise·ba·sed	noise bas +ed	N OY1 S EH1 B AE1 S EH1 D	rules	
+voiceovers	4	voi·ce·o·vers	voic eov +ers	V OY1 S EH1 AA1 V ER0 S	rules	
+voice-like	4	voice·like	voic e like	V OY1 S EH1 L AY1 K	rules	
+psycho-acoustics	4	psy·cho·a·cous·tics	psycho acoust +ics	P S IY0 CH AA1 AE1 K AW1 S T IH1 K S	rules	
+phonographies	4	pho·no·gra·phies	phono+ graphi +es	F AA1 N AA1 G R AE1 F IH1 EH1 S	rules	
+electro-acoustics	4	e·lec·tro·a·cous·tics	electro acoust +ics	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K S	rules	
+echopraxia	4	e·cho·pra·xia	echo praxia	EH1 CH AA1 P R AE1 K S IH1 AE1	rules	
+phonemes	89	pho·nemes	phon eme +s	F AA1 N IY1 M S	rules	
+dramaturgical	60	dra·ma·tur·gi·cal	dramaturg +ical	D R AE1 M AE1 T ER1 JH IH1 K AE1 L	rules	
+partitioning	106	par·ti·tio·ning	parti +tion +ing	P AA1 R T IH1 SH AH0 N IH1 NG	rules	
+harmonizing	8	har·mo·ni·zing	harmon iz +ing	HH AA1 R M AA1 N IH1 Z IH1 NG	rules	
+annotation	33	an·no·ta·tion	annot +ation	AE1 N AA1 T AE1 SH AH0 N	rules	
+recorded	940	re·cor·ded	re+ co+ rded	R EH1 K AO1 R D EH1 D	rules	0.25
+reverberates	12	re·ver·be·rates	re+ verber ate +s	R EH1 V ER0 B ER0 EY1 T S	rules	
+amplifying	40	am·plif·ying	amplif +y +ing	AE1 M P L IH1 F IY0 IH1 NG	rules	
+voiceover	20	voi·ce·o·ver	voic eov +er	V OY1 S EH1 AA1 V ER0	rules	
+hydrophones	20	hy·dro·phones	hydro +phone +s	HH IY0 D R AA1 F OW1 N S	rules	
+echolocation	178	e·cho·lo·ca·tion	echo loc +ation	EH1 CH AA1 L AA1 K AE1 SH AH0 N	rules	
+sources	839	sour·ces	source +s	S AW1 R S EH1 S	rules	1.78
+resonator	37	re·so·na·tor	re+ sonator	R EH1 S AA1 N AE1 T AO1 R	rules	
+noise-free	5	noise·free	noise free	N OY1 S EH1 F R IY1	rules	
+echology	5	e·cho·lo·gy	ech +ology	EH1 CH AA1 L AA1 JH IY0	rules	
+antiphonal	5	an·ti·pho·nal	anti+ phon +al	AE1 N T IH1 F AA1 N AE1 L	rules	
+reduced	529	re·du·ced	re+ duc +ed	R EH1 D AH1 S EH1 D	rules	1.27
+graphophone	42	gra·pho·phone	grapho +phone	G R AE1 F AA1 F OW1 N	rules	
+polyrhythmic	9	po·lyr·hyth·mic	poly+ rhythm +ic	P AA1 L IY0 R HH IY0 TH M IH1 K	rules	
+niche	128	niche	niche	N IH1 CH EH1	rules	
+radiophony	13	ra·di·o·pho·ny	radio+ phon +y	R AE1 D IH1 AA1 F AA1 N IY0	rules	
+localize	35	lo·ca·lize	loc +al +ize	L AA1 K AE1 L AY1 Z	rules	
+sonically	57	so·ni·cal·ly	son +ic +ally	S AA1 N IH1 K AE1 L IY0	rules	
+flux	256	flux	flux	F L AH1 K S	rules	1.41
+architects	346	ar·chi·tects	architect +s	AA1 R CH IH1 T EH1 K T S	rules	
+nondiegetic	58	non·die·ge·tic	non+ dieget +ic	N AA1 N D IH1 EH1 JH EH1 T IH1 K	rules	
+dodecaphonic	10	do·de·ca·pho·nic	dodeca +phonic	D AA1 D EH1 K AE1 F AA1 N IH1 K	rules	
+phonetically	6	pho·ne·ti·cal·ly	phon et +ic +ally	F AA1 N EH1 T IH1 K AE1 L IY0	rules	
+auditoria	6	au·di·to·ri·a	audi toria	AO1 D IH1 T AO1 R IH1 AE1	rules	
+offscreen	134	offs·creen	offscreen	AA1 F S K R IY1 N	rules	0.43
+waves	1023	waves	wave +s	W EY1 V S	rules	0.25
+sonore	204	so·nore	sonor e	S AA1 N OW1 R	rules	-0.13
+telephones	46	te·le·phones	tele+ phon e +s	T EH1 L EH1 F OW1 N S	rules	
+plunderphonics	15	plun·der·pho·nics	plund +er +phonics	P L AH1 N D ER0 F AA1 N IH1 K S	rules	
+architecture	1272	ar·chi·tec·ture	architect +ure	AA1 R CH IH1 T EH1 K T UW1 R	rules	2.03
+unheard	69	un·heard	un+ hear d	AH1 N HH IY1 R D	rules	
+round	562	round	round	R AW1 N D	rules	
+broadening	27	broa·de·ning	broaden +ing	B R AA1 AE1 D EH1 N IH1 NG	rules	
+listenings	24	lis·te·nings	listen +ings	L IH1 S T EH1 N IH1 NG S	rules	
+telephone	701	te·le·phone	tele+ phon e	T EH1 L EH1 F OW1 N	rules	1.95
+clicking	45	clic·king	click +ing	K L IH1 K IH1 NG	rules	
+acoustical	1014	a·cous·ti·cal	acoust +ical	AE1 K AW1 S T IH1 K AE1 L	rules	0.13
+reverberated	20	re·ver·be·ra·ted	re+ verber at +ed	R EH1 V ER0 B ER0 AE1 T EH1 D	rules	
+microrhythms	7	mi·cror·hythms	micro+ rhythm +s	M IH1 K R AO1 R HH IY0 TH M S	rules	
+audiotape	7	au·di·o·tape	audio+ tape	AO1 D IH1 AA1 T EY1 P	rules	
+audiophiles	7	au·di·o·philes	audio+ phi +le +s	AO1 D IH1 AA1 F AY1 L S	rules	
+audio-vocal	7	au·di·o·vo·cal	audi o voc +al	AO1 D IH1 AA1 V AA1 K AE1 L	rules	
+ecology	838	e·co·lo·gy	ecolog +y	EH1 K AA1 L AA1 JH IY0	rules	0.87
+reproduction	963	re·pro·duc·tion	re+ produc +tion	R EH1 P R AA1 D AH1 K SH AH0 N	rules	2.56
+phonographic	115	pho·no·gra·phic	phono+ graph +ic	F AA1 N AA1 G R AE1 F IH1 K	rules	
+surround	226	sur·round	surround	S ER1 AW1 N D	rules	1.25
+tympani	26	tym·pa·ni	tympan i	T IY0 M P AE1 N IH1	rules	
+phonology	26	pho·no·lo·gy	phono+ log +y	F AA1 N AA1 L AA1 JH IY0	rules	
+phonetic	98	pho·ne·tic	phon et +ic	F AA1 N EH1 T IH1 K	rules	
+quadraphonic	17	qua·dra·pho·nic	quadra+ phon +ic	K W AE1 D R AE1 F AA1 N IH1 K	rules	
+vocalities	8	vo·ca·li·ties	voc +al +ities	V AA1 K AE1 L IH1 T IH1 EH1 S	rules	
+harmonization	8	har·mo·ni·za·tion	harmon +ization	HH AA1 R M AA1 N IH1 Z AE1 SH AH0 N	rules	
+degrading	12	de·gra·ding	de+ grad +ing	D EH1 G R AE1 D IH1 NG	rules	
+phonic	55	pho·nic	phon +ic	F AA1 N IH1 K	rules	
+periodicity	50	pe·ri·o·di·ci·ty	period +ic +ity	P ER0 IH1 AA1 D IH1 S IH1 T IY0	rules	
+phoneme	56	pho·neme	phon eme	F AA1 N IY1 M	rules	
+sonoric	4	so·no·ric	sonor +ic	S AA1 N AO1 R IH1 K	rules	
+sonifying	4	so·nif·ying	soni f +y +ing	S AA1 N IH1 F IY0 IH1 NG	rules	
+reverbs	4	re·verbs	re+ verb +s	R EH1 V ER0 B S	rules	
+radiophone	4	ra·di·o·phone	radio+ phon e	R AE1 D IH1 AA1 F OW1 N	rules	
+quadrophonic	4	qua·dro·pho·nic	quadro +phonic	K W AE1 D R AA1 F AA1 N IH1 K	rules	
+phonocentric	4	pho·no·cen·tric	phono+ centr +ic	F AA1 N AA1 S EH1 N T R IH1 K	rules	
+noisemakers	4	noi·se·ma·kers	noise mak +ers	N OY1 S EH1 M AE1 K ER0 S	rules	
+hummingbirds	4	hum·ming·birds	hum mingbird +s	HH AH1 M IH1 NG B ER1 D S	rules	
+audiovision	4	au·di·o·vi·sion	audio+ vision	AO1 D IH1 AA1 V IH1 ZH AH0 N	rules	
+audio-viewing	4	au·di·o·vie·wing	audi o view +ing	AO1 D IH1 AA1 V IH1 EH1 W IH1 NG	rules	
+aphonic	4	a·pho·nic	a phon +ic	AE1 F AA1 N IH1 K	rules	
+spatiality	150	spa·tia·li·ty	spati +al +ity	S P AE1 T IH1 AE1 L IH1 T IY0	rules	-0.66
+unidentifiable	6	u·ni·den·ti·fi·a·ble	un+ identifi +able	AH1 N IH1 D EH1 N T IH1 F IH1 AE1 B AH0 L	rules	
+vocalist	9	vo·ca·list	voc +al +ist	V AA1 K AE1 L IH1 S T	rules	
+pinna	20	pin·na	pinna	P IH1 N AE1	rules	
+background	778	back·ground	background	B AE1 K G R AW1 N D	rules	-0.7
+electroacoustical	14	e·lec·troa·cous·ti·cal	electro+ acoust +ical	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K AE1 L	rules	
+phone	126	phone	phon e	F OW1 N	rules	
+sonify	5	so·ni·fy	soni f +y	S AA1 N IH1 F IY0	rules	
+heterophonic	5	he·te·ro·pho·nic	hetero+ phon +ic	HH EH1 T ER0 AA1 F AA1 N IH1 K	rules	
+echoless	5	e·cho·less	echo +less	EH1 CH OW1 L S	rules	
+cortex	134	cor·tex	co+ rtex	K AO1 R T EH1 K S	rules	
+hydrophone	10	hy·dro·phone	hydro +phone	HH IY0 D R AA1 F OW1 N	rules	
+soniferous	15	so·ni·fe·rous	soni f +er +ous	S AA1 N IH1 F ER0 AW1 S	rules	
+transduce	13	trans·duce	trans+ duce	T R AE1 N S D UW1 K	rules	
+faintest	26	fain·test	faint +est	F EY1 N T EH1 S T	rules	
+chamber	217	cham·ber	chamb +er	CH AE1 M B ER0	rules	-0.66
+binaural	97	bi·nau·ral	bin aur +al	B IH1 N AO1 R AE1 L	rules	
+lip	113	lip	lip	L IH1 P	rules	
+nerve	149	nerve	nerve	N ER0 V EH1	rules	
+tympan	16	tym·pan	tympan	T IY0 M P AE1 N	rules	
+enharmonicism	6	en·har·mo·ni·cism	en+ harmon +ic +ism	EH1 N HH AA1 R M AA1 N IH1 S IH1 S M	rules	
+electroacoustically	6	e·lec·troa·cous·ti·cal·ly	electro+ acoust +ic +ally	EH1 L EH1 K T R AA1 AE1 K AW1 S T IH1 K AE1 L IY0	rules	
+instruments	761	ins·tru·ments	in+ stru +ments	IH1 N S T R AH1 M EH1 N T S	rules	
+symphonies	27	sym·pho·nies	sym+ phon i +es	S IY0 M F AA1 N IH1 EH1 S	rules	
+passive	310	pas·sive	pass +ive	P AE1 S AY1 V	rules	1.04
+instrumental	343	ins·tru·men·tal	in+ stru +ment +al	IH1 N S T R AH1 M EH1 N T AE1 L	rules	
+whispered	97	whis·pe·red	whisp +er +ed	W IH1 S P ER0 EH1 D	rules	
+audiovisuality	12	au·di·o·vi·su·a·li·ty	audio+ visu +al +ity	AO1 D IH1 AA1 V IH1 S AH1 AE1 L IH1 T IY0	rules	
+hearer	65	hea·rer	hear +er	HH IY1 R ER0	rules	
+electronic	537	e·lec·tro·nic	electron +ic	EH1 L EH1 K T R AA1 N IH1 K	rules	-0.35
+hummed	7	hum·med	hum m +ed	HH AH1 M EH1 D	rules	
+harmonium	7	har·mo·ni·um	harmon ium	HH AA1 R M AA1 N IH1 AH1 M	rules	
+echolocate	7	e·cho·lo·cate	echo locate	EH1 CH AA1 L AA1 K EY1 T	rules	
+high-pitched	37	high·pit·ched	high pitch +ed	HH AY1 P IH1 CH EH1 D	rules	
+notation	341	no·ta·tion	not +ation	N AA1 T AE1 SH AH0 N	rules	
+design	1666	de·sign	de+ sign	D EH1 S IH1 G N	rules	-1.06
+technicians	80	tech·ni·cians	technician +s	T EH1 CH N IH1 S IH1 AE1 N S	rules	
+tuning	169	tu·ning	tun +ing	T AH1 N IH1 NG	rules	
+masking	141	mas·king	mask +ing	M AE1 S K IH1 NG	rules	
+synchronized	70	synch·ro·ni·zed	syn+ chroniz +ed	S IY0 N CH R AA1 N IH1 Z EH1 D	rules	
+phonation	13	pho·na·tion	phon +ation	F AA1 N AE1 SH AH0 N	rules	
+nonmusical	18	non·mu·si·cal	non+ mus +ical	N AA1 N M AH1 S IH1 K AE1 L	rules	
+effects	1663	ef·fects	effect +s	EH1 F EH1 K T S	rules	0.66
+buzzer	19	buz·zer	buzz +er	B AH1 Z ER0	rules	
+enclosures	31	en·clo·sures	en+ clos +ure +s	EH1 N K L AA1 S UW1 R S	rules	
+amplification	135	am·pli·fi·ca·tion	amplif +ic +ation	AE1 M P L IH1 F IH1 K AE1 SH AH0 N	rules	
+audiovisual	484	au·di·o·vi·su·al	audio+ visu +al	AO1 D IH1 AA1 V IH1 S AH1 AE1 L	rules	0.92
+thundering	11	thun·de·ring	thund +er +ing	TH AH1 N D ER0 IH1 NG	rules	
+qualities	725	qua·li·ties	qual +ities	K W AE1 L IH1 T IH1 EH1 S	rules	0.09
+non-diegetic	45	non·die·ge·tic	non dieget +ic	N AA1 N D IH1 EH1 JH EH1 T IH1 K	rules	
+reproduced	301	re·pro·du·ced	re+ produc +ed	R EH1 P R AA1 D AH1 S EH1 D	rules	1.49
+chants	37	chants	chant +s	CH AE1 N T S	rules	
+phonometer	9	pho·no·me·ter	phono+ met +er	F AA1 N AA1 M EH1 T ER0	rules	
+pitched	60	pit·ched	pitch +ed	P IH1 CH EH1 D	rules	
+harmonica	15	har·mo·ni·ca	harmon ica	HH AA1 R M AA1 N IH1 K AE1	rules	
+enharmonic	21	en·har·mo·nic	en+ harmon +ic	EH1 N HH AA1 R M AA1 N IH1 K	rules	
+auditive	21	au·di·tive	audi t +ive	AO1 D IH1 T AY1 V	rules	
+saxophones	4	sa·xo·phones	saxo +phone +s	S AE1 K S AA1 F OW1 N S	rules	
+panacoustic	4	pa·na·cous·tic	pan acoust +ic	P AE1 N AE1 K AW1 S T IH1 K	rules	
+non-cochlearity	4	non·coch·lea·ri·ty	non co+ chl ear +ity	N AA1 N K AA1 CH L IY1 R IH1 T IY0	rules	
+echos	4	e·chos	echo +s	EH1 CH AA1 S	rules	
+echoically	4	e·choi·cal·ly	echo +ic +ally	EH1 CH OY1 K AE1 L IY0	rules	
+phonautograms	10	pho·nau·to·grams	phon autogram +s	F AA1 N AO1 T AA1 G R AE1 M S	rules	
+atonality	16	a·to·na·li·ty	a ton +al +ity	AE1 T AA1 N AE1 L IH1 T IY0	rules	
+periodic	93	pe·ri·o·dic	period +ic	P ER0 IH1 AA1 D IH1 K	rules	
+nodal	49	no·dal	nod +al	N AA1 D AE1 L	rules	
+amplifies	43	am·pli·fies	amplifi +es	AE1 M P L IH1 F IH1 EH1 S	rules	
+channeled	13	chan·ne·led	channel +ed	CH AE1 N EH1 L EH1 D	rules	
+polyphonies	5	po·ly·pho·nies	poly+ phon i +es	P AA1 L IY0 F AA1 N IH1 EH1 S	rules	
+buzzes	5	buz·zes	buzz +es	B UW1 Z S	rules	
+vocalic	11	vo·ca·lic	voc +al +ic	V AA1 K AE1 L IH1 K	rules	
+chanted	11	chan·ted	chant +ed	CH AE1 N T EH1 D	rules	
+phonemic	70	pho·ne·mic	phon em +ic	F AA1 N EH1 M IH1 K	rules	
+voice-leading	17	voice·lea·ding	voic e lead +ing	V OY1 S EH1 L IY1 D IH1 NG	rules	
+sonosphere	29	so·nos·phere	sono +sphere	S AA1 N AA1 S F IY1 R	rules	
+enveloping	95	en·ve·lo·ping	en+ velop +ing	EH1 N V EH1 L AA1 P IH1 NG	rules	0.92
+libraries	61	li·bra·ries	librari +es	L IH1 B R AA1 R IH1 EH1 S	rules	
+insulation	42	in·su·la·tion	in+ sul +ation	IH1 N S AH1 L AE1 SH AH0 N	rules	
+clinking	10	clin·king	clink +ing	K L IH1 N K IH1 NG	rules	
+soughing	7	soug·hing	sough +ing	S AO1 IH1 NG	rules	
+microphonic	12	mi·cro·pho·nic	micro+ phon +ic	M IH1 K R AA1 F AA1 N IH1 K	rules	
+gramophones	12	gra·mo·phones	gramo +phone +s	G R AE1 M AA1 F OW1 N S	rules	
+smartphone	6	smart·phone	smart +phone	S M AA1 R T F OW1 N	rules	
+melodically	6	me·lo·di·cal·ly	melod +ic +ally	M EH1 L AA1 D IH1 K AE1 L IY0	rules	
+hearers	6	hea·rers	hear +ers	HH IY1 R ER0 S	rules	
+auditing	6	au·di·ting	audi t +ing	AO1 D IH1 T IH1 NG	rules	
+vocalisations	5	vo·ca·li·sa·tions	voc alis +ations	V AA1 K AE1 L IH1 S AE1 SH AH0 N S	rules	
+sonospheric	17	so·nos·phe·ric	sono sph +er +ic	S AA1 N AA1 S F ER0 IH1 K	rules	
+rhythmicity	6	rhyth·mi·ci·ty	rhythm +ic +ity	R HH IY0 TH M IH1 S IH1 T IY0	rules	
+radiophonics	6	ra·di·o·pho·nics	radio+ phon +ics	R AE1 D IH1 AA1 F AA1 N IH1 K S	rules	
+preverbal	9	pre·ver·bal	pre+ verb +al	P R EH1 V ER0 B AE1 L	rules	
+phoneticians	6	pho·ne·ti·cians	phon etician +s	F AA1 N EH1 T IH1 S IH1 AE1 N S	rules	
+noise-sounds	4	noise·sounds	noise sound +s	N OY1 S EH1 S AW1 N D S	rules	
+megaphones	9	me·ga·phones	mega +phone +s	M EH1 G AE1 F OW1 N S	rules	
+hearsay	8	hear·sa·y	hear sa +y	HH IY1 R S EY1	rules	
+harmonia	5	har·mo·ni·a	harmon ia	HH AA1 R M AA1 N IH1 AE1	rules	
+buzzed	5	buz·zed	buzz +ed	B AH1 Z EH1 D	rules	
+auditory-visual	6	au·di·to·ry·vi·su·al	audi tor +y visu +al	AO1 D IH1 T AO1 R IY0 V IH1 S AH1 AE1 L	rules	
+audiophonic	4	au·di·o·pho·nic	audio+ phon +ic	AO1 D IH1 AA1 F AA1 N IH1 K	rules	
+audion	11	au·di·on	audi on	AO1 D IH1 AA1 N	rules	
+antiphony	6	an·ti·pho·ny	anti+ phon +y	AE1 N T IH1 F AA1 N IY0	rules	
+emitted	74	e·mit·ted	em+ itt +ed	EH1 M IH1 T EH1 D	rules	
+vocalizing	13	vo·ca·li·zing	voc aliz +ing	V AA1 K AE1 L IH1 Z IH1 NG	rules	
+hums	13	hums	hum +s	HH AH1 M S	rules	
+airborne	14	air·borne	airborne	EY1 R B AO1 R N EH1	rules	
+vibraphone	7	vi·bra·phone	vibra +phone	V IH1 B R AE1 F OW1 N	rules	
+phonophobia	7	pho·no·pho·bi·a	phono+ phobia	F AA1 N AA1 F AA1 B IH1 AE1	rules	
+noiseless	7	noi·se·less	noise +less	N OY1 S IY1 L S	rules	
+sniffing	8	snif·fing	sniff +ing	S N IH1 F IH1 NG	rules	
+atmospheres	57	at·mos·pheres	atmo +sphere +s	AE1 T M AA1 S F IY1 R S	rules	
+melodrama	20	me·lo·dra·ma	melod rama	M EH1 L AA1 D R AE1 M AE1	rules	
+enclosure	97	en·clo·sure	en+ clos +ure	EH1 N K L AA1 S UW1 R	rules	
+megaphone	8	me·ga·phone	mega +phone	M EH1 G AE1 F OW1 N	rules	
+harmonized	8	har·mo·ni·zed	harmon iz +ed	HH AA1 R M AA1 N IH1 Z EH1 D	rules	
+intently	38	in·tent·ly	in+ tent +ly	IH1 N T EH1 N T L IY0	rules	
+layered	88	la·ye·red	lay +er +ed	L EY1 ER0 EH1 D	rules	
+designing	103	de·si·gning	de+ sign +ing	D EH1 S IH1 G N IH1 NG	rules	
+incidental	65	in·ci·den·tal	in+ cid +ent +al	IH1 N S IH1 D EH1 N T AE1 L	rules	
+emission	63	e·mis·sion	em+ ission	EH1 M IH1 ZH AH0 N	rules	
+phonocentrism	15	pho·no·cen·trism	phono+ centr +ism	F AA1 N AA1 S EH1 N T R IH1 S M	rules	
+directionality	59	di·rec·tio·na·li·ty	direc +tion +al +ity	D ER1 EH1 K SH AH0 N AE1 L IH1 T IY0	rules	
+audio-visual	41	au·di·o·vi·su·al	audi o visu +al	AO1 D IH1 AA1 V IH1 S AH1 AE1 L	rules	
+niches	37	ni·ches	niche +s	N IH1 CH EH1 S	rules	
+flute	78	flute	flute	F L UW1 T	rules	
+xylophone	10	xy·lo·phone	xylo +phone	K S IY0 L AA1 F OW1 N	rules	
+harmoniously	10	har·mo·ni·ous·ly	harmon +ious +ly	HH AA1 R M AA1 N IH1 AW1 S L IY0	rules	
+echo-chamber	10	e·cho·cham·ber	echo chamb +er	EH1 CH AA1 CH AE1 M B ER0	rules	
+prerecorded	23	pre·re·cor·ded	pre+ re+ cord +ed	P R ER0 EH1 K AO1 R D EH1 D	rules	
+supervising	10	su·per·vi·sing	super+ vis +ing	S AH1 P ER0 V IH1 S IH1 NG	rules	
+canal	51	ca·nal	can +al	K AE1 N AE1 L	rules	
+signal-to-noise	11	si·gnal·to·noise	sign +al to noise	S IH1 G N AE1 L T AA1 N OY1 S	rules	
+optophonique	11	op·to·pho·niq·ue	opto phon ique	AA1 P T AA1 F AA1 N IH1 K W EH1	rules	
+underwater	70	un·der·wa·ter	under+ wat +er	AH1 N D ER0 W AE1 T ER0	rules	
+phones	17	phones	phon e +s	F OW1 N S	rules	
+elongated	36	e·lon·ga·ted	elongat +ed	EH1 L AA1 NG AE1 T EH1 D	rules	
+illumination	95	il·lu·mi·na·tion	il+ lumin +ation	IH1 L AH1 M IH1 N AE1 SH AH0 N	rules	
+soundmarks	28	sound·marks	sound mark +s	S AW1 N D M AA1 R K S	rules	
+fetish-character	20	fe·tish·cha·rac·ter	fet +ish charact +er	F EH1 T IH1 SH CH AA1 R AE1 K T ER0	rules	
+emissions	20	e·mis·sions	em+ ission +s	EH1 M IH1 ZH AH0 N S	rules	
+sonics	13	so·nics	son +ics	S AA1 N IH1 K S	rules	
+electrically	35	e·lec·tri·cal·ly	electr +ic +ally	EH1 L EH1 K T R IH1 K AE1 L IY0	rules	
+emanating	63	e·ma·na·ting	em+ anat +ing	EH1 M AE1 N AE1 T IH1 NG	rules	
+durations	73	du·ra·tions	dur +ations	D ER1 AE1 SH AH0 N S	rules	
+subculture	78	sub·cul·ture	sub+ cult +ure	S AH1 B K AH1 L T UW1 R	rules	
+sinusoidal	40	si·nu·soi·dal	sinusoid +al	S IH1 N AH1 S OY1 D AE1 L	rules	
+looming	29	loo·ming	loom +ing	L UW1 M IH1 NG	rules	
+eardrums	11	ear·drums	ear drum +s	IY1 R D R AH1 M S	rules	
+unseen	91	un·seen	un+ seen	AH1 N S IY1 N	rules	
+melodramatic	16	me·lo·dra·ma·tic	melod ramat +ic	M EH1 L AA1 D R AE1 M AE1 T IH1 K	rules	
+murmured	123	mur·mu·red	murmur +ed	M ER1 M ER1 EH1 D	rules	
+birdsong	50	bird·song	birdsong	B ER1 D S AA1 NG	rules	
+layering	68	la·ye·ring	lay +er +ing	L EY1 ER0 IH1 NG	rules	
+inflecting	5	in·flec·ting	in+ flect +ing	IH1 N F L EH1 K T IH1 NG	rules	
+dislocating	5	dis·lo·ca·ting	dis+ locat +ing	D IH1 S L AA1 K AE1 T IH1 NG	rules	
+elevator	18	e·le·va·tor	elevator	EH1 L EH1 V AE1 T AO1 R	rules	
+silencing	58	si·len·cing	silenc +ing	S IH1 L EH1 N S IH1 NG	rules	
+tubes	44	tubes	tube +s	T UW1 B S	rules	
+multitracking	6	mul·ti·trac·king	multi+ track +ing	M AH1 L T IH1 T R AE1 K IH1 NG	rules	
+monaural	42	mo·nau·ral	mon aur +al	M AA1 N AO1 R AE1 L	rules	
+locational	47	lo·ca·tio·nal	loc +ation +al	L AA1 K AE1 SH AH0 N AE1 L	rules	
+indistinct	47	in·dis·tinct	in+ dis+ tinct	IH1 N D IH1 S T IH1 N K T	rules	
+expectancy	28	ex·pec·tan·cy	expectanc +y	EH1 K S P EH1 K T AE1 N S IY0	rules	
+generators	15	ge·ne·ra·tors	generator +s	G EH1 N ER0 AE1 T AO1 R S	rules	
+rhythmical	42	rhyth·mi·cal	rhythm +ical	R HH IY0 TH M IH1 K AE1 L	rules	
+profilmic	26	pro·fil·mic	profilm +ic	P R AA1 F IH1 L M IH1 K	rules	
+larynx	58	la·rynx	larynx	L AA1 R IY0 N K S	rules	
+ordinance	22	or·di·nance	ordin +ance	AO1 R D IH1 N AE1 N S EH1	rules	
+emit	36	e·mit	emit	EH1 M IH1 T	rules	
+transmits	29	trans·mits	trans+ mit +s	T R AE1 N S M IH1 T S	rules	
+intrusive	20	in·tru·sive	in+ trus +ive	IH1 N T R AH1 S AY1 V	rules	
+phonological	32	pho·no·lo·gi·cal	phono+ log +ical	F AA1 N AA1 L AA1 JH IH1 K AE1 L	rules	
+parabolic	27	pa·ra·bo·lic	para+ bol +ic	P AA1 R AE1 B AA1 L IH1 K	rules	
+unpleasant	52	un·plea·sant	un+ pleas +ant	AH1 N P L IY1 S AE1 N T	rules	
+rendition	52	ren·di·tion	re+ ndi +tion	R EH1 N D IH1 SH AH0 N	rules	
+proximal	25	pro·xi·mal	proxim +al	P R AA1 K S IH1 M AE1 L	rules	
+frontal	37	fron·tal	front +al	F R AA1 N T AE1 L	rules	
+electronically	42	e·lec·tro·ni·cal·ly	electro+ nic +ally	EH1 L EH1 K T R AA1 N IH1 K AE1 L IY0	rules	
+unamplified	6	u·nam·pli·fied	un+ amplifi +ed	AH1 N AE1 M P L IH1 F IH1 EH1 D	rules	
+localizing	14	lo·ca·li·zing	localiz +ing	L AA1 K AE1 L IH1 Z IH1 NG	rules	
+warfare	55	war·fare	warfare	W AA1 R F EY1 R	rules	
+equivocal	47	eq·ui·vo·cal	equi voc +al	EH1 K W IH1 V AA1 K AE1 L	rules	
+transitive	12	tran·si·tive	trans+ itive	T R AE1 N S IH1 T AY1 V	rules	
+detector	23	de·tec·tor	de+ tector	D EH1 T EH1 K T AO1 R	rules	
+bell-like	8	bell·like	bell like	B EH1 L L AY1 K	rules	
+aether	10	ae·ther	aeth +er	AE1 EH1 TH ER0	rules	
+sonores	48	so·nores	sonor e +s	S AA1 N OW1 R S	rules	
+clanking	4	clan·king	clank +ing	K L AE1 N K IH1 NG	rules	
+quieter	48	quie·ter	quiet +er	K W IH1 EH1 T ER0	rules	
+acuity	38	a·cui·ty	acu +ity	AE1 K AH1 IH1 T IY0	rules	
+trumpets	19	trum·pets	trumpet +s	T R AH1 M P EH1 T S	rules	
+univocal	80	u·ni·vo·cal	un+ i voc +al	AH1 N IH1 V AA1 K AE1 L	rules	
+signatures	36	si·gna·tures	signat +ure +s	S IH1 G N AE1 T UW1 R S	rules	
+interiors	49	in·te·ri·ors	inter+ ior +s	IH1 N T ER0 IH1 AO1 R S	rules	
+embellishment	24	em·bel·lish·ment	em+ bell +ish +ment	EH1 M B EH1 L IH1 SH M EH1 N T	rules	
+oceans	44	o·ceans	ocean +s	AA1 S IY1 N S	rules	
+navigational	42	na·vi·ga·tio·nal	navig +ation +al	N AE1 V IH1 G AE1 SH AH0 N AE1 L	rules	
+rap	27	rap	rap	R AE1 P	rules	
+high-frequency	27	high·freq·uen·cy	high frequenc +y	HH AY1 F R EH1 K W EH1 N S IY0	rules	
+emits	27	e·mits	emit +s	EH1 M IH1 T S	rules	
+canned	27	can·ned	cann +ed	K AE1 N EH1 D	rules	
+nuisance	37	nui·sance	nuis +ance	N AH1 IH1 S AE1 N S EH1	rules	
+notating	11	no·ta·ting	notat +ing	N AA1 T AE1 T IH1 NG	rules	
+leakage	11	lea·kage	leakage	L IY1 K EY1 G	rules	
+airports	20	air·ports	airport +s	EY1 R P AO1 R T S	rules	
+unmusical	9	un·mu·si·cal	un+ mus +ical	AH1 N M AH1 S IH1 K AE1 L	rules	
+outgoing	7	out·going	out+ going	AW1 T G OY1 NG	rules	
+scoring	35	sco·ring	scor +ing	S K AO1 R IH1 NG	rules	
+glottis	30	glot·tis	glotti +s	G L AA1 T IH1 S	rules	
+showers	18	sho·wers	show +ers	SH OW1 ER0 S	rules	
+refraction	16	re·frac·tion	re+ frac +tion	R EH1 F R AE1 K SH AH0 N	rules	
+quietest	16	quie·test	quiet +est	K W IH1 EH1 T EH1 S T	rules	
+dissociated	36	dis·so·cia·ted	dis+ sociat +ed	D IH1 S AA1 S IH1 AE1 T EH1 D	rules	
+parasite	31	pa·ra·site	para+ site	P AA1 R AE1 S AY1 T	rules	
+scratchy	12	scrat·chy	scratch +y	S K R AE1 CH IY0	rules	
+low-level	19	low·le·vel	low level	L OW1 L EH1 V EH1 L	rules	
+cessation	29	ces·sa·tion	cess +ation	S EH1 S AE1 SH AH0 N	rules	
+warmer	10	war·mer	warm +er	W AA1 R M ER0	rules	
+agnostic	10	a·gnos·tic	agnost +ic	AE1 G N AA1 S T IH1 K	rules	
+solids	32	so·lids	solid +s	S AA1 L IH1 D S	rules	
+annoying	40	an·no·ying	anno +y +ing	AE1 N OY1 IH1 NG	rules	
+transducers	27	trans·du·cers	trans+ duc +ers	T R AE1 N S D AH1 S ER0 S	rules	
+silents	8	si·lents	sil +ent +s	S IH1 L EH1 N T S	rules	
+tinnitus	15	tin·ni·tus	tinnitu +s	T IH1 N IH1 T AH1 S	rules	
+palette	25	pa·lette	palette	P AE1 L IY1 T	rules	
+envelopes	25	en·ve·lopes	en+ velope +s	EH1 N V EH1 L OW1 P S	rules	
+nymph	33	nymph	nymph	N IY0 M F	rules	
+coloration	33	co·lo·ra·tion	co+ lor +ation	K AA1 L AO1 R AE1 SH AH0 N	rules	
+postproduction	28	post·pro·duc·tion	post+ produc +tion	P AA1 S T P R AA1 D AH1 K SH AH0 N	rules	
+chromaticism	13	chro·ma·ti·cism	chromat +ic +ism	CH R AA1 M AE1 T IH1 S IH1 S M	rules	
+hammering	18	ham·me·ring	hamm +er +ing	HH AE1 M ER0 IH1 NG	rules	
+reified	31	rei·fied	re+ ifi +ed	R EH1 IH1 F IH1 EH1 D	rules	
+synthesized	34	syn·the·si·zed	syn+ thesiz +ed	S IY0 N TH EH1 S IH1 Z EH1 D	rules	
+contextless	11	con·text·less	co+ ntext +less	K AA1 N T EH1 K S T AH0 L S	rules	
+colouring	11	co·lou·ring	co+ lour +ing	K AA1 L AW1 R IH1 NG	rules	
+non-musical	16	non·mu·si·cal	non mus +ical	N AA1 N M AH1 S IH1 K AE1 L	rules	
+amorphous	29	a·mor·phous	amorph +ous	AE1 M AO1 R F AW1 S	rules	
+overwritten	9	o·ver·writ·ten	over+ written	AA1 V ER0 W R IH1 T EH1 N	rules	
+montages	9	mon·ta·ges	montage +s	M AA1 N T EY1 G S	rules	
+psychophysics	32	psy·cho·phy·sics	psycho+ phys +ics	P S IY0 CH AA1 F IY0 S IH1 K S	rules	
+emitting	32	e·mit·ting	em+ itt +ing	EH1 M IH1 T IH1 NG	rules	
+broadband	19	broad·band	broadband	B R AA1 AE1 D B AE1 N D	rules	
+polymorphic	14	po·ly·mor·phic	poly+ morph +ic	P AA1 L IY0 M AO1 R F IH1 K	rules	
+extramusical	27	ex·tra·mu·si·cal	extra+ mus +ical	EH1 K S T R AE1 M AH1 S IH1 K AE1 L	rules	
+privatized	7	pri·va·ti·zed	privatiz +ed	P R IH1 V AE1 T IH1 Z EH1 D	rules	
+high-fidelity	7	high·fi·de·li·ty	high fidel +ity	HH AY1 F IH1 D EH1 L IH1 T IY0	rules	
+disintegrates	7	di·sin·te·grates	dis+ in+ tegrate +s	D IH1 S IH1 N T EH1 G R EY1 T S	rules	
+funnel	17	fun·nel	funnel	F AH1 N EH1 L	rules	
+unsung	12	un·sung	un+ sung	AH1 N S AH1 NG	rules	
+hubbub	25	hub·bub	hubbub	HH AH1 B AH1 B	rules	
+cavities	28	ca·vi·ties	cav +ities	K AE1 V IH1 T IH1 EH1 S	rules	
+heartbeat	20	heart·beat	hear tbeat	HH IY1 R T B IY1 T	rules	
+emitter	20	e·mit·ter	em+ itt +er	EH1 M IH1 T ER0	rules	
+tasting	15	tas·ting	tast +ing	T AE1 S T IH1 NG	rules	
+selectivity	23	se·lec·ti·vi·ty	selectiv +ity	S EH1 L EH1 K T IH1 V IH1 T IY0	rules	
+barking	26	bar·king	bark +ing	B AA1 R K IH1 NG	rules	
+localisation	8	lo·ca·li·sa·tion	loc +al +isation	L AA1 K AE1 L IH1 S AE1 SH AH0 N	rules	
+mediums	13	me·di·ums	medium +s	M EH1 D IH1 AH1 M S	rules	
+deadening	13	dea·de·ning	de+ aden +ing	D IY1 D EH1 N IH1 NG	rules	
+cancellation	13	can·cel·la·tion	cancell +ation	K AE1 N S EH1 L AE1 SH AH0 N	rules	
+refracted	21	re·frac·ted	re+ fract +ed	R EH1 F R AE1 K T EH1 D	rules	
+gunshot	21	gun·shot	gunshot	G AH1 N SH AA1 T	rules	
+dunes	21	dunes	dune +s	D UW1 N S	rules	
+cymbal	21	cym·bal	cymb +al	S IY0 M B AE1 L	rules	
+recoding	6	re·co·ding	re+ co+ ding	R EH1 K AA1 D IH1 NG	rules	
+ipods	6	i·pods	ipod +s	IH1 P AA1 D S	rules	
+canals	19	ca·nals	can +al +s	K AE1 N AE1 L S	rules	
+whole-body	11	whole·bo·dy	who +le bod +y	W AA1 L EH1 B AA1 D IY0	rules	
+reflectors	11	re·flec·tors	re+ flector +s	R EH1 F L EH1 K T AO1 R S	rules	
+ordinances	11	or·di·nan·ces	ordin +ance +s	AO1 R D IH1 N AE1 N S EH1 S	rules	
+orchestrate	11	or·ches·trate	orchestrate	AO1 R CH EH1 S T R EY1 T	rules	
+intonarumori	11	in·to·na·ru·mo·ri	in+ ton arumori	IH1 N T AA1 N AA1 R AH1 M AO1 R IH1	rules	
+atrophy	11	a·tro·phy	atroph +y	AE1 T R AA1 F IY0	rules	
+dramaturgy	22	dra·ma·tur·gy	dramaturg +y	D R AE1 M AE1 T ER1 JH IY0	rules	
+recombination	14	re·com·bi·na·tion	re+ co+ mbin +ation	R EH1 K AA1 M B IH1 N AE1 SH AH0 N	rules	
+galloping	14	gal·lo·ping	gallop +ing	G AE1 L AA1 P IH1 NG	rules	
+espionage	14	es·pi·o·nage	espionage	EH1 S P IH1 AA1 N EY1 G	rules	
+diffuses	4	dif·fu·ses	diffus +es	D IH1 F UW1 S S	rules	
+re-present	9	re·pre·sent	re pre+ sent	R EH1 P R EH1 S EH1 N T	rules	
+immerses	9	im·mer·ses	im+ mers +es	IH1 M ER0 S EH1 S	rules	
+heartbeats	9	heart·beats	hear tbeat +s	HH IY1 R T B IY1 T S	rules	
+drips	9	drips	drip +s	D R IH1 P S	rules	
+taped	12	ta·ped	tap +ed	T AE1 P EH1 D	rules	
+scrim	7	scrim	scrim	S K R IH1 M	rules	
+musicalization	7	mu·si·ca·li·za·tion	mus +ical +ization	M AH1 S IH1 K AE1 L IH1 Z AE1 SH AH0 N	rules	
+interfering	18	in·ter·fe·ring	inter+ fer +ing	IH1 N T ER0 F ER0 IH1 NG	rules	
+untrained	10	un·trai·ned	un+ train +ed	AH1 N T R EY1 N EH1 D	rules	
+unsound	10	un·sound	un+ sound	AH1 N S AW1 N D	rules	
+infuses	10	in·fu·ses	in+ fus +es	IH1 N F UW1 S S	rules	
+blasts	10	blasts	blast +s	B L AE1 S T S	rules	
+transduced	13	trans·du·ced	trans+ duc +ed	T R AE1 N S D AH1 S EH1 D	rules	
+limbo	13	lim·bo	limbo	L IH1 M B AA1	rules	
+excised	13	ex·ci·sed	excis +ed	EH1 K S S IH1 S EH1 D	rules	
+divorcing	5	di·vor·cing	divorc +ing	D IH1 V AO1 R S IH1 NG	rules	
+accompaniments	16	ac·com·pa·ni·ments	accompani +ments	AE1 K K AA1 M P AE1 N IH1 M EH1 N T S	rules	
+birdsongs	8	bird·songs	birdsong +s	B ER1 D S AA1 NG S	rules	
+synchronizing	14	synch·ro·ni·zing	syn+ chroniz +ing	S IY0 N CH R AA1 N IH1 Z IH1 NG	rules	
+relayed	14	re·la·yed	re+ lay +ed	R EH1 L EY1 EH1 D	rules	
+propagates	14	pro·pa·gates	propagate +s	P R AA1 P AE1 G EY1 T S	rules	
+oboe	14	o·boe	oboe	AA1 B AA1 EH1	rules	
+beeps	14	beeps	beep +s	B IY1 P S	rules	
+pre-recorded	6	pre·re·cor·ded	pre re+ co+ rded	P R ER0 EH1 K AO1 R D EH1 D	rules	
+lugubrious	6	lu·gu·bri·ous	lugubr +ious	L AH1 G AH1 B R IH1 AW1 S	rules	
+disquieted	6	disq·uie·ted	dis+ quiet +ed	D IH1 S K W IH1 EH1 T EH1 D	rules	
+ticks	9	ticks	tick +s	T IH1 K S	rules	
+situatedness	9	si·tu·a·ted·ness	situat +ed +ness	S IH1 T AH1 AE1 T EH1 D N EH1 S	rules	
+hyperreal	9	hy·per·real	hyper+ real	HH IY0 P ER0 IY1 L	rules	
+bumping	9	bum·ping	bump +ing	B AH1 M P IH1 NG	rules	
+weighting	12	weigh·ting	weight +ing	W EH1 AY1 T IH1 NG	rules	
+gunshots	12	gun·shots	gunshot +s	G AH1 N SH AA1 T S	rules	
+ringtones	4	ring·tones	ring ton e +s	R IH1 NG T OW1 N S	rules	
+ricochet	4	ri·co·chet	ricochet	R IH1 K AA1 CH EH1 T	rules	
+fidgeting	4	fid·ge·ting	fidget +ing	F IH1 JH T IH1 NG	rules	
+smearing	7	smea·ring	sm ear +ing	S M IY1 R IH1 NG	rules	
+personifies	7	per·so·ni·fies	per soni fi +es	P ER0 S AA1 N IH1 F IH1 EH1 S	rules	
+fingerprint	7	fin·ger·print	fingerprint	F IH1 NG ER0 P R IH1 N T	rules	
+continuums	7	con·ti·nuums	co+ ntinuum +s	K AA1 N T IH1 N AH1 AH1 M S	rules	
+awry	7	a·wry	awr +y	AO1 R IY0	rules	
+low-pitched	10	low·pit·ched	low pitch +ed	L OW1 P IH1 CH EH1 D	rules	
+steady-state	8	stea·dy·state	stead +y state	S T IY1 D IY0 S T EY1 T	rules	
+spatialize	8	spa·tia·lize	spati +al +ize	S P AE1 T IH1 AE1 L AY1 Z	rules	
+interweave	8	in·ter·weave	inter+ weave	IH1 N T ER0 W IY1 V	rules	
+interaural	8	in·te·rau·ral	inter+ aur +al	IH1 N T ER0 AO1 R AE1 L	rules	
+hallucinated	8	hal·lu·ci·na·ted	hallucinat +ed	HH AE1 L AH1 S IH1 N AE1 T EH1 D	rules	
+granularity	8	gra·nu·la·ri·ty	granular +ity	G R AE1 N AH1 L AA1 R IH1 T IY0	rules	
+damping	8	dam·ping	damp +ing	D AE1 M P IH1 NG	rules	
+crystallizes	8	crys·tal·li·zes	crystalliz +es	K R IY0 S T AE1 L AY1 Z S	rules	
+sculpt	5	sculpt	sculpt	S K AH1 L P T	rules	
+nonreferential	5	non·re·fe·ren·tial	non+ re+ ferenti +al	N AA1 N R EH1 F ER0 EH1 N T IH1 AE1 L	rules	
+habituated	5	ha·bi·tu·a·ted	habituat +ed	HH AE1 B IH1 T AH1 AE1 T EH1 D	rules	
+foreground-background	5	fo·re·ground·back·ground	foreground background	F AO1 R EH1 G R AW1 N D B AE1 K G R AW1 N D	rules	
+coarseness	5	coar·se·ness	co+ arse +ness	K AA1 AA1 R S IY1 N S	rules	
+attenuating	5	at·te·nu·a·ting	attenuat +ing	AE1 T EH1 N AH1 AE1 T IH1 NG	rules	
+temporalized	6	tem·po·ra·li·zed	temporaliz +ed	T EH1 M P AO1 R AE1 L IH1 Z EH1 D	rules	
+saws	6	saws	saw +s	S AO1 S	rules	
+peals	6	peals	peal +s	P IY1 L S	rules	
+nuisances	6	nui·san·ces	nuis +ance +s	N AH1 IH1 S AE1 N S EH1 S	rules	
+jackhammer	6	jack·ham·mer	jackhamm +er	JH AE1 K HH AE1 M ER0	rules	
+humpback	6	hump·back	hum pback	HH AH1 M P B AE1 K	rules	
+flutes	6	flutes	flute +s	F L UW1 T S	rules	
+experimentalists	6	ex·pe·ri·men·ta·lists	experi +ment +al +ists	EH1 K S P ER0 IH1 M EH1 N T AE1 L IH1 S T S	rules	
+erupting	6	e·rup·ting	erupt +ing	ER0 AH1 P T IH1 NG	rules	
+cupped	6	cup·ped	cupp +ed	K AH1 P EH1 D	rules	
+concertgoers	6	con·cert·goers	co+ ncertgo +ers	K AA1 N S ER0 T G AA1 ER0 S	rules	
+cartridge	6	car·tridge	cartridge	K AA1 R T R IH1 JH	rules	
+squealing	4	squea·ling	sque +al +ing	S K W IY1 L IH1 NG	rules	
+scintillating	4	scin·til·la·ting	scintillat +ing	S S IH1 N T IH1 L AE1 T IH1 NG	rules	
+off-stage	4	off·stage	off stage	AA1 F S T EY1 G	rules	
+lamentations	4	la·men·ta·tions	lam +ent +ations	L AE1 M EH1 N T AE1 SH AH0 N S	rules	
+territories	132	ter·ri·to·ries	territori +es	T ER0 IH1 T AO1 R IH1 EH1 S	rules	-0.43
+fidelity	275	fi·de·li·ty	fidel +ity	F IH1 D EH1 L IH1 T IY0	rules	1.24
+footsteps	184	foots·teps	footstep +s	F UW1 T S T EH1 P S	rules	
+tactical	46	tac·ti·cal	tact +ical	T AE1 K T IH1 K AE1 L	rules	
+looped	21	loo·ped	loop +ed	L UW1 P EH1 D	rules	
+inattention	9	i·nat·ten·tion	in+ atten +tion	IH1 N AE1 T EH1 N SH AH0 N	rules	
+acousmêtre	24	a·cousmêtre	acous mêtre	AE1 K AW1 S M T R EH1	rules	
+listener’s	137	lis·te·ner’s	listen er’ +s	L IH1 S T EH1 N ER0 S	rules	
+tam-tam	5	tam·tam	tam tam	T AE1 M T AE1 M	rules	
+echo’s	36	e·cho’s	echo ’ +s	EH1 CH AA1 S	rules	
+elongation	40	e·lon·ga·tion	elong +ation	EH1 L AA1 NG AE1 SH AH0 N	rules	
+ecologists	196	e·co·lo·gists	ecolog +ists	EH1 K AA1 L AA1 JH IH1 S T S	rules	
+geophysical	103	geo·phy·si·cal	geo+ phys +ical	G EH1 AA1 F IY0 S IH1 K AE1 L	rules	
+glottal	55	glot·tal	glott +al	G L AA1 T AE1 L	rules	
+object-disoriented	11	ob·ject·di·so·rien·ted	object dis+ ori +ent +ed	AA1 B JH EH1 K T D IH1 S AO1 R IH1 EH1 N T EH1 D	rules	
+microphone’s	15	mi·cro·pho·ne’s	micro+ phon e’ +s	M IH1 K R AA1 F AA1 N EH1 S	rules	
+listener's	35	lis·te·ner's	listen er' +s	L IH1 S T EH1 N ER0 S	rules	
+reproducing	110	re·pro·du·cing	re+ produc +ing	R EH1 P R AA1 D AH1 S IH1 NG	rules	
+inhaled	26	in·ha·led	in+ hal +ed	IH1 N HH AE1 L EH1 D	rules	
+dhvani	4	dhva·ni	dhvani	D HH V AE1 N IH1	rules	
+hip-hop	58	hip·hop	hip hop	HH IH1 F AA1 P	rules	
+shadowing	9	sha·do·wing	shadow +ing	SH AE1 D OW1 IH1 NG	rules	
+telegraphy	127	te·le·gra·phy	tele+ graph +y	T EH1 L EH1 G R AE1 F IY0	rules	
+audience’s	49	au·dien·ce’s	audi ence’ +s	AO1 D IH1 EH1 N S EH1 S	rules	
+on-the-air	11	on·the·air	on the air	AA1 N TH IY1 ER1	rules	
+couplings	7	cou·plings	co+ upl +ings	K AW1 P L IH1 NG S	rules	
+auditor’s	8	au·di·tor’s	audi tor’ +s	AO1 D IH1 T AO1 R S	rules	
+streaming	43	strea·ming	stream +ing	S T R IY1 M IH1 NG	rules	
+mishearing	38	mi·shea·ring	mis hear +ing	M IH1 SH IY1 R IH1 NG	rules	
+telephone’s	11	te·le·pho·ne’s	tele+ phon e’ +s	T EH1 L EH1 F AA1 N EH1 S	rules	
+prototyping	5	pro·to·ty·ping	proto+ typ +ing	P R AA1 T AA1 T IY0 P IH1 NG	rules	
+snapping	27	snap·ping	snapp +ing	S N AE1 P IH1 NG	rules	
+creaking	27	crea·king	creak +ing	K R IY1 K IH1 NG	rules	
+sound-reflecting	6	sound·re·flec·ting	sound re+ flect +ing	S AW1 N D R EH1 F L EH1 K T IH1 NG	rules	
+theaters	198	thea·ters	theat +ers	TH IY1 T ER0 S	rules	
+soundtrack	353	sound·track	sound track	S AW1 N D T R AE1 K	rules	0.09
+thumping	4	thum·ping	t hum p +ing	TH AH1 M P IH1 NG	rules	
+ossicles	34	os·si·cles	oss +ic +le +s	AA1 S IH1 K AH0 L S	rules	
+reflections	471	re·flec·tions	re+ flec +tions	R EH1 F L EH1 K SH AH0 N S	rules	
+hearing’s	4	hea·ring’s	hear ing’ +s	HH IY1 R IH1 NG S	rules	
+clapping	26	clap·ping	clapp +ing	K L AE1 P IH1 NG	rules	
+phonograph’s	16	pho·no·graph’s	phono+ graph’ +s	F AA1 N AA1 G R AE1 F S	rules	
+cues	258	cues	cue +s	K AH1 EH1 S	rules	
+reflecting	193	re·flec·ting	re+ flect +ing	R EH1 F L EH1 K T IH1 NG	rules	
+traffic	278	traf·fic	traff +ic	T R AE1 F IH1 K	rules	1.25
+discriminating	21	dis·cri·mi·na·ting	dis+ criminat +ing	D IH1 S K R IH1 M IH1 N AE1 T IH1 NG	rules	
+reflected	347	re·flec·ted	re+ flect +ed	R EH1 F L EH1 K T EH1 D	rules	0.35
+samples	100	sam·ples	samp +le +s	S AE1 M P AH0 L S	rules	
+physiology	283	phy·sio·lo·gy	physi +ology	F IY0 S IH1 AA1 L AA1 JH IY0	rules	
+voice’s	14	voi·ce’s	voic e’ +s	V OY1 S EH1 S	rules	
+audience's	8	au·dien·ce's	audi ence' +s	AO1 D IH1 EH1 N S EH1 S	rules	
+phonography’s	6	pho·no·gra·phy’s	phono+ graphy’ +s	F AA1 N AA1 G R AE1 F IY0 S	rules	
+structure-borne	7	struc·ture·borne	struct +ure borne	S T R AH1 K T ER1 EH1 B AO1 R N EH1	rules	
+audition’s	12	au·di·tion’s	audi tion’ +s	AO1 D IH1 SH AH0 N S	rules	
+architectural	651	ar·chi·tec·tu·ral	architectur +al	AA1 R CH IH1 T EH1 K T ER1 AE1 L	rules	1.33
+scraping	34	scra·ping	scrap +ing	S K R AE1 P IH1 NG	rules	
+diffraction	12	dif·frac·tion	diffrac +tion	D IH1 F R AE1 K SH AH0 N	rules	
+crafting	25	craf·ting	craft +ing	K R AE1 F T IH1 NG	rules	
+whistle	78	whist·le	whist +le	W IH1 S T AH0 L	rules	
+symphony’s	7	sym·pho·ny’s	sym+ phon y’ +s	S IY0 M F AA1 N IY0 S	rules	
+playback	103	play·back	playback	P L EY1 B AE1 K	rules	
+perceptible	140	per·cep·ti·ble	percept +ible	P ER0 S EH1 P T IH1 B AH0 L	rules	
+recordings	764	re·cor·dings	re+ co+ rding +s	R EH1 K AO1 R D IH1 NG S	rules	-1.38
+sine	129	sine	sine	S AY1 N	rules	
+tracks	257	tracks	track +s	T R AE1 K S	rules	
+kiki	5	ki·ki	kiki	K IH1 K IH1	rules	
+penetrating	75	pe·ne·tra·ting	penetrat +ing	P EH1 N EH1 T R AE1 T IH1 NG	rules	
+sampled	24	sam·pled	sampl +ed	S AE1 M P L EH1 D	rules	
+ping-pong	11	ping·pong	ping pong	P IH1 NG P AA1 NG	rules	
+engineers	384	en·gi·neers	en+ gine +ers	EH1 NG IH1 N IY1 R S	rules	
+aquatic	145	aq·ua·tic	aquat +ic	AE1 K W AE1 T IH1 K	rules	
+grinding	15	grin·ding	grind +ing	G R IH1 N D IH1 NG	rules	
+slave	156	slave	slave	S L EY1 V	rules	
+sing-song	7	sing·song	sing song	S IH1 NG S AA1 NG	rules	
+spatial	2246	spa·tial	spati +al	S P AE1 T IH1 AE1 L	rules	2.64
+streams	174	streams	stream +s	S T R IY1 M S	rules	1.25
+non-audible	4	non·au·di·ble	non aud +ible	N AA1 N AO1 D IH1 B AH0 L	rules	
+breathing	148	brea·thing	breath +ing	B R IY1 TH IH1 NG	rules	
+ungraspable	10	un·gras·pa·ble	un+ grasp +able	AH1 NG R AE1 S P AE1 B AH0 L	rules	
+sample	184	sam·ple	samp +le	S AE1 M P AH0 L	rules	
+awareness	809	a·wa·re·ness	aware +ness	AO1 AA1 R IY1 N S	rules	0.91
+criss-cross	8	criss·cross	cris +s cros +s	K R IH1 S K R AA1 S	rules	
+causal	251	cau·sal	caus +al	K AO1 S AE1 L	rules	0.43
+reproduce	204	re·pro·duce	re+ produce	R EH1 P R AA1 D UW1 K	rules	1.04
+screaming	55	screa·ming	scream +ing	S K R IY1 M IH1 NG	rules	
+bells	171	bells	bell +s	B EH1 L S	rules	-0.43
+ineffable	48	i·nef·fa·ble	in+ eff +able	IH1 N EH1 F AE1 B AH0 L	rules	
+profiles	41	pro·files	profi +le +s	P R AA1 F AY1 L S	rules	
+environmental	598	en·vi·ron·men·tal	en+ viron +ment +al	EH1 N V ER1 AA1 N M EH1 N T AE1 L	rules	
+stridulation	25	stri·du·la·tion	stridul +ation	S T R IH1 D AH1 L AE1 SH AH0 N	rules	
+spreading	117	sprea·ding	spread +ing	S P R IY1 D IH1 NG	rules	
+hall	1112	hall	hall	HH AE1 L	rules	-0.43
+dripping	31	drip·ping	dripp +ing	D R IH1 P IH1 NG	rules	
+environments	367	en·vi·ron·ments	en+ viron +ments	EH1 N V ER1 AA1 N M EH1 N T S	rules	
+spaces	1568	spa·ces	space +s	S P EY1 K S	rules	-0.65
+multi-track	11	mul·ti·track	multi track	M AH1 L T IH1 T R AE1 K	rules	
+source	1957	source	source	S AW1 R S EH1	rules	2.5
+clicks	46	clicks	click +s	K L IH1 K S	rules	
+pressure	455	pres·sure	pre+ ssure	P R EH1 S UW1 R	rules	-0.43
+unrepeatable	5	un·re·pea·ta·ble	un+ re+ peat +able	AH1 N R EH1 P IY1 T AE1 B AH0 L	rules	
+tremblings	5	trem·blings	trembl +ings	T R EH1 M B L IH1 NG S	rules	
+instrument	792	ins·tru·ment	in+ stru +ment	IH1 N S T R AH1 M EH1 N T	rules	0.78
+technicized	8	tech·ni·ci·zed	techniciz +ed	T EH1 CH N IH1 S IH1 Z EH1 D	rules	
+magnetization	8	ma·gne·ti·za·tion	magnet +ization	M AE1 G N EH1 T IH1 Z AE1 SH AH0 N	rules	
+channel	188	chan·nel	channel	CH AE1 N EH1 L	rules	0.43
+rhizomatic	34	rhi·zo·ma·tic	rhizomat +ic	R HH IH1 Z AA1 M AE1 T IH1 K	rules	
+compositions	237	com·po·si·tions	co+ mposi +tions	K AA1 M P AA1 S IH1 SH AH0 N S	rules	
+extradiegetic	10	ex·tra·die·ge·tic	extra+ dieget +ic	EH1 K S T R AE1 D IH1 EH1 JH EH1 T IH1 K	rules	
+becoming-object	10	be·co·ming·ob·ject	becom +ing object	B EH1 K AA1 M IH1 NG AA1 B JH EH1 K T	rules	
+architect	277	ar·chi·tect	architect	AA1 R CH IH1 T EH1 K T	rules	
+composition	901	com·po·si·tion	co+ mposi +tion	K AA1 M P AA1 S IH1 SH AH0 N	rules	0.43
+engineer	179	en·gi·neer	en+ gine +er	EH1 NG IH1 N IY1 R	rules	
+delegation	16	de·le·ga·tion	de+ leg +ation	D EH1 L EH1 G AE1 SH AH0 N	rules	
+mixing	319	mi·xing	mix +ing	M IH1 K S IH1 NG	rules	-1.16
+ensemble	151	en·sem·ble	en+ semb +le	EH1 N S EH1 M B AH0 L	rules	
+post-digital	38	post·di·gi·tal	post digit +al	P AA1 S T D IH1 JH IH1 T AE1 L	rules	
+master’s	38	mas·ter’s	master’ +s	M AE1 S T ER0 S	rules	
+orchestral	98	or·ches·tral	orchestr +al	AO1 R CH EH1 S T R AE1 L	rules	
+tracings	19	tra·cings	trac +ings	T R AE1 S IH1 NG S	rules	
+bones	164	bones	bone +s	B OW1 N S	rules	
+theater	699	thea·ter	theat +er	TH IY1 T ER0	rules	0.13
+concert	781	con·cert	co+ ncert	K AA1 N S ER0 T	rules	0.62
+scratching	30	scrat·ching	scratch +ing	S K R AE1 CH IH1 NG	rules	
+pollution	81	pol·lu·tion	pollu +tion	P AA1 L AH1 SH AH0 N	rules	
+capture	306	cap·ture	capt +ure	K AE1 P T UW1 R	rules	0.1
+sparkles	16	spar·kles	spark +le +s	S P AA1 R K AH0 L S	rules	
+transducing	6	trans·du·cing	trans+ duc +ing	T R AE1 N S D AH1 S IH1 NG	rules	
+spectrally	7	spec·tral·ly	spectr +ally	S P EH1 K T R AE1 L IY0	rules	
+filtering	82	fil·te·ring	filt +er +ing	F IH1 L T ER0 IH1 NG	rules	
+color	989	co·lor	color	K AA1 L AO1 R	rules	0.82
+khz	177	khz	khz	K HH Z	rules	
+duration	704	du·ra·tion	dur +ation	D ER1 AE1 SH AH0 N	rules	0.35
+remanence	40	re·ma·nence	re+ man +ence	R EH1 M AE1 N EH1 N S EH1	rules	
+shouting	55	shou·ting	shout +ing	SH AW1 T IH1 NG	rules	
+ranges	108	ran·ges	range +s	R AE1 NG EH1 S	rules	
+rattles	17	ratt·les	ratt +le +s	R AE1 T AH0 L S	rules	
+events	1970	e·vents	event +s	EH1 V EH1 N T S	rules	0.39
+direct	1032	di·rect	direct	D ER1 EH1 K T	rules	2.71
+radio	1341	ra·di·o	radio	R AE1 D IH1 AA1	rules	1.88
+sustainment	84	sus·tain·ment	sustain +ment	S AH1 S T EY1 N M EH1 N T	rules	
+dialogue	554	di·a·lo·gue	dialogue	D IH1 AE1 L AA1 G AH1 EH1	rules	1.85
+decoupled	14	de·cou·pled	de+ co+ upl +ed	D EH1 K AW1 P L EH1 D	rules	
+drumming	69	drum·ming	drumm +ing	D R AH1 M IH1 NG	rules	
+orchestrating	7	or·ches·tra·ting	orchestrat +ing	AO1 R CH EH1 S T R AE1 T IH1 NG	rules	
+diffusers	6	dif·fu·sers	diffus +ers	D IH1 F AH1 S ER0 S	rules	
+broadcast	214	broad·cast	broadcast	B R AA1 AE1 D K AE1 S T	rules	
+quality	947	qua·li·ty	qual +ity	K W AE1 L IH1 T IY0	rules	0.09
+whistles	54	whist·les	whist +le +s	W IH1 S T AH0 L S	rules	
+splicing	26	spli·cing	spl +ic +ing	S P L IH1 S IH1 NG	rules	
+enclosing	26	en·clo·sing	en+ clos +ing	EH1 N K L AA1 S IH1 NG	rules	
+cracking	26	crac·king	crack +ing	K R AE1 K IH1 NG	rules	
+absorption	236	ab·sorp·tion	absorp +tion	AE1 B S AO1 R P SH AH0 N	rules	
+replaying	11	re·pla·ying	re+ pla +y +ing	R EH1 P L EY1 IH1 NG	rules	
+fiddle	11	fidd·le	fidd +le	F IH1 D AH0 L	rules	
+crashing	11	cra·shing	crash +ing	K R AE1 SH IH1 NG	rules	
+vibrometer	4	vi·bro·me·ter	vibromet +er	V IH1 B R AA1 M EH1 T ER0	rules	
+sputtering	4	sput·te·ring	sputt +er +ing	S P AH1 T ER0 IH1 NG	rules	
+inextinguishable	4	i·nex·tin·gui·sha·ble	in+ extingu +ish +able	IH1 N EH1 K S T IH1 NG AH1 IH1 SH AE1 B AH0 L	rules	
+declaiming	4	de·clai·ming	de+ claim +ing	D EH1 K L EY1 M IH1 NG	rules	
+selective	121	se·lec·tive	select +ive	S EH1 L EH1 K T AY1 V	rules	
+strings	157	strings	str +ings	S T R IH1 NG S	rules	
+density	272	den·si·ty	de+ nsit +y	D EH1 N S IH1 T IY0	rules	
+pit	74	pit	pit	P IH1 T	rules	
+écouter	21	écou·ter	écout +er	K AW1 T ER0	rules	
+soothing	19	soo·thing	sooth +ing	S UW1 TH IH1 NG	rules	
+bubbling	19	bub·bling	bubbl +ing	B AH1 B L IH1 NG	rules	
+urban	863	ur·ban	urban	ER1 B AE1 N	rules	1.03
+halls	263	halls	hall +s	HH AE1 L S	rules	
+drilling	8	dril·ling	drill +ing	D R IH1 L IH1 NG	rules	
+texture	287	tex·ture	text +ure	T EH1 K S T UW1 R	rules	0.27
+milliseconds	60	mil·li·se·conds	millisecond +s	M IH1 L IH1 S EH1 K AA1 N D S	rules	
+processing	359	pro·ces·sing	process +ing	P R AA1 S EH1 S IH1 NG	rules	1.9
+wave	849	wave	wave	W EY1 V	rules	-0.43
+tomb	53	tomb	tomb	T AA1 M B	rules	
+avant-garde	236	a·vant·garde	avant garde	AE1 V AE1 N T G AA1 R D EH1	rules	
+stethoscope	138	ste·thos·cope	stethoscope	S T EH1 TH AA1 S K OW1 P	rules	
+clairaudience	5	clai·rau·dience	clair audi +ence	K L EY1 R AO1 D IH1 EH1 N S EH1	rules	
+bursts	86	bursts	burst +s	B ER1 S T S	rules	
+intransitive	9	in·tran·si·tive	intra+ nsit +ive	IH1 N T R AE1 N S IH1 T AY1 V	rules	
+trickster	5	tricks·ter	trickst +er	T R IH1 K S T ER0	rules	
+strumming	5	strum·ming	strumm +ing	S T R AH1 M IH1 NG	rules	
+ramble	5	ram·ble	ramb +le	R AE1 M B AH0 L	rules	
+fleeting	107	flee·ting	fleet +ing	F L IY1 T IH1 NG	rules	
+filtration	56	fil·tra·tion	filtr +ation	F IH1 L T R AE1 SH AH0 N	rules	
+onscreen	67	ons·creen	onscreen	AA1 N S K R IY1 N	rules	
+space	6125	space	space	S P EY1 K	rules	4.35
+vocables	9	vo·ca·bles	voc +able +s	V AA1 K AE1 B AH0 L S	rules	
+jingles	9	jin·gles	jing +le +s	JH IH1 NG AH0 L S	rules	
+grating	9	gra·ting	grat +ing	G R AE1 T IH1 NG	rules	
+flanging	9	flan·ging	flang +ing	F L AE1 NG IH1 NG	rules	
+experimental	639	ex·pe·ri·men·tal	experi +ment +al	EH1 K S P ER0 IH1 M EH1 N T AE1 L	rules	1.03
+babbling	13	bab·bling	babbl +ing	B AE1 B L IH1 NG	rules	
+violin	237	vi·o·lin	violin	V IH1 AA1 L IH1 N	rules	
+diffuse	108	dif·fuse	diffuse	D IH1 F UW1 S	rules	
+ultrasonic	65	ul·tra·so·nic	ultra+ son +ic	AH1 L T R AE1 S AA1 N IH1 K	rules	
+tempo	141	tem·po	tempo	T EH1 M P AA1	rules	
+recording’s	16	re·cor·ding’s	re+ co+ rding’ +s	R EH1 K AO1 R D IH1 NG S	rules	
+stereo	337	ste·re·o	stereo	S T ER0 EH1 AA1	rules	
+whistling	82	whist·ling	whistl +ing	W IH1 S T L IH1 NG	rules	
+filter	160	fil·ter	filt +er	F IH1 L T ER0	rules	
+blurring	69	blur·ring	blurr +ing	B L ER1 IH1 NG	rules	
+absorb	63	ab·sorb	absorb	AE1 B S AO1 R B	rules	
+speaking	992	spea·king	speak +ing	S P IY1 K IH1 NG	rules	0.75
+reflection	551	re·flec·tion	re+ flec +tion	R EH1 F L EH1 K SH AH0 N	rules	-0.31
+filters	137	fil·ters	filt +ers	F IH1 L T ER0 S	rules	
+cue	119	cue	cue	K AH1 EH1	rules	
+fusion	184	fu·sion	fusion	F AH1 ZH AH0 N	rules	
+transmission	566	trans·mis·sion	trans+ mis +sion	T R AE1 N S M IH1 ZH AH0 N	rules	
+monitoring	160	mo·ni·to·ring	monitor +ing	M AA1 N IH1 T AO1 R IH1 NG	rules	
+whooshing	6	whoo·shing	whoosh +ing	W UW1 SH IH1 NG	rules	
+swishing	6	swi·shing	swish +ing	S W IH1 SH IH1 NG	rules	
+jingling	6	jin·gling	jingl +ing	JH IH1 NG L IH1 NG	rules	
+dispersing	10	dis·per·sing	dis+ pers +ing	D IH1 S P ER0 S IH1 NG	rules	
+imaging	73	i·ma·ging	im+ aging	IH1 M AE1 JH IH1 NG	rules	
+spheres	236	spheres	sphere +s	S F IY1 R S	rules	
+directional	100	di·rec·tio·nal	direc +tion +al	D ER1 EH1 K SH AH0 N AE1 L	rules	
+tongue	299	ton·gue	ton gue	T AA1 NG AH1 EH1	rules	
+uvula	8	u·vu·la	uvula	AH1 V AH1 L AE1	rules	
+designer’s	8	de·si·gner’s	de+ signer’ +s	D EH1 S IH1 G N ER0 S	rules	
+technologies	667	tech·no·lo·gies	technologi +es	T EH1 CH N AA1 L AA1 JH IH1 EH1 S	rules	1.25
+whales	32	whales	wha +le +s	W EY1 L S	rules	
+unpitched	6	un·pit·ched	un+ pitch +ed	AH1 N P IH1 CH EH1 D	rules	
+territorialize	6	ter·ri·to·ri·a·lize	territori +al +ize	T ER0 IH1 T AO1 R IH1 AE1 L AY1 Z	rules	
+accordion	6	ac·cor·di·on	accordion	AE1 K K AO1 R D IH1 AA1 N	rules	
+wideband	4	wi·de·band	wideband	W IH1 D EH1 B AE1 N D	rules	
+deadened	4	dea·de·ned	de+ aden +ed	D IY1 D EH1 N EH1 D	rules	
+sweeter	19	swee·ter	sweet +er	S W IY1 T ER0	rules	
+rattling	19	ratt·ling	rattl +ing	R AE1 T L IH1 NG	rules	
+fundamentals	63	fun·da·men·tals	funda +ment +al +s	F AH1 N D AE1 M EH1 N T AE1 L S	rules	
+physics	396	phy·sics	phys +ics	F IY0 S IH1 K S	rules	
+perceivable	15	per·cei·va·ble	perceiv +able	P ER0 S EH1 IH1 V AE1 B AH0 L	rules	
+bubble	78	bub·ble	bubb +le	B AH1 B AH0 L	rules	
+diffused	75	dif·fu·sed	diffus +ed	D IH1 F AH1 S EH1 D	rules	
+accompaniment	136	ac·com·pa·ni·ment	accompani +ment	AE1 K K AA1 M P AE1 N IH1 M EH1 N T	rules	
+rooms	312	rooms	room +s	R UW1 M S	rules	
+interpenetrating	11	in·ter·pe·ne·tra·ting	inter+ penetrat +ing	IH1 N T ER0 P EH1 N EH1 T R AE1 T IH1 NG	rules	
+blasting	11	blas·ting	blast +ing	B L AE1 S T IH1 NG	rules	
+perception	3268	per·cep·tion	percep +tion	P ER0 S EH1 P SH AH0 N	rules	1.65
+diffusion	112	dif·fu·sion	diffu +sion	D IH1 F AH1 ZH AH0 N	rules	
+recorders	106	re·cor·ders	re+ co+ rder +s	R EH1 K AO1 R D ER0 S	rules	
+haptic	36	hap·tic	hapt +ic	HH AE1 P T IH1 K	rules	
+composing	97	com·po·sing	co+ mpos +ing	K AA1 M P AA1 S IH1 NG	rules	
+synthesizing	7	syn·the·si·zing	syn+ thesiz +ing	S IY0 N TH EH1 S IH1 Z IH1 NG	rules	
+imprinting	7	im·prin·ting	im+ print +ing	IH1 M P R IH1 N T IH1 NG	rules	
+frothing	7	fro·thing	froth +ing	F R AA1 TH IH1 NG	rules	
+blaring	7	bla·ring	blar +ing	B L AA1 R IH1 NG	rules	
+transmit	79	trans·mit	transmit	T R AE1 N S M IH1 T	rules	
+masked	79	mas·ked	mask +ed	M AE1 S K EH1 D	rules	
+deaf	176	deaf	deaf	D IY1 F	rules	0.43
+modulator	18	mo·du·la·tor	modulator	M AA1 D AH1 L AE1 T AO1 R	rules	
+radios	53	ra·di·os	radio +s	R AE1 D IH1 AA1 S	rules	
+magnetic	183	ma·gne·tic	magnet +ic	M AE1 G N EH1 T IH1 K	rules	
+installation	245	ins·tal·la·tion	in+ stall +ation	IH1 N S T AE1 L AE1 SH AH0 N	rules	0.13
+surfaces	402	sur·fa·ces	surface +s	S ER1 F EY1 K S	rules	0.11
+score	576	score	score	S K OW1 R	rules	0.13
+travels	98	tra·vels	travel +s	T R AE1 V EH1 L S	rules	
+repertoire	171	re·per·toire	re+ pertoire	R EH1 P ER0 T OY1 R	rules	
+instrumentation	74	ins·tru·men·ta·tion	in+ stru +ment +ation	IH1 N S T R AH1 M EH1 N T AE1 SH AH0 N	rules	
+materiality	281	ma·te·ri·a·li·ty	materi +al +ity	M AE1 T ER0 IH1 AE1 L IH1 T IY0	rules	2.46
+plastic	133	plas·tic	plast +ic	P L AE1 S T IH1 K	rules	0.43
+palpable	62	pal·pa·ble	palp +able	P AE1 L P AE1 B AH0 L	rules	
+intelligible	134	in·tel·li·gi·ble	in+ tellig +ible	IH1 N T EH1 L IH1 JH IH1 B AH0 L	rules	
+sirens	105	si·rens	siren +s	S ER1 EH1 N S	rules	
+soundtracks	53	sound·tracks	sound track +s	S AW1 N D T R AE1 K S	rules	
+audiology	3	au·di·o·lo·gy	audio+ log +y	AO1 D IH1 AA1 L AA1 JH IY0	rules	
+editing	378	e·di·ting	edit +ing	EH1 D IH1 T IH1 NG	rules	
+editor	211	e·di·tor	editor	EH1 D IH1 T AO1 R	rules	
+editors	144	e·di·tors	editor +s	EH1 D IH1 T AO1 R S	rules	
+eerie	23	ee·rie	eerie	IY1 R IH1 EH1	rules	
+eerily	8	ee·ri·ly	eeri +ly	IY1 R IH1 L IY0	rules	
+ghostly	58	ghost·ly	ghost +ly	G HH AA1 S T L IY0	rules	
+haunting	50	haun·ting	haunt +ing	HH AO1 N T IH1 NG	rules	
+haunted	83	haun·ted	haunt +ed	HH AO1 N T EH1 D	rules	
+plaintive	14	plain·tive	plaint +ive	P L EY1 N T AY1 V	rules	
+mournful	6	mourn·ful	mourn +ful	M AW1 R N F AH1 L	rules	
+disturbing	130	dis·tur·bing	dis+ turb +ing	D IH1 S T ER1 B IH1 NG	rules	
+disturbance	144	dis·tur·bance	dis+ turb +ance	D IH1 S T ER1 B AE1 N S EH1	rules	
+unsettle	18	un·sett·le	un+ sett +le	AH1 N S EH1 T AH0 L	rules	
+affecting	62	af·fec·ting	affect +ing	AE1 F EH1 K T IH1 NG	rules	0.92
+affects	237	af·fects	affect +s	AE1 F EH1 K T S	rules	0.1
+affective	703	af·fec·tive	affect +ive	AE1 F EH1 K T AY1 V	rules	0.69
+emotive	17	e·mo·tive	em+ otive	EH1 M AA1 T AY1 V	rules	
+empathic	17	em·pa·thic	em+ path +ic	EH1 M P AE1 TH IH1 K	rules	
+empathetic	16	em·pa·the·tic	em+ pathet +ic	EH1 M P AE1 TH EH1 T IH1 K	rules	
+atmospheric	66	at·mos·phe·ric	atmosph +er +ic	AE1 T M AA1 S F ER0 IH1 K	rules	
+nostalgia	67	nos·tal·gia	nostalgia	N AA1 S T AE1 L JH IH1 AE1	rules	
+scary	13	sca·ry	scar +y	S K AA1 R IY0	rules	
+spooky	8	spoo·ky	spook +y	S P UW1 K IY0	rules	
+creeps	7	creeps	creep +s	K R IY1 P S	rules	
+spellbound	12	spell·bound	spellbound	S P EH1 L B AW1 N D	rules	
+stirrings	8	stir·rings	stirr +ings	S T ER1 IH1 NG S	rules	
+captivating	10	cap·ti·va·ting	captivat +ing	K AE1 P T IH1 V AE1 T IH1 NG	rules	
+poignance	6	poi·gnance	poign +ance	P OY1 G N AE1 N S EH1	rules	
+tenderly	11	ten·der·ly	tend +er +ly	T EH1 N D ER0 L IY0	rules	
+uncannily	15	un·can·ni·ly	un+ canni +ly	AH1 N K AE1 N IH1 L IY0	rules	
+caressing	23	ca·res·sing	caress +ing	K AA1 R EH1 S IH1 NG	rules	
+reassured	14	reas·su·red	re+ assur +ed	R IY1 S ER1 EH1 D	rules	
+bothered	19	bo·the·red	both +er +ed	B AA1 TH ER0 EH1 D	rules	
+alarming	11	a·lar·ming	alarm +ing	AE1 L AA1 R M IH1 NG	rules	
+menace	27	me·nace	menace	M EH1 N EY1 K	rules	
+subliminal	27	su·bli·mi·nal	sub+ limin +al	S AH1 B L IH1 M IH1 N AE1 L	rules	
+subliminally	13	su·bli·mi·nal·ly	sub+ limin +ally	S AH1 B L IH1 M IH1 N AE1 L IY0	rules	
+immerse	21	im·merse	im+ merse	IH1 M ER0 S EH1	rules	
+immersive	75	im·mer·sive	im+ mers +ive	IH1 M ER0 S AY1 V	rules	0.43
+immersed	88	im·mer·sed	im+ mers +ed	IH1 M ER0 S EH1 D	rules	0.43
+envelopment	38	en·ve·lop·ment	en+ velop +ment	EH1 N V EH1 L AA1 P M EH1 N T	rules	
+envelop	16	en·ve·lop	en+ velop	EH1 N V EH1 L AA1 P	rules	
+jarring	14	jar·ring	jarr +ing	JH AA1 R IH1 NG	rules	
+relaxed	59	re·la·xed	re+ lax +ed	R EH1 L AE1 K S EH1 D	rules	
+cooing	4	cooing	co+ oing	K UW1 IH1 NG	rules	
+braying	2	bra·ying	bra +y +ing	B R EY1 IH1 NG	rules	

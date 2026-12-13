@@ -1,0 +1,13 @@
+# Never in the public repository: the books' text, trained models, run snapshots, print logs, temp files.
+02-corpus/*.txt
+02-corpus/_ocr/
+10-training-text/
+11-models*/
+06-archive/
+**/05-print-logs/*.tsv
+**/06-archive/*
+!**/06-archive/.gitkeep
+**/perverb_halves.tsv
+*.bin
+__pycache__/
+.DS_Store
