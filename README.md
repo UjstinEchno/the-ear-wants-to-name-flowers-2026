@@ -2,28 +2,45 @@
 
 Sonoscopus 2. Installed at Gallery ARKA, Vilnius, December 2026.
 
-“when poetry is involved, realism is always wrong. Sight is no longer in command; etymology no longer thinks. The ear also wants to name flowers; it wants what it hears to flower, to flower directly, to flower in language” (Bachelard, 1983, p. 194)
+“When poetry is involved, realism is always wrong. Sight is no longer in command; etymology no longer thinks. The ear also wants to name flowers; it wants what it hears to flower, to flower directly, to flower in language” (Bachelard, 1983, p. 194\)
 
-How is sound enhanced, reversed, retrieved and rendered obsolete in the vocal imagination? A thermal printer and a text classifier mutate the morphology of a sonic language corpus assembled over 2 years: sorting, breaking down and rebuilding its components until language overheats.
+How is sound enhanced, reversed, retrieved and rendered obsolete in the vocal imagination? A thermal printer and a generative text system mutate the morphology of a sonic language corpus assembled over 2 years: sorting, breaking down and rebuilding its component parts until language overheats.
 
-What am I trying to do? 
+DESCRIPTION:
 
-1. Uncover my own aesthetic preferences within the text. 
-2. Classify and train an ML model so my own aesthetic preferences can be utilized to identify further instances of related content within the text
-3. Analyze the entire corpus of text I have accumulated during my time in ReSound
-4. Create a method of transcription: spelling (lowercase / uppercase), weight (font size, bold, italicized, strikethrough), excess (more letters), render obselete (less letters)
+There's no chaos in reality except in appearance (cf. Leibniz, 1714/1898, §69), because reality already includes within itself this self-articulation. Life is an ecstatic vision of the reality of movement. So many dimensions of meaning. So many spirals of information, and language trying to hold it all together, so much so that it might look like a receipt printer from a distance, spitting an endless stream of configurations and reconfigurations. Sound is a world in which consciousness exists and the ear picks what the tongue fails to plant. New words. New worlds. As Gaston Bachelard wrote, “the ear also wants to name flowers; it wants what it hears to flower, to flower directly, to flower in language” (1942/1983, p. 194). How to nurture this garden?
 
-The words come from my library of books on sound, listening, metaphor and philosophy. 
+1. Analyze a corpus of text. These are books on sound I have collected for two years.  
+2. Uncover my own conceptual preferences within this corpus.  
+3. Map a poetics of sound language in topological space.  
+4. Classify and train a machine learning model to identify context.  
+5. Create novel language by navigating thematic groupings in embedding space.  
+6. Combine syntactic building blocks of words from these contextual groupings and playfully shape this novel language using Oulipian constraints.
 
-Five word-embedding models (SGNS, FastText, GloVe, PPMI, LSA, 50 bootstrap runs each) measure where every word sits in relation to
-seven ideas of what sound is: 
+   
 
-an event, a wave, a sensation, an object, a flux, music, a voice. 
+![][image1]
 
-At the gallery, a printer streams words from the library. Brand-new words smashed together from its morphemes, under Oulipo
-constraints, until every word is a unique collage of all the texts. Each cycle one of the seven ideas becomes "sound": it pulls the
-words toward it, and each word's print style shows how near it sits.
+Five word-embedding models (SGNS, FastText, GloVe, PPMI, LSA with 50 bootstrap runs each) were used to measure where every word sits in relation to seven ontological understandings of what sound is:
 
+an event, a wave, a sensation, an object, a flux, music and a voice.
+
+A thermal printer and a generative text system mutate the morphology of this sonic language: sorting, breaking down and rebuilding its component parts until language overheats (McLuhan.org, 2024). Each printing cycle, 400 words or about half an hour, unfolds the corpus around one of the seven ontological categories selected and a sonic center emerges. 8 printer styles (ordered from most similar, to least similar) represent coherence with the sonic center:
+
+1. Reverse  
+2. Size: 3x3  
+3. Size: 1x4  
+4. Thick Underline  
+5. Size: 1x2  
+6. Spacing-0  
+7. Size: 4x1  
+8. Spacing-24
+
+For visual reference, there are two online access points for this embedding space:
+
+1) [https\://ujstinechno.com/space/](https://ujstinechno.com/space/)  
+2) [https\://ujstinechno.com/cusp/](https://ujstinechno.com/cusp/)
+   
 What is uploaded publicly?
 
 | Path | What it is |
@@ -86,7 +103,7 @@ The most important thing to know is that when the printer starts to beep (LOUDLY
    5. Open Terminal  
 3. In Terminal \- (copy everything within the quotations, but not the quotations)  
 4. type: "ssh misc@misc-linux.local" and press Enter  
-5. type: "cd 13-printer-kit-linux-12122026" and press Enter  
+5. type: "cd 14-printer-kit-linux-13122026" and press Enter  
 6. type: "nano 08-gallery/gallery.conf" and press Enter  
 7. In this menu you can change necessary variables by using the arrow keys, the delete key and re-typing new variables. The most important variable is the schedule of the gallery.  
    1. For example, "WED=12:00-20:00" could become "WED=10:00-17:00," etc.  
@@ -135,5 +152,49 @@ The most important thing to know is that when the printer starts to beep (LOUDLY
       1. *What does the medium enhance or intensify?*  
       2. *What does the medium make obsolete or displace?*  
       3. *What does the medium retrieve or recover from the past?*  
-      4. *What does the medium reverse or flip into when pushed to its extreme?* 
+      4. *What does the medium reverse or flip into when pushed to its extreme?*
+
+## To make sure the computer turns off and on automatically
+
+1. Type: sudo rtcwake \-m off \-s 120” and press Enter  
+2. Wait 2 minutes for the computer to cycle power on and off  
+3. After it reboots, type “ssh [misc@misc-linux.local](mailto:misc@misc-linux.local)” and press Enter  
+4. Type: “arka-power status” and press Enter  
+5. Check the hours. Change if necessary\!  
+6. If you want to keep the PC on after closing for any reason:  
+   1. Type: sudo “systemctl stop arka-power.timer” and press Enter  
+   2. The automatic hours return the next time the PC starts  
+7. If you want to turn the automatic on/off behavior off completely:  
+   1. Type: “sudo systemctl disable \--now arka-power.timer” and press Enter  
+   2. To turn it back on, type: “sudo systemctl enable \--now arka-power.timer” and press Enter 
+
+## To check the printer service:
+
+1. Connect to the PC with the ethernet cable (see "To troubleshoot editable variables for the printer", steps 1–2)  
+2. Open Terminal  
+3. type: "ssh misc@misc-linux.local" and press Enter  
+4. Enter the password and press Enter  
+5. type: "systemctl cat ear-printer \| grep \-E 'User\|ExecStart'" and press Enter  
+6. The Terminal shows two lines:  
+   1. "User=misc"  
+   2. "ExecStart=…/14-printer-kit-linux-13122026/01-scripts/gallery.py"  
+7. If both look like this, the service is correct. Nothing else is needed
+
+*If it shows "justin" or "print.py" instead:*
+
+1. type: "cd 14-printer-kit-linux-13122026" and press Enter  
+2. type: "sh 08-gallery/install.sh" and press Enter  
+3. Enter the password and press Enter  
+4. The last line should say "Installed. Switch the printer on and it prints; switch it off and it waits."  
+5. Repeat steps 5–6 to check again
+
+*To test that it waits for the printer:*
+
+1. Switch the printer off  
+2. type: "sudo reboot" and press Enter  
+3. Wait 2 minutes, then type: "ssh misc@misc-linux.local" and press Enter to reconnect  
+4. type: "tail \-5 14-printer-kit-linux-13122026/05-print-logs/gallery-launcher.log" and press Enter  
+5. The last line should say it's waiting for the printer
+
+Switch the printer on. It should start printing within a few seconds
 
