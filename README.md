@@ -17,10 +17,6 @@ There's no chaos in reality except in appearance (cf. Leibniz, 1714/1898, §69),
 5. Create novel language by navigating thematic groupings in embedding space.  
 6. Combine syntactic building blocks of words from these contextual groupings and playfully shape this novel language using Oulipian constraints.
 
-   
-
-![][image1]
-
 Five word-embedding models (SGNS, FastText, GloVe, PPMI, LSA with 50 bootstrap runs each) were used to measure where every word sits in relation to seven ontological understandings of what sound is:
 
 an event, a wave, a sensation, an object, a flux, music and a voice.
